@@ -1,0 +1,8 @@
+networkx>=3.0
+
+# --- optional, all local ---
+# Real vector entry-point (otherwise a fuzzy string-match fallback is used):
+#   pip install sentence-transformers
+# Local narration (otherwise a deterministic template is used):
+#   install Ollama from https://ollama.com and run e.g.  ollama run llama3.2
+#   then set OLLAMA_MODEL / OLLAMA_HOST if not the defaults.

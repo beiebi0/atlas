@@ -1,0 +1,8 @@
+{
+  "model": "all-MiniLM-L6-v2",
+  "dim": 384,
+  "n_chunks": 586,
+  "n_entities": 476,
+  "chunk_size": 300,
+  "overlap": 50
+}

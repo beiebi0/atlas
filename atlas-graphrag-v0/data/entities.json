@@ -1,0 +1,200 @@
+[
+  {
+    "id": "hagia-sophia",
+    "qid": "Q12506",
+    "label": "Hagia Sophia",
+    "description": "A great domed cathedral (later mosque) in Constantinople / Istanbul, masterpiece of Byzantine architecture.",
+    "year": 537,
+    "civilization": "Byzantine",
+    "location": "Istanbul",
+    "threads": ["Byzantine Empire", "Christian architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q12506"
+  },
+  {
+    "id": "san-vitale",
+    "qid": "Q207058",
+    "label": "Basilica of San Vitale",
+    "description": "Byzantine church in Ravenna famous for its gold mosaics of Justinian and Theodora.",
+    "year": 547,
+    "civilization": "Byzantine",
+    "location": "Ravenna",
+    "threads": ["Byzantine Empire", "Christian art"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q207058"
+  },
+  {
+    "id": "yungang-grottoes",
+    "qid": "Q1142773",
+    "label": "Yungang Grottoes",
+    "description": "Ancient Chinese Buddhist cave temples with monumental carved Buddhas near Datong.",
+    "year": 490,
+    "civilization": "Northern Wei (China)",
+    "location": "Datong",
+    "threads": ["Buddhist art", "Silk Road"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1142773"
+  },
+  {
+    "id": "longmen-grottoes",
+    "qid": "Q1077960",
+    "label": "Longmen Grottoes",
+    "description": "Chinese Buddhist cave shrines carved into limestone cliffs near Luoyang.",
+    "year": 493,
+    "civilization": "Northern Wei (China)",
+    "location": "Luoyang",
+    "threads": ["Buddhist art"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1077960"
+  },
+  {
+    "id": "parthenon",
+    "qid": "Q10288",
+    "label": "Parthenon",
+    "description": "Classical Greek temple to Athena on the Acropolis of Athens.",
+    "year": -447,
+    "civilization": "Classical Greece",
+    "location": "Athens",
+    "threads": ["Ancient Greece", "Temple architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10288"
+  },
+  {
+    "id": "pantheon-rome",
+    "qid": "Q99309",
+    "label": "Pantheon, Rome",
+    "description": "Roman temple with a vast concrete dome and central oculus, later a church.",
+    "year": 126,
+    "civilization": "Roman Empire",
+    "location": "Rome",
+    "threads": ["Roman Empire", "Temple architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q99309"
+  },
+  {
+    "id": "colosseum",
+    "qid": "Q10285",
+    "label": "Colosseum",
+    "description": "Large Roman amphitheatre in the centre of Rome used for gladiatorial games.",
+    "year": 80,
+    "civilization": "Roman Empire",
+    "location": "Rome",
+    "threads": ["Roman Empire"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10285"
+  },
+  {
+    "id": "sanchi-stupa",
+    "qid": "Q1130618",
+    "label": "Great Stupa at Sanchi",
+    "description": "Early Buddhist domed monument in India with carved gateways (toranas).",
+    "year": 50,
+    "civilization": "Maurya-Shunga (India)",
+    "location": "Sanchi",
+    "threads": ["Buddhist art"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1130618"
+  },
+  {
+    "id": "dome-of-the-rock",
+    "qid": "Q204200",
+    "label": "Dome of the Rock",
+    "description": "Early Islamic shrine with a golden dome on the Temple Mount in Jerusalem.",
+    "year": 691,
+    "civilization": "Umayyad (Islamic)",
+    "location": "Jerusalem",
+    "threads": ["Islamic architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q204200"
+  },
+  {
+    "id": "cordoba-mosque",
+    "qid": "Q48435",
+    "label": "Mosque-Cathedral of Cordoba",
+    "description": "Great mosque of Cordoba in al-Andalus with its forest of horseshoe arches.",
+    "year": 785,
+    "civilization": "Umayyad (Islamic)",
+    "location": "Cordoba",
+    "threads": ["Islamic architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q48435"
+  },
+  {
+    "id": "borobudur",
+    "qid": "Q39231",
+    "label": "Borobudur",
+    "description": "Monumental Mahayana Buddhist temple in central Java built as a stepped stupa-mandala.",
+    "year": 800,
+    "civilization": "Javanese kingdoms",
+    "location": "Magelang",
+    "threads": ["Buddhist art"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q39231"
+  },
+  {
+    "id": "prambanan",
+    "qid": "Q83452",
+    "label": "Prambanan",
+    "description": "Ninth-century Hindu temple compound in Java dedicated to the Trimurti.",
+    "year": 850,
+    "civilization": "Javanese kingdoms",
+    "location": "Yogyakarta",
+    "threads": ["Hindu temple architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q83452"
+  },
+  {
+    "id": "angkor-wat",
+    "qid": "Q43475",
+    "label": "Angkor Wat",
+    "description": "Vast Khmer temple complex in Cambodia, first Hindu then Buddhist.",
+    "year": 1150,
+    "civilization": "Khmer Empire",
+    "location": "Siem Reap",
+    "threads": ["Hindu temple architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q43475"
+  },
+  {
+    "id": "notre-dame",
+    "qid": "Q2981",
+    "label": "Notre-Dame de Paris",
+    "description": "French Gothic cathedral on the Ile de la Cite in Paris.",
+    "year": 1163,
+    "civilization": "Gothic (France)",
+    "location": "Paris",
+    "threads": ["Gothic", "Christian architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2981"
+  },
+  {
+    "id": "chartres-cathedral",
+    "qid": "Q170479",
+    "label": "Chartres Cathedral",
+    "description": "High Gothic French cathedral renowned for its stained glass.",
+    "year": 1220,
+    "civilization": "Gothic (France)",
+    "location": "Chartres",
+    "threads": ["Gothic", "Christian architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q170479"
+  },
+  {
+    "id": "forbidden-city",
+    "qid": "Q80290",
+    "label": "Forbidden City",
+    "description": "Imperial palace complex of the Ming and Qing dynasties in Beijing.",
+    "year": 1420,
+    "civilization": "Ming (China)",
+    "location": "Beijing",
+    "threads": ["Chinese imperial architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q80290"
+  },
+  {
+    "id": "florence-cathedral",
+    "qid": "Q42715",
+    "label": "Florence Cathedral",
+    "description": "Renaissance cathedral of Florence crowned by Brunelleschi's dome.",
+    "year": 1436,
+    "civilization": "Renaissance (Italy)",
+    "location": "Florence",
+    "threads": ["Renaissance", "Christian architecture"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q42715"
+  },
+  {
+    "id": "machu-picchu",
+    "qid": "Q676203",
+    "label": "Machu Picchu",
+    "description": "Fifteenth-century Inca citadel set high in the Andes of Peru.",
+    "year": 1450,
+    "civilization": "Inca Empire",
+    "location": "Cusco Region",
+    "threads": ["Inca"],
+    "wikidata_url": "https://www.wikidata.org/wiki/Q676203"
+  }
+]

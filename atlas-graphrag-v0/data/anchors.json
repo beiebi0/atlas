@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Chinese dynasties",
+    "periods": [
+      {"name": "Zhou", "start": -1046, "end": -256},
+      {"name": "Qin", "start": -221, "end": -206},
+      {"name": "Han", "start": -206, "end": 220},
+      {"name": "Three Kingdoms / Jin", "start": 220, "end": 420},
+      {"name": "Northern and Southern Dynasties", "start": 420, "end": 589},
+      {"name": "Sui", "start": 581, "end": 618},
+      {"name": "Tang", "start": 618, "end": 907},
+      {"name": "Song", "start": 960, "end": 1279},
+      {"name": "Yuan", "start": 1271, "end": 1368},
+      {"name": "Ming", "start": 1368, "end": 1644},
+      {"name": "Qing", "start": 1636, "end": 1912}
+    ]
+  },
+  {
+    "name": "European periods",
+    "periods": [
+      {"name": "Classical Antiquity", "start": -800, "end": 500},
+      {"name": "Early Middle Ages", "start": 500, "end": 1000},
+      {"name": "High Middle Ages", "start": 1000, "end": 1300},
+      {"name": "Late Middle Ages", "start": 1300, "end": 1500},
+      {"name": "Renaissance", "start": 1400, "end": 1600}
+    ]
+  }
+]

@@ -1,0 +1,147 @@
+[
+  {"_comment": "=== EXACT NAME — across regions and eras ==="},
+
+  {"query": "Hagia Sophia", "expect_entity": "hagia-sophia",
+   "expect_contemporaries": ["ctesiphon-arch", "aihole", "elephanta-caves"]},
+
+  {"query": "Angkor Wat", "expect_entity": "angkor-wat",
+   "expect_contemporaries": ["kremlin", "thatbyinnyu-temple", "jaisalmer-fort"]},
+
+  {"query": "Forbidden City", "expect_entity": "forbidden-city",
+   "expect_contemporaries": ["mosque-of-larabanga", "florence-cathedral", "samarkand-registan", "machu-picchu"]},
+
+  {"query": "Colosseum", "expect_entity": "colosseum",
+   "expect_contemporaries": ["mount-emei", "white-horse-temple", "teotihuacan"]},
+
+  {"query": "Machu Picchu", "expect_entity": "machu-picchu",
+   "expect_contemporaries": ["ryoan-ji", "florence-cathedral", "mehrangarh"]},
+
+  {"query": "Great Pyramid of Giza", "expect_entity": "great-pyramid-giza",
+   "expect_contemporaries": ["harappa", "caral", "mohenjo-daro", "stonehenge"]},
+
+  {"query": "Taj Mahal", "expect_entity": "taj-mahal",
+   "expect_contemporaries": ["isfahan-imam-mosque", "fasil-ghebbi", "st-peters-basilica"]},
+
+  {"query": "Parthenon", "expect_entity": "parthenon",
+   "expect_contemporaries": ["confucius-temple-qufu", "naqsh-e-rostam", "tikal"]},
+
+  {"query": "Eiffel Tower", "expect_entity": "eiffel-tower",
+   "expect_contemporaries": ["statue-of-liberty", "sagrada-familia", "reichstag"]},
+
+  {"query": "Borobudur", "expect_entity": "borobudur",
+   "expect_contemporaries": ["aachen-cathedral", "haeinsa", "cordoba-mosque"]},
+
+  {"query": "Petra", "expect_entity": "petra",
+   "expect_contemporaries": ["meroe-pyramids", "anuradhapura"]},
+
+  {"query": "Notre-Dame de Paris", "expect_entity": "notre-dame",
+   "expect_contemporaries": ["sanjusangen-do", "angkor-wat"]},
+
+  {"query": "Todai-ji", "expect_entity": "todai-ji",
+   "expect_contemporaries": ["bulguksa", "great-mosque-xian", "pattadakal"]},
+
+  {"query": "Persepolis", "expect_entity": "persepolis",
+   "expect_contemporaries": ["agrigento-temples", "taxila", "monte-alban"]},
+
+  {"query": "Great Wall of China", "expect_entity": "great-wall",
+   "expect_contemporaries": ["edfu-temple", "ajanta-caves"]},
+
+  {"query": "Chichen Itza", "expect_entity": "chichen-itza",
+   "expect_contemporaries": ["shwedagon-pagoda", "ellora-caves", "bamyan-buddhas"]},
+
+  {"query": "Stonehenge", "expect_entity": "stonehenge",
+   "expect_contemporaries": ["great-pyramid-giza", "mohenjo-daro", "harappa"]},
+
+  {"query": "Alhambra", "expect_entity": "alhambra",
+   "expect_contemporaries": ["sukhothai-historical-park", "angkor-wat"]},
+
+  {"_comment": "=== PARAPHRASE / NATURAL LANGUAGE — tests entity resolution ==="},
+
+  {"query": "Khmer temple complex in Cambodia", "expect_entity": "angkor-wat",
+   "expect_contemporaries": ["kremlin", "thatbyinnyu-temple"]},
+
+  {"query": "Ming imperial palace in Beijing", "expect_entity": "forbidden-city",
+   "expect_contemporaries": ["florence-cathedral", "machu-picchu"]},
+
+  {"query": "the big domed church in Istanbul", "expect_entity": "hagia-sophia",
+   "expect_contemporaries": ["ctesiphon-arch", "aihole"]},
+
+  {"query": "Roman gladiator arena", "expect_entity": "colosseum",
+   "expect_contemporaries": ["teotihuacan"]},
+
+  {"query": "Inca ruins in the Andes", "expect_entity": "machu-picchu",
+   "expect_contemporaries": ["ryoan-ji", "florence-cathedral"]},
+
+  {"query": "white marble mausoleum in India", "expect_entity": "taj-mahal",
+   "expect_contemporaries": ["isfahan-imam-mosque", "st-peters-basilica"]},
+
+  {"query": "ancient Greek temple on the Acropolis", "expect_entity": "parthenon",
+   "expect_contemporaries": ["confucius-temple-qufu"]},
+
+  {"query": "iron tower in Paris", "expect_entity": "eiffel-tower",
+   "expect_contemporaries": ["statue-of-liberty", "sagrada-familia"]},
+
+  {"query": "Egyptian pyramids at Giza", "expect_entity": "great-pyramid-giza",
+   "expect_contemporaries": ["harappa", "stonehenge"]},
+
+  {"query": "rock-cut city in Jordan", "expect_entity": "petra",
+   "expect_contemporaries": ["meroe-pyramids", "anuradhapura"]},
+
+  {"query": "Buddhist temple with giant Buddha in Nara Japan", "expect_entity": "todai-ji",
+   "expect_contemporaries": ["bulguksa"]},
+
+  {"query": "Brunelleschi dome in Florence", "expect_entity": "florence-cathedral",
+   "expect_contemporaries": ["forbidden-city", "machu-picchu"]},
+
+  {"_comment": "=== DIFFERENT ERAS — ensures time coverage ==="},
+
+  {"query": "Gobekli Tepe", "expect_entity": "gobekli-tepe",
+   "expect_contemporaries": []},
+
+  {"query": "Karnak Temple Complex", "expect_entity": "karnak-temple",
+   "expect_contemporaries": []},
+
+  {"query": "Abu Simbel Temples", "expect_entity": "abu-simbel",
+   "expect_contemporaries": []},
+
+  {"query": "Pantheon, Rome", "expect_entity": "pantheon-rome",
+   "expect_contemporaries": ["sanchi-stupa", "teotihuacan"]},
+
+  {"query": "Dome of the Rock", "expect_entity": "dome-of-the-rock",
+   "expect_contemporaries": ["todai-ji"]},
+
+  {"query": "Kinkaku-ji", "expect_entity": "kinkaku-ji",
+   "expect_contemporaries": ["gyeongbokgung", "forbidden-city"]},
+
+  {"query": "Topkapi Palace", "expect_entity": "topkapi-palace",
+   "expect_contemporaries": ["sistine-chapel", "ginkaku-ji"]},
+
+  {"query": "Statue of Liberty", "expect_entity": "statue-of-liberty",
+   "expect_contemporaries": ["eiffel-tower", "sagrada-familia"]},
+
+  {"query": "Sydney Opera House", "expect_entity": "sydney-opera-house",
+   "expect_contemporaries": ["cn-tower"]},
+
+  {"_comment": "=== DIFFERENT REGIONS — ensures civilization coverage ==="},
+
+  {"query": "Great Zimbabwe", "expect_entity": "great-zimbabwe",
+   "expect_contemporaries": ["angkor-wat", "notre-dame"]},
+
+  {"query": "Lalibela", "expect_entity": "lalibela-churches",
+   "expect_contemporaries": ["angkor-wat", "notre-dame", "chartres-cathedral"]},
+
+  {"query": "Gyeongbokgung", "expect_entity": "gyeongbokgung",
+   "expect_contemporaries": ["kinkaku-ji", "forbidden-city"]},
+
+  {"query": "Shwedagon Pagoda", "expect_entity": "shwedagon-pagoda",
+   "expect_contemporaries": ["chichen-itza", "ellora-caves"]},
+
+  {"query": "Mohenjo-daro", "expect_entity": "mohenjo-daro",
+   "expect_contemporaries": ["great-pyramid-giza", "stonehenge"]},
+
+  {"query": "Teotihuacan", "expect_entity": "teotihuacan",
+   "expect_contemporaries": ["colosseum", "sanchi-stupa"]},
+
+  {"query": "Sigiriya", "expect_entity": "sigiriya",
+   "expect_contemporaries": ["yungang-grottoes", "longmen-grottoes"]}
+]

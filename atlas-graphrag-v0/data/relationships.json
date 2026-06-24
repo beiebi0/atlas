@@ -1,0 +1,7250 @@
+[
+  {
+    "source": "hagia-sophia",
+    "source_qid": "Q12506",
+    "relation": "architect",
+    "target_label": "Anthemius of Tralles"
+  },
+  {
+    "source": "hagia-sophia",
+    "source_qid": "Q12506",
+    "relation": "architect",
+    "target_label": "Isidore of Miletus"
+  },
+  {
+    "source": "hagia-sophia",
+    "source_qid": "Q12506",
+    "relation": "architectural_style",
+    "target_label": "Byzantine architecture"
+  },
+  {
+    "source": "hagia-sophia",
+    "source_qid": "Q12506",
+    "relation": "architectural_style",
+    "target_label": "basilica"
+  },
+  {
+    "source": "hagia-sophia",
+    "source_qid": "Q12506",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "hagia-sophia",
+    "source_qid": "Q12506",
+    "relation": "part_of",
+    "target_label": "Historic Areas of Istanbul"
+  },
+  {
+    "source": "hagia-sophia",
+    "source_qid": "Q12506",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "hagia-sophia",
+    "source_qid": "Q12506",
+    "relation": "heritage_designation",
+    "target_label": "cultural property requiring protection"
+  },
+  {
+    "source": "san-vitale",
+    "source_qid": "Q721817",
+    "relation": "architectural_style",
+    "target_label": "Byzantine architecture"
+  },
+  {
+    "source": "san-vitale",
+    "source_qid": "Q721817",
+    "relation": "part_of",
+    "target_label": "Early Christian Monuments of Ravenna"
+  },
+  {
+    "source": "san-vitale",
+    "source_qid": "Q721817",
+    "relation": "part_of",
+    "target_label": "Basilica di San Vitale e Mausoleo di Galla Placidia"
+  },
+  {
+    "source": "san-vitale",
+    "source_qid": "Q721817",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "san-vitale",
+    "source_qid": "Q721817",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "yungang-grottoes",
+    "source_qid": "Q308805",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "yungang-grottoes",
+    "source_qid": "Q308805",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "longmen-grottoes",
+    "source_qid": "Q273834",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "longmen-grottoes",
+    "source_qid": "Q273834",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "parthenon",
+    "source_qid": "Q10288",
+    "relation": "architect",
+    "target_label": "Callicrates"
+  },
+  {
+    "source": "parthenon",
+    "source_qid": "Q10288",
+    "relation": "architect",
+    "target_label": "Phidias"
+  },
+  {
+    "source": "parthenon",
+    "source_qid": "Q10288",
+    "relation": "architect",
+    "target_label": "Ictinus"
+  },
+  {
+    "source": "parthenon",
+    "source_qid": "Q10288",
+    "relation": "architectural_style",
+    "target_label": "peripteral"
+  },
+  {
+    "source": "parthenon",
+    "source_qid": "Q10288",
+    "relation": "architectural_style",
+    "target_label": "Doric order"
+  },
+  {
+    "source": "parthenon",
+    "source_qid": "Q10288",
+    "relation": "material",
+    "target_label": "Pentelic marble"
+  },
+  {
+    "source": "parthenon",
+    "source_qid": "Q10288",
+    "relation": "part_of",
+    "target_label": "Acropolis of Athens"
+  },
+  {
+    "source": "parthenon",
+    "source_qid": "Q10288",
+    "relation": "heritage_designation",
+    "target_label": "archaeological site in Greece"
+  },
+  {
+    "source": "parthenon",
+    "source_qid": "Q10288",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "colosseum",
+    "source_qid": "Q10285",
+    "relation": "architectural_style",
+    "target_label": "ancient Roman architecture"
+  },
+  {
+    "source": "colosseum",
+    "source_qid": "Q10285",
+    "relation": "material",
+    "target_label": "concrete"
+  },
+  {
+    "source": "colosseum",
+    "source_qid": "Q10285",
+    "relation": "material",
+    "target_label": "tuff"
+  },
+  {
+    "source": "colosseum",
+    "source_qid": "Q10285",
+    "relation": "material",
+    "target_label": "Roman travertine"
+  },
+  {
+    "source": "colosseum",
+    "source_qid": "Q10285",
+    "relation": "part_of",
+    "target_label": "archaeological park of Colosseum"
+  },
+  {
+    "source": "colosseum",
+    "source_qid": "Q10285",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "dome-of-the-rock",
+    "source_qid": "Q172077",
+    "relation": "architectural_style",
+    "target_label": "Umayyad art"
+  },
+  {
+    "source": "dome-of-the-rock",
+    "source_qid": "Q172077",
+    "relation": "material",
+    "target_label": "wood"
+  },
+  {
+    "source": "dome-of-the-rock",
+    "source_qid": "Q172077",
+    "relation": "material",
+    "target_label": "aluminium"
+  },
+  {
+    "source": "dome-of-the-rock",
+    "source_qid": "Q172077",
+    "relation": "material",
+    "target_label": "nickel"
+  },
+  {
+    "source": "dome-of-the-rock",
+    "source_qid": "Q172077",
+    "relation": "material",
+    "target_label": "copper"
+  },
+  {
+    "source": "dome-of-the-rock",
+    "source_qid": "Q172077",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "dome-of-the-rock",
+    "source_qid": "Q172077",
+    "relation": "material",
+    "target_label": "gold leaf"
+  },
+  {
+    "source": "dome-of-the-rock",
+    "source_qid": "Q172077",
+    "relation": "part_of",
+    "target_label": "Masjid Al-Aqsa"
+  },
+  {
+    "source": "dome-of-the-rock",
+    "source_qid": "Q172077",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "cordoba-mosque",
+    "source_qid": "Q33200",
+    "relation": "architect",
+    "target_label": "Hernán Ruiz"
+  },
+  {
+    "source": "cordoba-mosque",
+    "source_qid": "Q33200",
+    "relation": "architect",
+    "target_label": "Ahmad Ben Baso"
+  },
+  {
+    "source": "cordoba-mosque",
+    "source_qid": "Q33200",
+    "relation": "architect",
+    "target_label": "Juan de Ochoa"
+  },
+  {
+    "source": "cordoba-mosque",
+    "source_qid": "Q33200",
+    "relation": "architectural_style",
+    "target_label": "Islamic architecture"
+  },
+  {
+    "source": "cordoba-mosque",
+    "source_qid": "Q33200",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "cordoba-mosque",
+    "source_qid": "Q33200",
+    "relation": "part_of",
+    "target_label": "historic centre of Córdoba"
+  },
+  {
+    "source": "cordoba-mosque",
+    "source_qid": "Q33200",
+    "relation": "part_of",
+    "target_label": "Sitio Arqueológico de Córdoba"
+  },
+  {
+    "source": "cordoba-mosque",
+    "source_qid": "Q33200",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "cordoba-mosque",
+    "source_qid": "Q33200",
+    "relation": "heritage_designation",
+    "target_label": "bien de interés cultural"
+  },
+  {
+    "source": "angkor-wat",
+    "source_qid": "Q43473",
+    "relation": "architectural_style",
+    "target_label": "Dravidian architecture"
+  },
+  {
+    "source": "angkor-wat",
+    "source_qid": "Q43473",
+    "relation": "architectural_style",
+    "target_label": "Khmer architecture"
+  },
+  {
+    "source": "angkor-wat",
+    "source_qid": "Q43473",
+    "relation": "part_of",
+    "target_label": "Angkor"
+  },
+  {
+    "source": "angkor-wat",
+    "source_qid": "Q43473",
+    "relation": "part_of",
+    "target_label": "Angkor"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "architect",
+    "target_label": "Jean de Chelles"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "architect",
+    "target_label": "Pierre de Montreuil"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "architect",
+    "target_label": "Raymond du Temple"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "architect",
+    "target_label": "Pierre de Chelles"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "architect",
+    "target_label": "Jean Ravy"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "architectural_style",
+    "target_label": "French Gothic architecture"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "architectural_style",
+    "target_label": "Rayonnant"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "architectural_style",
+    "target_label": "Early Gothic architecture"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "architectural_style",
+    "target_label": "classic gothic"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "material",
+    "target_label": "dimension stone"
+  },
+  {
+    "source": "notre-dame",
+    "source_qid": "Q2981",
+    "relation": "heritage_designation",
+    "target_label": "classified historical monument"
+  },
+  {
+    "source": "chartres-cathedral",
+    "source_qid": "Q18177756",
+    "relation": "material",
+    "target_label": "oil paint"
+  },
+  {
+    "source": "chartres-cathedral",
+    "source_qid": "Q18177756",
+    "relation": "material",
+    "target_label": "canvas"
+  },
+  {
+    "source": "forbidden-city",
+    "source_qid": "Q80290",
+    "relation": "architect",
+    "target_label": "Kuai Xiang"
+  },
+  {
+    "source": "forbidden-city",
+    "source_qid": "Q80290",
+    "relation": "part_of",
+    "target_label": "Imperial City"
+  },
+  {
+    "source": "forbidden-city",
+    "source_qid": "Q80290",
+    "relation": "part_of",
+    "target_label": "Imperial Palaces of the Ming and Qing Dynasties in Beijing and Shenyang"
+  },
+  {
+    "source": "forbidden-city",
+    "source_qid": "Q80290",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "forbidden-city",
+    "source_qid": "Q80290",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "architect",
+    "target_label": "Giotto"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "architect",
+    "target_label": "Filippo Brunelleschi"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "architect",
+    "target_label": "Andrea Pisano"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "architect",
+    "target_label": "Arnolfo di Cambio"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "architect",
+    "target_label": "Francesco Talenti"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "architectural_style",
+    "target_label": "Renaissance architecture"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "architectural_style",
+    "target_label": "Italian Gothic architecture"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "part_of",
+    "target_label": "Piazza del Duomo"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "part_of",
+    "target_label": "Historic Centre of Florence"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "florence-cathedral",
+    "source_qid": "Q191739",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "machu-picchu",
+    "source_qid": "Q676203",
+    "relation": "heritage_designation",
+    "target_label": "cultural heritage of Peru"
+  },
+  {
+    "source": "machu-picchu",
+    "source_qid": "Q676203",
+    "relation": "heritage_designation",
+    "target_label": "Historic Civil Engineering Landmark"
+  },
+  {
+    "source": "great-pyramid-giza",
+    "source_qid": "Q37200",
+    "relation": "architect",
+    "target_label": "Hemiunu"
+  },
+  {
+    "source": "great-pyramid-giza",
+    "source_qid": "Q37200",
+    "relation": "architectural_style",
+    "target_label": "ancient Egyptian architecture"
+  },
+  {
+    "source": "great-pyramid-giza",
+    "source_qid": "Q37200",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "great-pyramid-giza",
+    "source_qid": "Q37200",
+    "relation": "material",
+    "target_label": "granite"
+  },
+  {
+    "source": "great-pyramid-giza",
+    "source_qid": "Q37200",
+    "relation": "part_of",
+    "target_label": "Giza pyramid complex"
+  },
+  {
+    "source": "great-pyramid-giza",
+    "source_qid": "Q37200",
+    "relation": "part_of",
+    "target_label": "Seven Wonders of the Ancient World"
+  },
+  {
+    "source": "sphinx-giza",
+    "source_qid": "Q130958",
+    "relation": "architectural_style",
+    "target_label": "ancient Egyptian architecture"
+  },
+  {
+    "source": "sphinx-giza",
+    "source_qid": "Q130958",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "karnak-temple",
+    "source_qid": "Q522862",
+    "relation": "architectural_style",
+    "target_label": "ancient Egyptian architecture"
+  },
+  {
+    "source": "karnak-temple",
+    "source_qid": "Q522862",
+    "relation": "part_of",
+    "target_label": "Thebes"
+  },
+  {
+    "source": "karnak-temple",
+    "source_qid": "Q522862",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "luxor-temple",
+    "source_qid": "Q319841",
+    "relation": "part_of",
+    "target_label": "Theban Necropolis"
+  },
+  {
+    "source": "luxor-temple",
+    "source_qid": "Q319841",
+    "relation": "part_of",
+    "target_label": "Thebes"
+  },
+  {
+    "source": "luxor-temple",
+    "source_qid": "Q319841",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "valley-of-kings",
+    "source_qid": "Q133423",
+    "relation": "part_of",
+    "target_label": "Theban Necropolis"
+  },
+  {
+    "source": "valley-of-kings",
+    "source_qid": "Q133423",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "step-pyramid-djoser",
+    "source_qid": "Q192418",
+    "relation": "architect",
+    "target_label": "Imhotep"
+  },
+  {
+    "source": "step-pyramid-djoser",
+    "source_qid": "Q192418",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "step-pyramid-djoser",
+    "source_qid": "Q192418",
+    "relation": "part_of",
+    "target_label": "Memphite necropolis"
+  },
+  {
+    "source": "temple-of-hatshepsut",
+    "source_qid": "Q373909",
+    "relation": "part_of",
+    "target_label": "Theban Necropolis"
+  },
+  {
+    "source": "temple-of-hatshepsut",
+    "source_qid": "Q373909",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "great-zimbabwe",
+    "source_qid": "Q209217",
+    "relation": "part_of",
+    "target_label": "Kingdom of Zimbabwe"
+  },
+  {
+    "source": "great-zimbabwe",
+    "source_qid": "Q209217",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "great-mosque-djenne",
+    "source_qid": "Q683632",
+    "relation": "architectural_style",
+    "target_label": "Sudano-Sahelian architecture"
+  },
+  {
+    "source": "great-mosque-djenne",
+    "source_qid": "Q683632",
+    "relation": "material",
+    "target_label": "adobe"
+  },
+  {
+    "source": "great-mosque-djenne",
+    "source_qid": "Q683632",
+    "relation": "part_of",
+    "target_label": "Old Towns of Djenné"
+  },
+  {
+    "source": "great-mosque-djenne",
+    "source_qid": "Q683632",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "timbuktu-mosques",
+    "source_qid": "Q2480949",
+    "relation": "architect",
+    "target_label": "Abu Ishap Es-Saheli Altouwaidjin"
+  },
+  {
+    "source": "timbuktu-mosques",
+    "source_qid": "Q2480949",
+    "relation": "architectural_style",
+    "target_label": "Sudano-Sahelian architecture"
+  },
+  {
+    "source": "timbuktu-mosques",
+    "source_qid": "Q2480949",
+    "relation": "part_of",
+    "target_label": "Timbuktu"
+  },
+  {
+    "source": "timbuktu-mosques",
+    "source_qid": "Q2480949",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "meroe-pyramids",
+    "source_qid": "Q456939",
+    "relation": "part_of",
+    "target_label": "Nubian pyramids"
+  },
+  {
+    "source": "aksum-obelisks",
+    "source_qid": "Q2308606",
+    "relation": "part_of",
+    "target_label": "Northern Stelae Field"
+  },
+  {
+    "source": "fasil-ghebbi",
+    "source_qid": "Q464695",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "fasil-ghebbi",
+    "source_qid": "Q464695",
+    "relation": "heritage_designation",
+    "target_label": "Heritage of Portuguese Influence"
+  },
+  {
+    "source": "kilwa-kisiwani",
+    "source_qid": "Q1741475",
+    "relation": "architectural_style",
+    "target_label": "Swahili architecture"
+  },
+  {
+    "source": "kilwa-kisiwani",
+    "source_qid": "Q1741475",
+    "relation": "part_of",
+    "target_label": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara"
+  },
+  {
+    "source": "kilwa-kisiwani",
+    "source_qid": "Q1741475",
+    "relation": "heritage_designation",
+    "target_label": "protected monument in Tanzania"
+  },
+  {
+    "source": "kilwa-kisiwani",
+    "source_qid": "Q1741475",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "great-wall",
+    "source_qid": "Q12501",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "great-wall",
+    "source_qid": "Q12501",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "terracotta-army",
+    "source_qid": "Q47672",
+    "relation": "part_of",
+    "target_label": "Mausoleum of the First Qin Emperor"
+  },
+  {
+    "source": "mogao-caves",
+    "source_qid": "Q43286",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "mogao-caves",
+    "source_qid": "Q43286",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "leshan-giant-buddha",
+    "source_qid": "Q205131",
+    "relation": "part_of",
+    "target_label": "Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area"
+  },
+  {
+    "source": "leshan-giant-buddha",
+    "source_qid": "Q205131",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "leshan-giant-buddha",
+    "source_qid": "Q205131",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "giant-wild-goose-pagoda",
+    "source_qid": "Q1047061",
+    "relation": "part_of",
+    "target_label": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor"
+  },
+  {
+    "source": "giant-wild-goose-pagoda",
+    "source_qid": "Q1047061",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "giant-wild-goose-pagoda",
+    "source_qid": "Q1047061",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "temple-of-heaven",
+    "source_qid": "Q125445",
+    "relation": "architectural_style",
+    "target_label": "Chinese architecture"
+  },
+  {
+    "source": "temple-of-heaven",
+    "source_qid": "Q125445",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "temple-of-heaven",
+    "source_qid": "Q125445",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "summer-palace",
+    "source_qid": "Q4132",
+    "relation": "part_of",
+    "target_label": "China's Four Great Gardens"
+  },
+  {
+    "source": "summer-palace",
+    "source_qid": "Q4132",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "summer-palace",
+    "source_qid": "Q4132",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "potala-palace",
+    "source_qid": "Q71229",
+    "relation": "architectural_style",
+    "target_label": "dzong"
+  },
+  {
+    "source": "potala-palace",
+    "source_qid": "Q71229",
+    "relation": "part_of",
+    "target_label": "World Heritage Sites in Tibet"
+  },
+  {
+    "source": "potala-palace",
+    "source_qid": "Q71229",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "potala-palace",
+    "source_qid": "Q71229",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "dazu-rock-carvings",
+    "source_qid": "Q651278",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "mount-wutai",
+    "source_qid": "Q120314",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "iron-pagoda-kaifeng",
+    "source_qid": "Q1561904",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "iron-pagoda-kaifeng",
+    "source_qid": "Q1561904",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "zhaozhou-bridge",
+    "source_qid": "Q551446",
+    "relation": "material",
+    "target_label": "stone"
+  },
+  {
+    "source": "zhaozhou-bridge",
+    "source_qid": "Q551446",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "zhaozhou-bridge",
+    "source_qid": "Q551446",
+    "relation": "heritage_designation",
+    "target_label": "Historic Civil Engineering Landmark"
+  },
+  {
+    "source": "chengde-mountain-resort",
+    "source_qid": "Q11642673",
+    "relation": "part_of",
+    "target_label": "Chengde Mountain Resort and its outlying temples"
+  },
+  {
+    "source": "suzhou-gardens",
+    "source_qid": "Q1144337",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "fujian-tulou",
+    "source_qid": "Q718001",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "fujian-tulou",
+    "source_qid": "Q718001",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "pingyao-ancient-city",
+    "source_qid": "Q500061",
+    "relation": "part_of",
+    "target_label": "Shanxi"
+  },
+  {
+    "source": "pingyao-ancient-city",
+    "source_qid": "Q500061",
+    "relation": "part_of",
+    "target_label": "Ancient City of Ping Yao"
+  },
+  {
+    "source": "pingyao-ancient-city",
+    "source_qid": "Q500061",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "ming-tombs",
+    "source_qid": "Q41135",
+    "relation": "part_of",
+    "target_label": "Imperial Tombs of the Ming and Qing Dynasties"
+  },
+  {
+    "source": "ming-tombs",
+    "source_qid": "Q41135",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "ming-tombs",
+    "source_qid": "Q41135",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "confucius-temple-qufu",
+    "source_qid": "Q339822",
+    "relation": "architectural_style",
+    "target_label": "Chinese Palaces"
+  },
+  {
+    "source": "confucius-temple-qufu",
+    "source_qid": "Q339822",
+    "relation": "material",
+    "target_label": "wood"
+  },
+  {
+    "source": "confucius-temple-qufu",
+    "source_qid": "Q339822",
+    "relation": "material",
+    "target_label": "granite"
+  },
+  {
+    "source": "confucius-temple-qufu",
+    "source_qid": "Q339822",
+    "relation": "material",
+    "target_label": "clay"
+  },
+  {
+    "source": "confucius-temple-qufu",
+    "source_qid": "Q339822",
+    "relation": "part_of",
+    "target_label": "Temple and Cemetery of Confucius and the Kong Family Mansion in Qufu"
+  },
+  {
+    "source": "confucius-temple-qufu",
+    "source_qid": "Q339822",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "confucius-temple-qufu",
+    "source_qid": "Q339822",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "white-horse-temple",
+    "source_qid": "Q1264618",
+    "relation": "architectural_style",
+    "target_label": "Chinese architecture"
+  },
+  {
+    "source": "white-horse-temple",
+    "source_qid": "Q1264618",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "white-horse-temple",
+    "source_qid": "Q1264618",
+    "relation": "heritage_designation",
+    "target_label": "National Key Buddhist Temples in Han Chinese Area"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "movement",
+    "target_label": "chingo kokka"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "architectural_style",
+    "target_label": "Japanese Buddhist architecture"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "part_of",
+    "target_label": "Historic Monuments of Ancient Nara"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "part_of",
+    "target_label": "Nanto Shichi Daiji"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "part_of",
+    "target_label": "Shinbutsu Reijō Junpai no Michi"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "part_of",
+    "target_label": "The Twenty-Fifth Reikyo of Dharan Shonin"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "part_of",
+    "target_label": "Yamato Northern 88 Sacred Sites"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "todai-ji",
+    "source_qid": "Q460367",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "material",
+    "target_label": "wood"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "part_of",
+    "target_label": "Nanto Shichi Daiji"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "part_of",
+    "target_label": "Buddhist Monuments in the Hōryū-ji Area"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "part_of",
+    "target_label": "Shinbutsu Reijō Junpai no Michi"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "part_of",
+    "target_label": "seven great temples founded by Prince Shōtoku"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "part_of",
+    "target_label": "Historical Sites of Prince Shōtoku"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "part_of",
+    "target_label": "Yamato Northern 88 Sacred Sites"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "horyu-ji",
+    "source_qid": "Q261932",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "kinkaku-ji",
+    "source_qid": "Q10314412",
+    "relation": "architectural_style",
+    "target_label": "Shinden-zukuri"
+  },
+  {
+    "source": "itsukushima-shrine",
+    "source_qid": "Q191763",
+    "relation": "architectural_style",
+    "target_label": "Shinden-zukuri"
+  },
+  {
+    "source": "itsukushima-shrine",
+    "source_qid": "Q191763",
+    "relation": "part_of",
+    "target_label": "List of Shikinaisha in Aki Province"
+  },
+  {
+    "source": "itsukushima-shrine",
+    "source_qid": "Q191763",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "itsukushima-shrine",
+    "source_qid": "Q191763",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "himeji-castle",
+    "source_qid": "Q188754",
+    "relation": "architectural_style",
+    "target_label": "Japanese castle architecture"
+  },
+  {
+    "source": "himeji-castle",
+    "source_qid": "Q188754",
+    "relation": "part_of",
+    "target_label": "100 Fine Castles of Japan"
+  },
+  {
+    "source": "himeji-castle",
+    "source_qid": "Q188754",
+    "relation": "part_of",
+    "target_label": "three great castles"
+  },
+  {
+    "source": "himeji-castle",
+    "source_qid": "Q188754",
+    "relation": "part_of",
+    "target_label": "Japan's Top 100 Cherry Blossom Spots"
+  },
+  {
+    "source": "himeji-castle",
+    "source_qid": "Q188754",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "himeji-castle",
+    "source_qid": "Q188754",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "himeji-castle",
+    "source_qid": "Q188754",
+    "relation": "heritage_designation",
+    "target_label": "Special Historic Site"
+  },
+  {
+    "source": "himeji-castle",
+    "source_qid": "Q188754",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "byodo-in",
+    "source_qid": "Q61094",
+    "relation": "movement",
+    "target_label": "mappō thought"
+  },
+  {
+    "source": "byodo-in",
+    "source_qid": "Q61094",
+    "relation": "movement",
+    "target_label": "Pure Land worship"
+  },
+  {
+    "source": "byodo-in",
+    "source_qid": "Q61094",
+    "relation": "part_of",
+    "target_label": "Historic Monuments of Ancient Kyoto"
+  },
+  {
+    "source": "byodo-in",
+    "source_qid": "Q61094",
+    "relation": "part_of",
+    "target_label": "Shinbutsu Reijō Junpai no Michi"
+  },
+  {
+    "source": "byodo-in",
+    "source_qid": "Q61094",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "byodo-in",
+    "source_qid": "Q61094",
+    "relation": "heritage_designation",
+    "target_label": "Place of Scenic Beauty"
+  },
+  {
+    "source": "byodo-in",
+    "source_qid": "Q61094",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "ise-grand-shrine",
+    "source_qid": "Q687168",
+    "relation": "architectural_style",
+    "target_label": "Shinmei-zukuri"
+  },
+  {
+    "source": "ise-grand-shrine",
+    "source_qid": "Q687168",
+    "relation": "part_of",
+    "target_label": "Twenty-Two Shrines"
+  },
+  {
+    "source": "ise-grand-shrine",
+    "source_qid": "Q687168",
+    "relation": "part_of",
+    "target_label": "125 Shrines of Ise"
+  },
+  {
+    "source": "ise-grand-shrine",
+    "source_qid": "Q687168",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "kiyomizu-dera",
+    "source_qid": "Q221716",
+    "relation": "architectural_style",
+    "target_label": "kakezukuri"
+  },
+  {
+    "source": "kiyomizu-dera",
+    "source_qid": "Q221716",
+    "relation": "part_of",
+    "target_label": "Saigoku Kannon Pilgrimage"
+  },
+  {
+    "source": "kiyomizu-dera",
+    "source_qid": "Q221716",
+    "relation": "part_of",
+    "target_label": "Historic Monuments of Ancient Kyoto"
+  },
+  {
+    "source": "kiyomizu-dera",
+    "source_qid": "Q221716",
+    "relation": "part_of",
+    "target_label": "33 Sacred Sites of Luoyang Kannon"
+  },
+  {
+    "source": "kiyomizu-dera",
+    "source_qid": "Q221716",
+    "relation": "part_of",
+    "target_label": "Shinbutsu Reijō Junpai no Michi"
+  },
+  {
+    "source": "kiyomizu-dera",
+    "source_qid": "Q221716",
+    "relation": "part_of",
+    "target_label": "The Twenty-Fifth Reikyo of Dharan Shonin"
+  },
+  {
+    "source": "kiyomizu-dera",
+    "source_qid": "Q221716",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "kiyomizu-dera",
+    "source_qid": "Q221716",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "bulguksa",
+    "source_qid": "Q408318",
+    "relation": "part_of",
+    "target_label": "Seokguram Grotto and Bulguksa Temple"
+  },
+  {
+    "source": "bulguksa",
+    "source_qid": "Q408318",
+    "relation": "heritage_designation",
+    "target_label": "Historic sites of South Korea"
+  },
+  {
+    "source": "seokguram",
+    "source_qid": "Q489820",
+    "relation": "part_of",
+    "target_label": "Seokguram Grotto and Bulguksa Temple"
+  },
+  {
+    "source": "seokguram",
+    "source_qid": "Q489820",
+    "relation": "heritage_designation",
+    "target_label": "National Treasures of South Korea"
+  },
+  {
+    "source": "haeinsa",
+    "source_qid": "Q489795",
+    "relation": "part_of",
+    "target_label": "Haeinsa Temple Janggyeong Panjeon, the Depositories for the Tripitaka Koreana Woodblocks"
+  },
+  {
+    "source": "haeinsa",
+    "source_qid": "Q489795",
+    "relation": "part_of",
+    "target_label": "Three Jewel Temples"
+  },
+  {
+    "source": "haeinsa",
+    "source_qid": "Q489795",
+    "relation": "heritage_designation",
+    "target_label": "Historic sites of South Korea"
+  },
+  {
+    "source": "changdeokgung",
+    "source_qid": "Q477157",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "hwaseong-fortress",
+    "source_qid": "Q482423",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "hwaseong-fortress",
+    "source_qid": "Q482423",
+    "relation": "heritage_designation",
+    "target_label": "Historic sites of South Korea"
+  },
+  {
+    "source": "hwaseong-fortress",
+    "source_qid": "Q482423",
+    "relation": "heritage_designation",
+    "target_label": "Historic Civil Engineering Landmark"
+  },
+  {
+    "source": "angkor-thom",
+    "source_qid": "Q223665",
+    "relation": "part_of",
+    "target_label": "Angkor"
+  },
+  {
+    "source": "ta-prohm",
+    "source_qid": "Q592846",
+    "relation": "part_of",
+    "target_label": "Angkor"
+  },
+  {
+    "source": "banteay-srei",
+    "source_qid": "Q790099",
+    "relation": "architect",
+    "target_label": "Rajendravarman II"
+  },
+  {
+    "source": "banteay-srei",
+    "source_qid": "Q790099",
+    "relation": "part_of",
+    "target_label": "Angkor"
+  },
+  {
+    "source": "banteay-srei",
+    "source_qid": "Q790099",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "bagan-temples",
+    "source_qid": "Q29317",
+    "relation": "part_of",
+    "target_label": "Central Myanmar"
+  },
+  {
+    "source": "bagan-temples",
+    "source_qid": "Q29317",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "bagan-temples",
+    "source_qid": "Q29317",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "shwedagon-pagoda",
+    "source_qid": "Q464535",
+    "relation": "architect",
+    "target_label": "Hsinbyushin"
+  },
+  {
+    "source": "shwedagon-pagoda",
+    "source_qid": "Q464535",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "sukhothai-historical-park",
+    "source_qid": "Q423654",
+    "relation": "part_of",
+    "target_label": "Historic Town of Sukhothai and Associated Historic Towns"
+  },
+  {
+    "source": "sukhothai-historical-park",
+    "source_qid": "Q423654",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "ayutthaya",
+    "source_qid": "Q1025100",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "my-son",
+    "source_qid": "Q391406",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "hue-imperial-city",
+    "source_qid": "Q10769129",
+    "relation": "part_of",
+    "target_label": "Huế citadel"
+  },
+  {
+    "source": "vat-phou",
+    "source_qid": "Q579860",
+    "relation": "part_of",
+    "target_label": "Champasak cultural landscape"
+  },
+  {
+    "source": "vat-phou",
+    "source_qid": "Q579860",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "taj-mahal",
+    "source_qid": "Q9141",
+    "relation": "architect",
+    "target_label": "Ahmad Lahori"
+  },
+  {
+    "source": "taj-mahal",
+    "source_qid": "Q9141",
+    "relation": "architectural_style",
+    "target_label": "Islamic architecture"
+  },
+  {
+    "source": "taj-mahal",
+    "source_qid": "Q9141",
+    "relation": "architectural_style",
+    "target_label": "Mughal architecture"
+  },
+  {
+    "source": "taj-mahal",
+    "source_qid": "Q9141",
+    "relation": "architectural_style",
+    "target_label": "architecture of Iran"
+  },
+  {
+    "source": "taj-mahal",
+    "source_qid": "Q9141",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "taj-mahal",
+    "source_qid": "Q9141",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "taj-mahal",
+    "source_qid": "Q9141",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "ajanta-caves",
+    "source_qid": "Q184427",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "ajanta-caves",
+    "source_qid": "Q184427",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "ellora-caves",
+    "source_qid": "Q189616",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "ellora-caves",
+    "source_qid": "Q189616",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "konark-sun-temple",
+    "source_qid": "Q752091",
+    "relation": "architectural_style",
+    "target_label": "Kalinga architecture"
+  },
+  {
+    "source": "konark-sun-temple",
+    "source_qid": "Q752091",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "khajuraho-temples",
+    "source_qid": "Q26258435",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "hampi",
+    "source_qid": "Q26732",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "hampi",
+    "source_qid": "Q26732",
+    "relation": "heritage_designation",
+    "target_label": "State Protected Monument"
+  },
+  {
+    "source": "mahabodhi-temple",
+    "source_qid": "Q4513",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "qutub-minar",
+    "source_qid": "Q187635",
+    "relation": "architectural_style",
+    "target_label": "Islamic architecture"
+  },
+  {
+    "source": "qutub-minar",
+    "source_qid": "Q187635",
+    "relation": "material",
+    "target_label": "red sandstone"
+  },
+  {
+    "source": "qutub-minar",
+    "source_qid": "Q187635",
+    "relation": "part_of",
+    "target_label": "Qutb complex"
+  },
+  {
+    "source": "qutub-minar",
+    "source_qid": "Q187635",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "red-fort-delhi",
+    "source_qid": "Q45957",
+    "relation": "material",
+    "target_label": "sandstone"
+  },
+  {
+    "source": "red-fort-delhi",
+    "source_qid": "Q45957",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "red-fort-delhi",
+    "source_qid": "Q45957",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "brihadeeswarar-temple",
+    "source_qid": "Q916943",
+    "relation": "architectural_style",
+    "target_label": "Dravidian architecture"
+  },
+  {
+    "source": "brihadeeswarar-temple",
+    "source_qid": "Q916943",
+    "relation": "architectural_style",
+    "target_label": "Tamil architecture"
+  },
+  {
+    "source": "brihadeeswarar-temple",
+    "source_qid": "Q916943",
+    "relation": "part_of",
+    "target_label": "Great Living Chola Temples"
+  },
+  {
+    "source": "brihadeeswarar-temple",
+    "source_qid": "Q916943",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "ranakpur-temple",
+    "source_qid": "Q12448686",
+    "relation": "architectural_style",
+    "target_label": "Māru-Gurjara architecture"
+  },
+  {
+    "source": "fatehpur-sikri",
+    "source_qid": "Q179046",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "fatehpur-sikri",
+    "source_qid": "Q179046",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "shore-temple",
+    "source_qid": "Q1144279",
+    "relation": "part_of",
+    "target_label": "Group of monuments at Mahabalipuram"
+  },
+  {
+    "source": "shore-temple",
+    "source_qid": "Q1144279",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "sigiriya",
+    "source_qid": "Q272153",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "anuradhapura",
+    "source_qid": "Q207896",
+    "relation": "part_of",
+    "target_label": "seven hills of Rome"
+  },
+  {
+    "source": "polonnaruwa",
+    "source_qid": "Q394443",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "swayambhunath",
+    "source_qid": "Q12946982",
+    "relation": "part_of",
+    "target_label": "Kathmandu Valley"
+  },
+  {
+    "source": "swayambhunath",
+    "source_qid": "Q12946982",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "citadel-cairo",
+    "source_qid": "Q1988240",
+    "relation": "part_of",
+    "target_label": "Mosque of Ahmed Ibn Tulun, The Citadel Area, The Fatimid Nucleus of Cairo, Necropolis"
+  },
+  {
+    "source": "stonehenge",
+    "source_qid": "Q39671",
+    "relation": "architectural_style",
+    "target_label": "prehistoric Britain"
+  },
+  {
+    "source": "stonehenge",
+    "source_qid": "Q39671",
+    "relation": "material",
+    "target_label": "sarsen"
+  },
+  {
+    "source": "stonehenge",
+    "source_qid": "Q39671",
+    "relation": "material",
+    "target_label": "bluestone"
+  },
+  {
+    "source": "stonehenge",
+    "source_qid": "Q39671",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "stonehenge",
+    "source_qid": "Q39671",
+    "relation": "heritage_designation",
+    "target_label": "scheduled monument"
+  },
+  {
+    "source": "knossos",
+    "source_qid": "Q9054457",
+    "relation": "part_of",
+    "target_label": "Knossos"
+  },
+  {
+    "source": "knossos",
+    "source_qid": "Q9054457",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "mycenae",
+    "source_qid": "Q132564",
+    "relation": "part_of",
+    "target_label": "Archaeological Sites of Mycenae and Tiryns"
+  },
+  {
+    "source": "mycenae",
+    "source_qid": "Q132564",
+    "relation": "heritage_designation",
+    "target_label": "archaeological site in Greece"
+  },
+  {
+    "source": "mycenae",
+    "source_qid": "Q132564",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "temple-of-olympian-zeus",
+    "source_qid": "Q1123019",
+    "relation": "architectural_style",
+    "target_label": "Corinthian order"
+  },
+  {
+    "source": "temple-of-olympian-zeus",
+    "source_qid": "Q1123019",
+    "relation": "architectural_style",
+    "target_label": "ancient Greek architecture"
+  },
+  {
+    "source": "temple-of-olympian-zeus",
+    "source_qid": "Q1123019",
+    "relation": "material",
+    "target_label": "Pentelic marble"
+  },
+  {
+    "source": "temple-of-olympian-zeus",
+    "source_qid": "Q1123019",
+    "relation": "heritage_designation",
+    "target_label": "archaeological site in Greece"
+  },
+  {
+    "source": "epidaurus-theater",
+    "source_qid": "Q608198",
+    "relation": "architect",
+    "target_label": "Polykleitos the Younger"
+  },
+  {
+    "source": "epidaurus-theater",
+    "source_qid": "Q608198",
+    "relation": "architectural_style",
+    "target_label": "ancient Greek architecture"
+  },
+  {
+    "source": "epidaurus-theater",
+    "source_qid": "Q608198",
+    "relation": "part_of",
+    "target_label": "Epidaurus"
+  },
+  {
+    "source": "epidaurus-theater",
+    "source_qid": "Q608198",
+    "relation": "heritage_designation",
+    "target_label": "archaeological site in Greece"
+  },
+  {
+    "source": "roman-forum",
+    "source_qid": "Q180212",
+    "relation": "part_of",
+    "target_label": "Roman Forum and the Palatine"
+  },
+  {
+    "source": "roman-forum",
+    "source_qid": "Q180212",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "hadrians-wall",
+    "source_qid": "Q57357",
+    "relation": "part_of",
+    "target_label": "borders of the Roman Empire"
+  },
+  {
+    "source": "hadrians-wall",
+    "source_qid": "Q57357",
+    "relation": "part_of",
+    "target_label": "Limes Britannicus"
+  },
+  {
+    "source": "hadrians-wall",
+    "source_qid": "Q57357",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "pont-du-gard",
+    "source_qid": "Q189764",
+    "relation": "material",
+    "target_label": "shelly limestone"
+  },
+  {
+    "source": "pont-du-gard",
+    "source_qid": "Q189764",
+    "relation": "part_of",
+    "target_label": "Nîmes aqueduct"
+  },
+  {
+    "source": "pont-du-gard",
+    "source_qid": "Q189764",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "pont-du-gard",
+    "source_qid": "Q189764",
+    "relation": "heritage_designation",
+    "target_label": "Grand site de France"
+  },
+  {
+    "source": "pont-du-gard",
+    "source_qid": "Q189764",
+    "relation": "heritage_designation",
+    "target_label": "monument historique inscrit"
+  },
+  {
+    "source": "pont-du-gard",
+    "source_qid": "Q189764",
+    "relation": "heritage_designation",
+    "target_label": "classified historical monument"
+  },
+  {
+    "source": "aqueduct-segovia",
+    "source_qid": "Q244947",
+    "relation": "part_of",
+    "target_label": "Old Town of Segovia and its Aqueduct"
+  },
+  {
+    "source": "aqueduct-segovia",
+    "source_qid": "Q244947",
+    "relation": "heritage_designation",
+    "target_label": "bien de interés cultural"
+  },
+  {
+    "source": "aqueduct-segovia",
+    "source_qid": "Q244947",
+    "relation": "heritage_designation",
+    "target_label": "Historic Civil Engineering Landmark"
+  },
+  {
+    "source": "baths-of-caracalla",
+    "source_qid": "Q502098",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "diocletians-palace",
+    "source_qid": "Q322287",
+    "relation": "part_of",
+    "target_label": "Historical Complex of Split with the Palace of Diocletian"
+  },
+  {
+    "source": "diocletians-palace",
+    "source_qid": "Q322287",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "diocletians-palace",
+    "source_qid": "Q322287",
+    "relation": "heritage_designation",
+    "target_label": "Cultural Heritage in Croatia"
+  },
+  {
+    "source": "westminster-abbey",
+    "source_qid": "Q5933",
+    "relation": "architectural_style",
+    "target_label": "Gothic art"
+  },
+  {
+    "source": "westminster-abbey",
+    "source_qid": "Q5933",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "westminster-abbey",
+    "source_qid": "Q5933",
+    "relation": "part_of",
+    "target_label": "Palace of Westminster and Westminster Abbey including Saint Margaret's Church"
+  },
+  {
+    "source": "westminster-abbey",
+    "source_qid": "Q5933",
+    "relation": "heritage_designation",
+    "target_label": "Grade I listed building"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Peter Parler"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Erwin von Steinbach"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Ernst Friedrich Zwirner"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Kaspar Kraemer"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Master Gerhard"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Barbara Schock-Werner"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Richard Voigtel"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Karl Friedrich Schinkel"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Andreas von Everdingen"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Arnold Wolff"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Bernhard Hertel"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Hans Alex Güldenpfennig"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Fritz Schaller"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Johannes von Köln"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Johann Kuene van Franckenberg"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Konrad Kuene"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Q1795810"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Nikolaus van Bueren"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Willy Weyres"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architect",
+    "target_label": "Friedrich Adolf Ahlert"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "cologne-cathedral",
+    "source_qid": "Q4176",
+    "relation": "heritage_designation",
+    "target_label": "architectural heritage monument in North Rhine-Westphalia"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Giovanni Giocondo"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Michelangelo"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Raphael"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Donato Bramante"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Carlo Maderno"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Gian Lorenzo Bernini"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Giacomo della Porta"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Baldassare Peruzzi"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Giacomo Barozzi da Vignola"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Giuliano da Sangallo"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Bernardo Rossellino"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Antonio da Sangallo the Younger"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architect",
+    "target_label": "Pirro Ligorio"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architectural_style",
+    "target_label": "Renaissance architecture"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "architectural_style",
+    "target_label": "baroque architecture"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "material",
+    "target_label": "cement"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "part_of",
+    "target_label": "Seven Pilgrim Churches of Rome"
+  },
+  {
+    "source": "st-peters-basilica",
+    "source_qid": "Q12512",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "milan-cathedral",
+    "source_qid": "Q18068",
+    "relation": "architect",
+    "target_label": "Simone da Orsenigo"
+  },
+  {
+    "source": "milan-cathedral",
+    "source_qid": "Q18068",
+    "relation": "architectural_style",
+    "target_label": "Flamboyant"
+  },
+  {
+    "source": "milan-cathedral",
+    "source_qid": "Q18068",
+    "relation": "architectural_style",
+    "target_label": "Italian Gothic architecture"
+  },
+  {
+    "source": "milan-cathedral",
+    "source_qid": "Q18068",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "milan-cathedral",
+    "source_qid": "Q18068",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "tower-of-london",
+    "source_qid": "Q62378",
+    "relation": "architectural_style",
+    "target_label": "Norman architecture"
+  },
+  {
+    "source": "tower-of-london",
+    "source_qid": "Q62378",
+    "relation": "material",
+    "target_label": "Caen stone"
+  },
+  {
+    "source": "tower-of-london",
+    "source_qid": "Q62378",
+    "relation": "material",
+    "target_label": "mudstone"
+  },
+  {
+    "source": "tower-of-london",
+    "source_qid": "Q62378",
+    "relation": "material",
+    "target_label": "rag-stone"
+  },
+  {
+    "source": "tower-of-london",
+    "source_qid": "Q62378",
+    "relation": "material",
+    "target_label": "Reigate stone"
+  },
+  {
+    "source": "tower-of-london",
+    "source_qid": "Q62378",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "tower-of-london",
+    "source_qid": "Q62378",
+    "relation": "heritage_designation",
+    "target_label": "scheduled monument"
+  },
+  {
+    "source": "carcassonne",
+    "source_qid": "Q389269",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "carcassonne",
+    "source_qid": "Q389269",
+    "relation": "heritage_designation",
+    "target_label": "classified historical monument"
+  },
+  {
+    "source": "st-marks-basilica",
+    "source_qid": "Q172988",
+    "relation": "architect",
+    "target_label": "Domenico I Contarini"
+  },
+  {
+    "source": "st-marks-basilica",
+    "source_qid": "Q172988",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "st-marks-basilica",
+    "source_qid": "Q172988",
+    "relation": "architectural_style",
+    "target_label": "Byzantine architecture"
+  },
+  {
+    "source": "st-marks-basilica",
+    "source_qid": "Q172988",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "leaning-tower-pisa",
+    "source_qid": "Q39054",
+    "relation": "architect",
+    "target_label": "Diotisalvi"
+  },
+  {
+    "source": "leaning-tower-pisa",
+    "source_qid": "Q39054",
+    "relation": "architect",
+    "target_label": "Bonanno Pisano"
+  },
+  {
+    "source": "leaning-tower-pisa",
+    "source_qid": "Q39054",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "leaning-tower-pisa",
+    "source_qid": "Q39054",
+    "relation": "material",
+    "target_label": "stone"
+  },
+  {
+    "source": "leaning-tower-pisa",
+    "source_qid": "Q39054",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "leaning-tower-pisa",
+    "source_qid": "Q39054",
+    "relation": "part_of",
+    "target_label": "Pisa Cathedral"
+  },
+  {
+    "source": "leaning-tower-pisa",
+    "source_qid": "Q39054",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "leaning-tower-pisa",
+    "source_qid": "Q39054",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "palace-of-the-popes",
+    "source_qid": "Q143463",
+    "relation": "architect",
+    "target_label": "Bertran Nogayrol"
+  },
+  {
+    "source": "palace-of-the-popes",
+    "source_qid": "Q143463",
+    "relation": "architect",
+    "target_label": "Jean de Louvres"
+  },
+  {
+    "source": "palace-of-the-popes",
+    "source_qid": "Q143463",
+    "relation": "architect",
+    "target_label": "Pierre Poisson"
+  },
+  {
+    "source": "palace-of-the-popes",
+    "source_qid": "Q143463",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "palace-of-the-popes",
+    "source_qid": "Q143463",
+    "relation": "part_of",
+    "target_label": "Historic Centre of Avignon"
+  },
+  {
+    "source": "palace-of-the-popes",
+    "source_qid": "Q143463",
+    "relation": "heritage_designation",
+    "target_label": "classified historical monument"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "architect",
+    "target_label": "Benedikt Rejt"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "architect",
+    "target_label": "Jože Plečnik"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "architect",
+    "target_label": "Matthias of Arras"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "architectural_style",
+    "target_label": "Renaissance architecture"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "architectural_style",
+    "target_label": "baroque architecture"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "part_of",
+    "target_label": "Q12020623"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "part_of",
+    "target_label": "Q136722727"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "heritage_designation",
+    "target_label": "national cultural monument of the Czech Republic"
+  },
+  {
+    "source": "prague-castle",
+    "source_qid": "Q193369",
+    "relation": "heritage_designation",
+    "target_label": "part of national cultural heritage site in the Czech Republic"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "architect",
+    "target_label": "Georg von Dollmann"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "architect",
+    "target_label": "Eduard Riedel"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "architect",
+    "target_label": "Christian Jank"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "architect",
+    "target_label": "Julius Hofmann"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "architectural_style",
+    "target_label": "Gothic Revival"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "architectural_style",
+    "target_label": "Romanesque Revival architecture"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "material",
+    "target_label": "sandstone"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "part_of",
+    "target_label": "The Palaces of King Ludwig II of Bavaria: Neuschwanstein, Linderhof, Schachen and Herrenchiemsee"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "heritage_designation",
+    "target_label": "architectural heritage monument in Bavaria"
+  },
+  {
+    "source": "neuschwanstein",
+    "source_qid": "Q4152",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "architect",
+    "target_label": "Jules Hardouin-Mansart"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "architect",
+    "target_label": "Charles Le Brun"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "architect",
+    "target_label": "André Le Nôtre"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "architect",
+    "target_label": "Louis Le Vau"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "architect",
+    "target_label": "Ange-Jacques Gabriel"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "architect",
+    "target_label": "Robert de Cotte"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "architect",
+    "target_label": "François d'Orbay"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "architectural_style",
+    "target_label": "French Baroque architecture"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "part_of",
+    "target_label": "Palace and Park of Versailles"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "versailles",
+    "source_qid": "Q2946",
+    "relation": "heritage_designation",
+    "target_label": "classified historical monument"
+  },
+  {
+    "source": "edinburgh-castle",
+    "source_qid": "Q212065",
+    "relation": "heritage_designation",
+    "target_label": "scheduled monument"
+  },
+  {
+    "source": "acropolis",
+    "source_qid": "Q131013",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "acropolis",
+    "source_qid": "Q131013",
+    "relation": "heritage_designation",
+    "target_label": "archaeological site in Greece"
+  },
+  {
+    "source": "chichen-itza",
+    "source_qid": "Q5859",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "chichen-itza",
+    "source_qid": "Q5859",
+    "relation": "heritage_designation",
+    "target_label": "Cultural property under special protection"
+  },
+  {
+    "source": "teotihuacan",
+    "source_qid": "Q172613",
+    "relation": "architectural_style",
+    "target_label": "Talud-tablero"
+  },
+  {
+    "source": "teotihuacan",
+    "source_qid": "Q172613",
+    "relation": "part_of",
+    "target_label": "Mesoamerica"
+  },
+  {
+    "source": "teotihuacan",
+    "source_qid": "Q172613",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "teotihuacan",
+    "source_qid": "Q172613",
+    "relation": "heritage_designation",
+    "target_label": "Cultural property under special protection"
+  },
+  {
+    "source": "tikal",
+    "source_qid": "Q181172",
+    "relation": "part_of",
+    "target_label": "Tikal National Park"
+  },
+  {
+    "source": "tulum",
+    "source_qid": "Q277408",
+    "relation": "heritage_designation",
+    "target_label": "Pueblos mágicos"
+  },
+  {
+    "source": "uxmal",
+    "source_qid": "Q213232",
+    "relation": "part_of",
+    "target_label": "Pre-Hispanic Town of Uxmal"
+  },
+  {
+    "source": "uxmal",
+    "source_qid": "Q213232",
+    "relation": "heritage_designation",
+    "target_label": "Cultural property under special protection"
+  },
+  {
+    "source": "uxmal",
+    "source_qid": "Q213232",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "ollantaytambo",
+    "source_qid": "Q916382",
+    "relation": "part_of",
+    "target_label": "Sacred Valley"
+  },
+  {
+    "source": "tiwanaku",
+    "source_qid": "Q61750",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "chan-chan",
+    "source_qid": "Q277540",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "chan-chan",
+    "source_qid": "Q277540",
+    "relation": "heritage_designation",
+    "target_label": "cultural heritage of Peru"
+  },
+  {
+    "source": "poverty-point",
+    "source_qid": "Q964745",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "poverty-point",
+    "source_qid": "Q964745",
+    "relation": "heritage_designation",
+    "target_label": "National Historic Landmark"
+  },
+  {
+    "source": "poverty-point",
+    "source_qid": "Q964745",
+    "relation": "heritage_designation",
+    "target_label": "National Register of Historic Places listed place"
+  },
+  {
+    "source": "nazca-lines",
+    "source_qid": "Q2620036",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "nazca-lines",
+    "source_qid": "Q2620036",
+    "relation": "heritage_designation",
+    "target_label": "cultural heritage of Peru"
+  },
+  {
+    "source": "samarkand-registan",
+    "source_qid": "Q1373583",
+    "relation": "heritage_designation",
+    "target_label": "object of tangible cultural heritage of Uzbekistan"
+  },
+  {
+    "source": "bukhara-kalon-minaret",
+    "source_qid": "Q132478950",
+    "relation": "material",
+    "target_label": "oil paint"
+  },
+  {
+    "source": "bukhara-kalon-minaret",
+    "source_qid": "Q132478950",
+    "relation": "material",
+    "target_label": "canvas"
+  },
+  {
+    "source": "khiva-ichan-kala",
+    "source_qid": "Q535577",
+    "relation": "part_of",
+    "target_label": "list of World Heritage Sites in Northern and Central Asia"
+  },
+  {
+    "source": "khiva-ichan-kala",
+    "source_qid": "Q535577",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "bezeklik-caves",
+    "source_qid": "Q980774",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "bamyan-buddhas",
+    "source_qid": "Q484458",
+    "relation": "movement",
+    "target_label": "Greco-Buddhist art"
+  },
+  {
+    "source": "bamyan-buddhas",
+    "source_qid": "Q484458",
+    "relation": "architectural_style",
+    "target_label": "Greco-Buddhist art"
+  },
+  {
+    "source": "bamyan-buddhas",
+    "source_qid": "Q484458",
+    "relation": "material",
+    "target_label": "sandstone"
+  },
+  {
+    "source": "bamyan-buddhas",
+    "source_qid": "Q484458",
+    "relation": "material",
+    "target_label": "stucco"
+  },
+  {
+    "source": "bamyan-buddhas",
+    "source_qid": "Q484458",
+    "relation": "part_of",
+    "target_label": "Cultural Landscape and Archaeological Remains of the Bamiyan Valley"
+  },
+  {
+    "source": "bamyan-buddhas",
+    "source_qid": "Q484458",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "nan-madol",
+    "source_qid": "Q846967",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "nan-madol",
+    "source_qid": "Q846967",
+    "relation": "heritage_designation",
+    "target_label": "National Historic Landmark"
+  },
+  {
+    "source": "nan-madol",
+    "source_qid": "Q846967",
+    "relation": "heritage_designation",
+    "target_label": "National Register of Historic Places listed place"
+  },
+  {
+    "source": "newgrange",
+    "source_qid": "Q339503",
+    "relation": "material",
+    "target_label": "earth mortar"
+  },
+  {
+    "source": "newgrange",
+    "source_qid": "Q339503",
+    "relation": "part_of",
+    "target_label": "Brú na Bóinne"
+  },
+  {
+    "source": "newgrange",
+    "source_qid": "Q339503",
+    "relation": "heritage_designation",
+    "target_label": "national monument of Ireland"
+  },
+  {
+    "source": "gobekli-tepe",
+    "source_qid": "Q214944",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "catalhoyuk",
+    "source_qid": "Q192522",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "hattusa",
+    "source_qid": "Q181007",
+    "relation": "part_of",
+    "target_label": "Hattusha: the Hittite Capital"
+  },
+  {
+    "source": "hattusa",
+    "source_qid": "Q181007",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "ur-ziggurat",
+    "source_qid": "Q202927",
+    "relation": "part_of",
+    "target_label": "Ur"
+  },
+  {
+    "source": "ishtar-gate",
+    "source_qid": "Q26082",
+    "relation": "part_of",
+    "target_label": "Babylon"
+  },
+  {
+    "source": "ephesus",
+    "source_qid": "Q47611",
+    "relation": "part_of",
+    "target_label": "Ephesus"
+  },
+  {
+    "source": "ephesus",
+    "source_qid": "Q47611",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "jerash",
+    "source_qid": "Q31565",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "leptis-magna",
+    "source_qid": "Q191504",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "volubilis",
+    "source_qid": "Q391215",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "volubilis",
+    "source_qid": "Q391215",
+    "relation": "heritage_designation",
+    "target_label": "Moroccan cultural heritage"
+  },
+  {
+    "source": "timgad",
+    "source_qid": "Q459629",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "timgad",
+    "source_qid": "Q459629",
+    "relation": "heritage_designation",
+    "target_label": "Cultural heritage monuments in Algeria"
+  },
+  {
+    "source": "maijishan-grottoes",
+    "source_qid": "Q1885375",
+    "relation": "part_of",
+    "target_label": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor"
+  },
+  {
+    "source": "maijishan-grottoes",
+    "source_qid": "Q1885375",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "maijishan-grottoes",
+    "source_qid": "Q1885375",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "lingyin-temple",
+    "source_qid": "Q1070228",
+    "relation": "architectural_style",
+    "target_label": "Chinese architecture"
+  },
+  {
+    "source": "lingyin-temple",
+    "source_qid": "Q1070228",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "lingyin-temple",
+    "source_qid": "Q1070228",
+    "relation": "heritage_designation",
+    "target_label": "National Key Buddhist Temples in Han Chinese Area"
+  },
+  {
+    "source": "yongle-palace",
+    "source_qid": "Q2600698",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "nanchan-temple",
+    "source_qid": "Q1239887",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "foguang-temple",
+    "source_qid": "Q44615",
+    "relation": "part_of",
+    "target_label": "Mount Wutai"
+  },
+  {
+    "source": "foguang-temple",
+    "source_qid": "Q44615",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "foguang-temple",
+    "source_qid": "Q44615",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "yingxian-pagoda",
+    "source_qid": "Q117697",
+    "relation": "material",
+    "target_label": "wood"
+  },
+  {
+    "source": "yingxian-pagoda",
+    "source_qid": "Q117697",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "jokhang-temple",
+    "source_qid": "Q735914",
+    "relation": "part_of",
+    "target_label": "World Heritage Sites in Tibet"
+  },
+  {
+    "source": "jokhang-temple",
+    "source_qid": "Q735914",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "jokhang-temple",
+    "source_qid": "Q735914",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "dujiangyan",
+    "source_qid": "Q824157",
+    "relation": "part_of",
+    "target_label": "Qingchengshan-Dujiangyan National Park"
+  },
+  {
+    "source": "dujiangyan",
+    "source_qid": "Q824157",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "ancient-city-lijiang",
+    "source_qid": "Q618394",
+    "relation": "part_of",
+    "target_label": "Old Town of Lijiang"
+  },
+  {
+    "source": "ancient-city-lijiang",
+    "source_qid": "Q618394",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "longhua-temple",
+    "source_qid": "Q41912",
+    "relation": "architectural_style",
+    "target_label": "Chinese architecture"
+  },
+  {
+    "source": "longhua-temple",
+    "source_qid": "Q41912",
+    "relation": "heritage_designation",
+    "target_label": "National Key Buddhist Temples in Han Chinese Area"
+  },
+  {
+    "source": "longhua-temple",
+    "source_qid": "Q41912",
+    "relation": "heritage_designation",
+    "target_label": "Shanghai Cultural Relics Protection Unit"
+  },
+  {
+    "source": "great-wall-mutianyu",
+    "source_qid": "Q212610",
+    "relation": "part_of",
+    "target_label": "Great Wall of China"
+  },
+  {
+    "source": "toshogu-shrine",
+    "source_qid": "Q696641",
+    "relation": "part_of",
+    "target_label": "Shrines and Temples of Nikkō"
+  },
+  {
+    "source": "toshogu-shrine",
+    "source_qid": "Q696641",
+    "relation": "part_of",
+    "target_label": "Tochigi no Hyakusama"
+  },
+  {
+    "source": "toshogu-shrine",
+    "source_qid": "Q696641",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "toshogu-shrine",
+    "source_qid": "Q696641",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "toshogu-shrine",
+    "source_qid": "Q696641",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "ryoan-ji",
+    "source_qid": "Q587371",
+    "relation": "part_of",
+    "target_label": "Historic Monuments of Ancient Kyoto"
+  },
+  {
+    "source": "ryoan-ji",
+    "source_qid": "Q587371",
+    "relation": "heritage_designation",
+    "target_label": "Important Cultural Property of Japan"
+  },
+  {
+    "source": "ryoan-ji",
+    "source_qid": "Q587371",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "ryoan-ji",
+    "source_qid": "Q587371",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "ryoan-ji",
+    "source_qid": "Q587371",
+    "relation": "heritage_designation",
+    "target_label": "Special Place of Scenic Beauty"
+  },
+  {
+    "source": "ginkaku-ji",
+    "source_qid": "Q257473",
+    "relation": "part_of",
+    "target_label": "Historic Monuments of Ancient Kyoto"
+  },
+  {
+    "source": "ginkaku-ji",
+    "source_qid": "Q257473",
+    "relation": "part_of",
+    "target_label": "Shinbutsu Reijō Junpai no Michi"
+  },
+  {
+    "source": "ginkaku-ji",
+    "source_qid": "Q257473",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "ginkaku-ji",
+    "source_qid": "Q257473",
+    "relation": "heritage_designation",
+    "target_label": "Special Historic Site"
+  },
+  {
+    "source": "ginkaku-ji",
+    "source_qid": "Q257473",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "ginkaku-ji",
+    "source_qid": "Q257473",
+    "relation": "heritage_designation",
+    "target_label": "Special Place of Scenic Beauty"
+  },
+  {
+    "source": "fushimi-inari",
+    "source_qid": "Q714828",
+    "relation": "architectural_style",
+    "target_label": "nagare-zukuri"
+  },
+  {
+    "source": "fushimi-inari",
+    "source_qid": "Q714828",
+    "relation": "part_of",
+    "target_label": "Twenty-Two Shrines"
+  },
+  {
+    "source": "fushimi-inari",
+    "source_qid": "Q714828",
+    "relation": "part_of",
+    "target_label": "Shinbutsu Reijō Junpai no Michi"
+  },
+  {
+    "source": "fushimi-inari",
+    "source_qid": "Q714828",
+    "relation": "part_of",
+    "target_label": "List of Shikinaisha in Yamashiro Province"
+  },
+  {
+    "source": "fushimi-inari",
+    "source_qid": "Q714828",
+    "relation": "heritage_designation",
+    "target_label": "Important Cultural Property of Japan"
+  },
+  {
+    "source": "matsumoto-castle",
+    "source_qid": "Q739612",
+    "relation": "part_of",
+    "target_label": "100 Fine Castles of Japan"
+  },
+  {
+    "source": "matsumoto-castle",
+    "source_qid": "Q739612",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "matsumoto-castle",
+    "source_qid": "Q739612",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "senso-ji",
+    "source_qid": "Q615183",
+    "relation": "part_of",
+    "target_label": "Bandō Sanjūsankasho"
+  },
+  {
+    "source": "senso-ji",
+    "source_qid": "Q615183",
+    "relation": "part_of",
+    "target_label": "Three Major Kannon Temples in Japan"
+  },
+  {
+    "source": "senso-ji",
+    "source_qid": "Q615183",
+    "relation": "part_of",
+    "target_label": "Edo Sanjūsankasho"
+  },
+  {
+    "source": "senso-ji",
+    "source_qid": "Q615183",
+    "relation": "part_of",
+    "target_label": "Q11557223"
+  },
+  {
+    "source": "jongmyo",
+    "source_qid": "Q490497",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "jongmyo",
+    "source_qid": "Q490497",
+    "relation": "heritage_designation",
+    "target_label": "Historic sites of South Korea"
+  },
+  {
+    "source": "namhansanseong",
+    "source_qid": "Q562529",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "namhansanseong",
+    "source_qid": "Q562529",
+    "relation": "heritage_designation",
+    "target_label": "Historic sites of South Korea"
+  },
+  {
+    "source": "gyeongju-tumuli",
+    "source_qid": "Q495241",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "beng-mealea",
+    "source_qid": "Q817162",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "phnom-bakheng",
+    "source_qid": "Q578075",
+    "relation": "part_of",
+    "target_label": "Angkor"
+  },
+  {
+    "source": "wat-arun",
+    "source_qid": "Q724970",
+    "relation": "heritage_designation",
+    "target_label": "registered Thai historic site"
+  },
+  {
+    "source": "wat-pho",
+    "source_qid": "Q1059910",
+    "relation": "heritage_designation",
+    "target_label": "registered Thai historic site"
+  },
+  {
+    "source": "hoi-an",
+    "source_qid": "Q5965459",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "nalanda",
+    "source_qid": "Q216243",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "nalanda",
+    "source_qid": "Q216243",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "mahabalipuram",
+    "source_qid": "Q3522747",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "badami-caves",
+    "source_qid": "Q825236",
+    "relation": "architectural_style",
+    "target_label": "rock-cut architecture in India"
+  },
+  {
+    "source": "badami-caves",
+    "source_qid": "Q825236",
+    "relation": "architectural_style",
+    "target_label": "Badami Chalukya architecture"
+  },
+  {
+    "source": "elephanta-caves",
+    "source_qid": "Q649384",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "elephanta-caves",
+    "source_qid": "Q649384",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "sun-temple-modhera",
+    "source_qid": "Q2570737",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "sun-temple-modhera",
+    "source_qid": "Q2570737",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "rani-ki-vav",
+    "source_qid": "Q7293002",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "rani-ki-vav",
+    "source_qid": "Q7293002",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "rani-ki-vav",
+    "source_qid": "Q7293002",
+    "relation": "heritage_designation",
+    "target_label": "Water Heritage Site"
+  },
+  {
+    "source": "humayuns-tomb",
+    "source_qid": "Q189648",
+    "relation": "architectural_style",
+    "target_label": "Mughal architecture"
+  },
+  {
+    "source": "humayuns-tomb",
+    "source_qid": "Q189648",
+    "relation": "material",
+    "target_label": "sandstone"
+  },
+  {
+    "source": "humayuns-tomb",
+    "source_qid": "Q189648",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "humayuns-tomb",
+    "source_qid": "Q189648",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "agra-fort",
+    "source_qid": "Q171857",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "agra-fort",
+    "source_qid": "Q171857",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "jantar-mantar-jaipur",
+    "source_qid": "Q508634",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "jantar-mantar-jaipur",
+    "source_qid": "Q508634",
+    "relation": "heritage_designation",
+    "target_label": "State Protected Monument"
+  },
+  {
+    "source": "dambulla-cave-temple",
+    "source_qid": "Q45690",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "pashupatinath",
+    "source_qid": "Q380384",
+    "relation": "part_of",
+    "target_label": "Kathmandu Valley"
+  },
+  {
+    "source": "pashupatinath",
+    "source_qid": "Q380384",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "harappa",
+    "source_qid": "Q185562",
+    "relation": "part_of",
+    "target_label": "Indus Valley Civilization"
+  },
+  {
+    "source": "harappa",
+    "source_qid": "Q185562",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "amber-fort",
+    "source_qid": "Q456817",
+    "relation": "material",
+    "target_label": "sandstone"
+  },
+  {
+    "source": "amber-fort",
+    "source_qid": "Q456817",
+    "relation": "part_of",
+    "target_label": "Hill Forts of Rajasthan"
+  },
+  {
+    "source": "amber-fort",
+    "source_qid": "Q456817",
+    "relation": "heritage_designation",
+    "target_label": "State Protected Monument"
+  },
+  {
+    "source": "amber-fort",
+    "source_qid": "Q456817",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "prophets-mosque",
+    "source_qid": "Q188903",
+    "relation": "influenced_by",
+    "target_label": "Confucius"
+  },
+  {
+    "source": "prophets-mosque",
+    "source_qid": "Q188903",
+    "relation": "influenced_by",
+    "target_label": "Zisi"
+  },
+  {
+    "source": "selimiye-mosque",
+    "source_qid": "Q184534",
+    "relation": "architect",
+    "target_label": "Mimar Sinan"
+  },
+  {
+    "source": "selimiye-mosque",
+    "source_qid": "Q184534",
+    "relation": "architectural_style",
+    "target_label": "Ottoman architecture"
+  },
+  {
+    "source": "selimiye-mosque",
+    "source_qid": "Q184534",
+    "relation": "material",
+    "target_label": "dimension stone"
+  },
+  {
+    "source": "selimiye-mosque",
+    "source_qid": "Q184534",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "hassan-ii-mosque",
+    "source_qid": "Q41346",
+    "relation": "architect",
+    "target_label": "Michel Pinseau"
+  },
+  {
+    "source": "hassan-ii-mosque",
+    "source_qid": "Q41346",
+    "relation": "architectural_style",
+    "target_label": "Moorish architecture"
+  },
+  {
+    "source": "imam-ali-shrine",
+    "source_qid": "Q1088033",
+    "relation": "part_of",
+    "target_label": "Gozo Region (Għawdex)"
+  },
+  {
+    "source": "sheikh-lotfollah-mosque",
+    "source_qid": "Q856356",
+    "relation": "architect",
+    "target_label": "Bahāʾ al-dīn al-ʿĀmilī"
+  },
+  {
+    "source": "sheikh-lotfollah-mosque",
+    "source_qid": "Q856356",
+    "relation": "architectural_style",
+    "target_label": "Safavid architecture"
+  },
+  {
+    "source": "sheikh-lotfollah-mosque",
+    "source_qid": "Q856356",
+    "relation": "material",
+    "target_label": "stone"
+  },
+  {
+    "source": "sheikh-lotfollah-mosque",
+    "source_qid": "Q856356",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "sheikh-lotfollah-mosque",
+    "source_qid": "Q856356",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "sheikh-lotfollah-mosque",
+    "source_qid": "Q856356",
+    "relation": "material",
+    "target_label": "mortar"
+  },
+  {
+    "source": "sheikh-lotfollah-mosque",
+    "source_qid": "Q856356",
+    "relation": "material",
+    "target_label": "tile"
+  },
+  {
+    "source": "sheikh-lotfollah-mosque",
+    "source_qid": "Q856356",
+    "relation": "heritage_designation",
+    "target_label": "Iranian National Heritage"
+  },
+  {
+    "source": "ctesiphon-arch",
+    "source_qid": "Q1486703",
+    "relation": "architectural_style",
+    "target_label": "Sasanian architecture"
+  },
+  {
+    "source": "ctesiphon-arch",
+    "source_qid": "Q1486703",
+    "relation": "architectural_style",
+    "target_label": "Parthian architecture"
+  },
+  {
+    "source": "ctesiphon-arch",
+    "source_qid": "Q1486703",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "ctesiphon-arch",
+    "source_qid": "Q1486703",
+    "relation": "part_of",
+    "target_label": "Ctesiphon"
+  },
+  {
+    "source": "samarqand-bibi-khanum",
+    "source_qid": "Q679218",
+    "relation": "architectural_style",
+    "target_label": "Azari style"
+  },
+  {
+    "source": "samarqand-bibi-khanum",
+    "source_qid": "Q679218",
+    "relation": "heritage_designation",
+    "target_label": "object of tangible cultural heritage of Uzbekistan"
+  },
+  {
+    "source": "gur-e-amir",
+    "source_qid": "Q1256223",
+    "relation": "architectural_style",
+    "target_label": "Timurid architecture"
+  },
+  {
+    "source": "gur-e-amir",
+    "source_qid": "Q1256223",
+    "relation": "part_of",
+    "target_label": "Samarkand – Crossroad of Cultures"
+  },
+  {
+    "source": "gur-e-amir",
+    "source_qid": "Q1256223",
+    "relation": "heritage_designation",
+    "target_label": "object of tangible cultural heritage of Uzbekistan"
+  },
+  {
+    "source": "byblos",
+    "source_qid": "Q173532",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "masada",
+    "source_qid": "Q186312",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "church-holy-sepulchre",
+    "source_qid": "Q187702",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "church-holy-sepulchre",
+    "source_qid": "Q187702",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "church-holy-sepulchre",
+    "source_qid": "Q187702",
+    "relation": "architectural_style",
+    "target_label": "Early Christian architecture"
+  },
+  {
+    "source": "church-holy-sepulchre",
+    "source_qid": "Q187702",
+    "relation": "material",
+    "target_label": "rock"
+  },
+  {
+    "source": "church-of-st-george-lalibela",
+    "source_qid": "Q7971367",
+    "relation": "part_of",
+    "target_label": "Monolithic churches in Lalibela"
+  },
+  {
+    "source": "benin-walls",
+    "source_qid": "Q122224092",
+    "relation": "part_of",
+    "target_label": "National Commission for Museums and Monuments"
+  },
+  {
+    "source": "benin-walls",
+    "source_qid": "Q122224092",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "zanzibar-stone-town",
+    "source_qid": "Q844417",
+    "relation": "architectural_style",
+    "target_label": "Islamic architecture"
+  },
+  {
+    "source": "zanzibar-stone-town",
+    "source_qid": "Q844417",
+    "relation": "architectural_style",
+    "target_label": "architecture of Iran"
+  },
+  {
+    "source": "zanzibar-stone-town",
+    "source_qid": "Q844417",
+    "relation": "architectural_style",
+    "target_label": "Swahili culture"
+  },
+  {
+    "source": "zanzibar-stone-town",
+    "source_qid": "Q844417",
+    "relation": "part_of",
+    "target_label": "Zanzibar City"
+  },
+  {
+    "source": "zanzibar-stone-town",
+    "source_qid": "Q844417",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "mapungubwe",
+    "source_qid": "Q31405553",
+    "relation": "part_of",
+    "target_label": "Mapungubwe Cultural Landscape"
+  },
+  {
+    "source": "mosque-of-larabanga",
+    "source_qid": "Q490898",
+    "relation": "architectural_style",
+    "target_label": "Sudano-Sahelian architecture"
+  },
+  {
+    "source": "mosque-of-larabanga",
+    "source_qid": "Q490898",
+    "relation": "material",
+    "target_label": "adobe"
+  },
+  {
+    "source": "mosque-of-larabanga",
+    "source_qid": "Q490898",
+    "relation": "heritage_designation",
+    "target_label": "Ghana’s material cultural heritage"
+  },
+  {
+    "source": "tomb-of-askia",
+    "source_qid": "Q503823",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "kasbah-ait-benhaddou",
+    "source_qid": "Q309436",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "kasbah-ait-benhaddou",
+    "source_qid": "Q309436",
+    "relation": "heritage_designation",
+    "target_label": "Moroccan cultural heritage"
+  },
+  {
+    "source": "calakmul",
+    "source_qid": "Q272771",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "calakmul",
+    "source_qid": "Q272771",
+    "relation": "heritage_designation",
+    "target_label": "Cultural property under special protection"
+  },
+  {
+    "source": "mitla",
+    "source_qid": "Q1366027",
+    "relation": "part_of",
+    "target_label": "Prehistoric Caves of Yagul and Mitla in the Central Valley of Oaxaca"
+  },
+  {
+    "source": "ciudad-perdida",
+    "source_qid": "Q1094367",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "serpent-mound",
+    "source_qid": "Q968802",
+    "relation": "heritage_designation",
+    "target_label": "National Historic Landmark"
+  },
+  {
+    "source": "serpent-mound",
+    "source_qid": "Q968802",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "serpent-mound",
+    "source_qid": "Q968802",
+    "relation": "heritage_designation",
+    "target_label": "National Register of Historic Places listed place"
+  },
+  {
+    "source": "aachen-cathedral",
+    "source_qid": "Q5908",
+    "relation": "architect",
+    "target_label": "Odo of Metz"
+  },
+  {
+    "source": "aachen-cathedral",
+    "source_qid": "Q5908",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "aachen-cathedral",
+    "source_qid": "Q5908",
+    "relation": "architectural_style",
+    "target_label": "Pre-Romanesque architecture"
+  },
+  {
+    "source": "aachen-cathedral",
+    "source_qid": "Q5908",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "aachen-cathedral",
+    "source_qid": "Q5908",
+    "relation": "heritage_designation",
+    "target_label": "architectural heritage monument in North Rhine-Westphalia"
+  },
+  {
+    "source": "speyer-cathedral",
+    "source_qid": "Q22720",
+    "relation": "architect",
+    "target_label": "Otto of Bamberg"
+  },
+  {
+    "source": "speyer-cathedral",
+    "source_qid": "Q22720",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "speyer-cathedral",
+    "source_qid": "Q22720",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "durham-cathedral",
+    "source_qid": "Q746207",
+    "relation": "architectural_style",
+    "target_label": "Norman architecture"
+  },
+  {
+    "source": "durham-cathedral",
+    "source_qid": "Q746207",
+    "relation": "part_of",
+    "target_label": "Durham Castle and Cathedral"
+  },
+  {
+    "source": "durham-cathedral",
+    "source_qid": "Q746207",
+    "relation": "heritage_designation",
+    "target_label": "Grade I listed building"
+  },
+  {
+    "source": "durham-cathedral",
+    "source_qid": "Q746207",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "architect",
+    "target_label": "William of Sens"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "architect",
+    "target_label": "William the Englishman"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "architectural_style",
+    "target_label": "Gothic art"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "architectural_style",
+    "target_label": "Norman architecture"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "architectural_style",
+    "target_label": "English Gothic architecture"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "material",
+    "target_label": "stone"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "part_of",
+    "target_label": "Canterbury Cathedral, St Augustine's Abbey, and St Martin's Church"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "heritage_designation",
+    "target_label": "Grade I listed building"
+  },
+  {
+    "source": "canterbury-cathedral",
+    "source_qid": "Q29265",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "reims-cathedral",
+    "source_qid": "Q206823",
+    "relation": "architect",
+    "target_label": "Jean d'Orbais"
+  },
+  {
+    "source": "reims-cathedral",
+    "source_qid": "Q206823",
+    "relation": "architectural_style",
+    "target_label": "classic gothic"
+  },
+  {
+    "source": "reims-cathedral",
+    "source_qid": "Q206823",
+    "relation": "part_of",
+    "target_label": "Cathedral of Notre-Dame, Former Abbey of Saint-Rémi and Palace of Tau, Reims"
+  },
+  {
+    "source": "reims-cathedral",
+    "source_qid": "Q206823",
+    "relation": "heritage_designation",
+    "target_label": "classified historical monument"
+  },
+  {
+    "source": "palazzo-ducale-venice",
+    "source_qid": "Q52199217",
+    "relation": "material",
+    "target_label": "oil paint"
+  },
+  {
+    "source": "palazzo-ducale-venice",
+    "source_qid": "Q52199217",
+    "relation": "material",
+    "target_label": "canvas"
+  },
+  {
+    "source": "siena-cathedral",
+    "source_qid": "Q282554",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "siena-cathedral",
+    "source_qid": "Q282554",
+    "relation": "part_of",
+    "target_label": "Historic Centre of Siena"
+  },
+  {
+    "source": "uffizi",
+    "source_qid": "Q51252",
+    "relation": "architect",
+    "target_label": "Giorgio Vasari"
+  },
+  {
+    "source": "uffizi",
+    "source_qid": "Q51252",
+    "relation": "architect",
+    "target_label": "Bernardo Buontalenti"
+  },
+  {
+    "source": "uffizi",
+    "source_qid": "Q51252",
+    "relation": "architect",
+    "target_label": "Alfonso Parigi"
+  },
+  {
+    "source": "kremlin",
+    "source_qid": "Q2309202",
+    "relation": "material",
+    "target_label": "gold"
+  },
+  {
+    "source": "kremlin",
+    "source_qid": "Q2309202",
+    "relation": "material",
+    "target_label": "glass"
+  },
+  {
+    "source": "kremlin",
+    "source_qid": "Q2309202",
+    "relation": "material",
+    "target_label": "onyx"
+  },
+  {
+    "source": "kremlin",
+    "source_qid": "Q2309202",
+    "relation": "material",
+    "target_label": "vitreous enamel"
+  },
+  {
+    "source": "st-basils-cathedral",
+    "source_qid": "Q129846",
+    "relation": "architect",
+    "target_label": "Postnik Yakovlev"
+  },
+  {
+    "source": "st-basils-cathedral",
+    "source_qid": "Q129846",
+    "relation": "architectural_style",
+    "target_label": "Russian architecture"
+  },
+  {
+    "source": "st-basils-cathedral",
+    "source_qid": "Q129846",
+    "relation": "architectural_style",
+    "target_label": "tented-roof church"
+  },
+  {
+    "source": "st-basils-cathedral",
+    "source_qid": "Q129846",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "st-basils-cathedral",
+    "source_qid": "Q129846",
+    "relation": "heritage_designation",
+    "target_label": "federal cultural heritage site in Russia"
+  },
+  {
+    "source": "alhambra-court-lions",
+    "source_qid": "Q10282",
+    "relation": "part_of",
+    "target_label": "Pamplona metropolitan area"
+  },
+  {
+    "source": "alhambra-court-lions",
+    "source_qid": "Q10282",
+    "relation": "part_of",
+    "target_label": "Mixed Zone of Navarre"
+  },
+  {
+    "source": "dubrovnik-walls",
+    "source_qid": "Q931733",
+    "relation": "part_of",
+    "target_label": "Old city (Dubrovnik)"
+  },
+  {
+    "source": "dubrovnik-walls",
+    "source_qid": "Q931733",
+    "relation": "heritage_designation",
+    "target_label": "Category:Cultural heritage monuments in Croatia"
+  },
+  {
+    "source": "dubrovnik-walls",
+    "source_qid": "Q931733",
+    "relation": "heritage_designation",
+    "target_label": "Cultural Heritage in Croatia"
+  },
+  {
+    "source": "conwy-castle",
+    "source_qid": "Q756830",
+    "relation": "architect",
+    "target_label": "James of Saint George"
+  },
+  {
+    "source": "conwy-castle",
+    "source_qid": "Q756830",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "conwy-castle",
+    "source_qid": "Q756830",
+    "relation": "part_of",
+    "target_label": "Conwy Castle and Town Walls"
+  },
+  {
+    "source": "conwy-castle",
+    "source_qid": "Q756830",
+    "relation": "heritage_designation",
+    "target_label": "scheduled monument"
+  },
+  {
+    "source": "conwy-castle",
+    "source_qid": "Q756830",
+    "relation": "heritage_designation",
+    "target_label": "Grade I listed building"
+  },
+  {
+    "source": "conwy-castle",
+    "source_qid": "Q756830",
+    "relation": "heritage_designation",
+    "target_label": "National Monuments of Wales"
+  },
+  {
+    "source": "skellig-michael",
+    "source_qid": "Q207193",
+    "relation": "part_of",
+    "target_label": "Skellig Islands"
+  },
+  {
+    "source": "skellig-michael",
+    "source_qid": "Q207193",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "skellig-michael",
+    "source_qid": "Q207193",
+    "relation": "heritage_designation",
+    "target_label": "national monument of Ireland"
+  },
+  {
+    "source": "borgund-stave-church",
+    "source_qid": "Q755010",
+    "relation": "architectural_style",
+    "target_label": "stave church"
+  },
+  {
+    "source": "borgund-stave-church",
+    "source_qid": "Q755010",
+    "relation": "material",
+    "target_label": "pine"
+  },
+  {
+    "source": "borgund-stave-church",
+    "source_qid": "Q755010",
+    "relation": "material",
+    "target_label": "ore-pine"
+  },
+  {
+    "source": "borgund-stave-church",
+    "source_qid": "Q755010",
+    "relation": "heritage_designation",
+    "target_label": "cultural heritage preservation in Norway"
+  },
+  {
+    "source": "rila-monastery",
+    "source_qid": "Q64617589",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "temple-of-hera-paestum",
+    "source_qid": "Q3555920",
+    "relation": "architectural_style",
+    "target_label": "Doric order"
+  },
+  {
+    "source": "temple-of-artemis",
+    "source_qid": "Q43018",
+    "relation": "architect",
+    "target_label": "Chersiphron"
+  },
+  {
+    "source": "temple-of-artemis",
+    "source_qid": "Q43018",
+    "relation": "architect",
+    "target_label": "Paeonius of Ephesus"
+  },
+  {
+    "source": "temple-of-artemis",
+    "source_qid": "Q43018",
+    "relation": "architectural_style",
+    "target_label": "ancient Greek architecture"
+  },
+  {
+    "source": "temple-of-artemis",
+    "source_qid": "Q43018",
+    "relation": "part_of",
+    "target_label": "Seven Wonders of the Ancient World"
+  },
+  {
+    "source": "temple-of-artemis",
+    "source_qid": "Q43018",
+    "relation": "part_of",
+    "target_label": "Ephesus"
+  },
+  {
+    "source": "temple-of-artemis",
+    "source_qid": "Q43018",
+    "relation": "part_of",
+    "target_label": "Artemision (Ephesus)"
+  },
+  {
+    "source": "temple-of-artemis",
+    "source_qid": "Q43018",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "olympia",
+    "source_qid": "Q38888",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "olympia",
+    "source_qid": "Q38888",
+    "relation": "heritage_designation",
+    "target_label": "archaeological site in Greece"
+  },
+  {
+    "source": "altar-of-pergamon",
+    "source_qid": "Q158058",
+    "relation": "movement",
+    "target_label": "Hellenistic art"
+  },
+  {
+    "source": "altar-of-pergamon",
+    "source_qid": "Q158058",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "ara-pacis",
+    "source_qid": "Q623612",
+    "relation": "architectural_style",
+    "target_label": "ancient Roman architecture"
+  },
+  {
+    "source": "herculaneum",
+    "source_qid": "Q178813",
+    "relation": "part_of",
+    "target_label": "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata"
+  },
+  {
+    "source": "herculaneum",
+    "source_qid": "Q178813",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "villa-adriana",
+    "source_qid": "Q272777",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "arch-of-constantine",
+    "source_qid": "Q5786",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "arch-of-constantine",
+    "source_qid": "Q5786",
+    "relation": "material",
+    "target_label": "spolia"
+  },
+  {
+    "source": "arch-of-constantine",
+    "source_qid": "Q5786",
+    "relation": "part_of",
+    "target_label": "archaeological park of Colosseum"
+  },
+  {
+    "source": "arch-of-constantine",
+    "source_qid": "Q5786",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "split-cathedral",
+    "source_qid": "Q1268475",
+    "relation": "architectural_style",
+    "target_label": "ancient Roman architecture"
+  },
+  {
+    "source": "split-cathedral",
+    "source_qid": "Q1268475",
+    "relation": "architectural_style",
+    "target_label": "Pre-Romanesque architecture"
+  },
+  {
+    "source": "shah-i-zinda",
+    "source_qid": "Q671935",
+    "relation": "heritage_designation",
+    "target_label": "object of tangible cultural heritage of Uzbekistan"
+  },
+  {
+    "source": "mausoleum-of-khoja-ahmed-yasawi",
+    "source_qid": "Q46069",
+    "relation": "architectural_style",
+    "target_label": "Timurid architecture"
+  },
+  {
+    "source": "mausoleum-of-khoja-ahmed-yasawi",
+    "source_qid": "Q46069",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "mausoleum-of-khoja-ahmed-yasawi",
+    "source_qid": "Q46069",
+    "relation": "part_of",
+    "target_label": "list of World Heritage Sites in Northern and Central Asia"
+  },
+  {
+    "source": "mausoleum-of-khoja-ahmed-yasawi",
+    "source_qid": "Q46069",
+    "relation": "part_of",
+    "target_label": "Azret-Sultan"
+  },
+  {
+    "source": "mausoleum-of-khoja-ahmed-yasawi",
+    "source_qid": "Q46069",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "mausoleum-of-khoja-ahmed-yasawi",
+    "source_qid": "Q46069",
+    "relation": "heritage_designation",
+    "target_label": "Q4343708"
+  },
+  {
+    "source": "minaret-of-jam",
+    "source_qid": "Q192981",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "minaret-of-jam",
+    "source_qid": "Q192981",
+    "relation": "part_of",
+    "target_label": "Minaret and Archaeological Remains of Jam"
+  },
+  {
+    "source": "minaret-of-jam",
+    "source_qid": "Q192981",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "kyzylkum-caravanserai",
+    "source_qid": "Q4386673",
+    "relation": "architectural_style",
+    "target_label": "architecture of Iran"
+  },
+  {
+    "source": "kyzylkum-caravanserai",
+    "source_qid": "Q4386673",
+    "relation": "part_of",
+    "target_label": "list of World Heritage Sites in Northern and Central Asia"
+  },
+  {
+    "source": "kyzylkum-caravanserai",
+    "source_qid": "Q4386673",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "kyzylkum-caravanserai",
+    "source_qid": "Q4386673",
+    "relation": "heritage_designation",
+    "target_label": "object of tangible cultural heritage of Uzbekistan"
+  },
+  {
+    "source": "derinkuyu",
+    "source_qid": "Q1328958",
+    "relation": "part_of",
+    "target_label": "Göreme National Park and the Rock Sites of Cappadocia"
+  },
+  {
+    "source": "derinkuyu",
+    "source_qid": "Q1328958",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "meteora",
+    "source_qid": "Q19858",
+    "relation": "part_of",
+    "target_label": "Linkin Park albums discography"
+  },
+  {
+    "source": "maltese-temples",
+    "source_qid": "Q753383",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "nuraghe-su-nuraxi",
+    "source_qid": "Q253241",
+    "relation": "part_of",
+    "target_label": "Bronze Age"
+  },
+  {
+    "source": "nuraghe-su-nuraxi",
+    "source_qid": "Q253241",
+    "relation": "part_of",
+    "target_label": "Nuragic civilization"
+  },
+  {
+    "source": "nuraghe-su-nuraxi",
+    "source_qid": "Q253241",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "nuraghe-su-nuraxi",
+    "source_qid": "Q253241",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "skara-brae",
+    "source_qid": "Q816437",
+    "relation": "part_of",
+    "target_label": "Heart of Neolithic Orkney"
+  },
+  {
+    "source": "skara-brae",
+    "source_qid": "Q816437",
+    "relation": "heritage_designation",
+    "target_label": "scheduled monument"
+  },
+  {
+    "source": "skara-brae",
+    "source_qid": "Q816437",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "tholos-of-atreus",
+    "source_qid": "Q1262524",
+    "relation": "heritage_designation",
+    "target_label": "archaeological site in Greece"
+  },
+  {
+    "source": "choirokoitia",
+    "source_qid": "Q5104086",
+    "relation": "part_of",
+    "target_label": "Larnaca District"
+  },
+  {
+    "source": "church-of-nativity",
+    "source_qid": "Q194504",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "church-of-nativity",
+    "source_qid": "Q194504",
+    "relation": "architectural_style",
+    "target_label": "Early Christian architecture"
+  },
+  {
+    "source": "church-of-nativity",
+    "source_qid": "Q194504",
+    "relation": "material",
+    "target_label": "rock"
+  },
+  {
+    "source": "church-of-nativity",
+    "source_qid": "Q194504",
+    "relation": "part_of",
+    "target_label": "Birthplace of Jesus: Church of the Nativity and the Pilgrimage Route, Bethlehem"
+  },
+  {
+    "source": "church-of-nativity",
+    "source_qid": "Q194504",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "santa-sofia-istanbul",
+    "source_qid": "Q216511",
+    "relation": "architectural_style",
+    "target_label": "Byzantine architecture"
+  },
+  {
+    "source": "wieliczka-salt-mine",
+    "source_qid": "Q454019",
+    "relation": "part_of",
+    "target_label": "Wieliczka and Bochnia Royal Salt Mines"
+  },
+  {
+    "source": "wieliczka-salt-mine",
+    "source_qid": "Q454019",
+    "relation": "heritage_designation",
+    "target_label": "Historical monument of Poland"
+  },
+  {
+    "source": "wieliczka-salt-mine",
+    "source_qid": "Q454019",
+    "relation": "heritage_designation",
+    "target_label": "immovable monument in Poland"
+  },
+  {
+    "source": "wieliczka-salt-mine",
+    "source_qid": "Q454019",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "avebury",
+    "source_qid": "Q661855",
+    "relation": "part_of",
+    "target_label": "Stonehenge, Avebury and Associated Sites"
+  },
+  {
+    "source": "avebury",
+    "source_qid": "Q661855",
+    "relation": "heritage_designation",
+    "target_label": "scheduled monument"
+  },
+  {
+    "source": "callanish-stones",
+    "source_qid": "Q3242938",
+    "relation": "heritage_designation",
+    "target_label": "scheduled monument"
+  },
+  {
+    "source": "kaiping-diaolou",
+    "source_qid": "Q16303641",
+    "relation": "part_of",
+    "target_label": "Himalayan Towers"
+  },
+  {
+    "source": "kaiping-diaolou",
+    "source_qid": "Q16303641",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "kaiping-diaolou",
+    "source_qid": "Q16303641",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "mount-emei",
+    "source_qid": "Q134927",
+    "relation": "part_of",
+    "target_label": "Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area"
+  },
+  {
+    "source": "mount-emei",
+    "source_qid": "Q134927",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "wulingyuan",
+    "source_qid": "Q4187",
+    "relation": "part_of",
+    "target_label": "Hunan"
+  },
+  {
+    "source": "wulingyuan",
+    "source_qid": "Q4187",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "grand-canal-china",
+    "source_qid": "Q31347",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "grand-canal-china",
+    "source_qid": "Q31347",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "porcelain-tower-nanjing",
+    "source_qid": "Q1063425",
+    "relation": "part_of",
+    "target_label": "Great Bao'en Temple"
+  },
+  {
+    "source": "osaka-castle",
+    "source_qid": "Q321242",
+    "relation": "material",
+    "target_label": "wood"
+  },
+  {
+    "source": "osaka-castle",
+    "source_qid": "Q321242",
+    "relation": "material",
+    "target_label": "concrete"
+  },
+  {
+    "source": "osaka-castle",
+    "source_qid": "Q321242",
+    "relation": "part_of",
+    "target_label": "100 Fine Castles of Japan"
+  },
+  {
+    "source": "osaka-castle",
+    "source_qid": "Q321242",
+    "relation": "part_of",
+    "target_label": "three great castles"
+  },
+  {
+    "source": "osaka-castle",
+    "source_qid": "Q321242",
+    "relation": "heritage_designation",
+    "target_label": "Important Cultural Property of Japan"
+  },
+  {
+    "source": "osaka-castle",
+    "source_qid": "Q321242",
+    "relation": "heritage_designation",
+    "target_label": "Special Historic Site"
+  },
+  {
+    "source": "osaka-castle",
+    "source_qid": "Q321242",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "izumo-taisha",
+    "source_qid": "Q696362",
+    "relation": "architectural_style",
+    "target_label": "Taisha-zukuri"
+  },
+  {
+    "source": "izumo-taisha",
+    "source_qid": "Q696362",
+    "relation": "material",
+    "target_label": "hinoki wood"
+  },
+  {
+    "source": "izumo-taisha",
+    "source_qid": "Q696362",
+    "relation": "part_of",
+    "target_label": "List of Shikinaisha in Izumo Province"
+  },
+  {
+    "source": "izumo-taisha",
+    "source_qid": "Q696362",
+    "relation": "part_of",
+    "target_label": "Izumo Shinbutsu Pilgrimage"
+  },
+  {
+    "source": "izumo-taisha",
+    "source_qid": "Q696362",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "sanjusangen-do",
+    "source_qid": "Q653319",
+    "relation": "architectural_style",
+    "target_label": "Wayō"
+  },
+  {
+    "source": "sanjusangen-do",
+    "source_qid": "Q653319",
+    "relation": "part_of",
+    "target_label": "33 Sacred Sites of Luoyang Kannon"
+  },
+  {
+    "source": "sanjusangen-do",
+    "source_qid": "Q653319",
+    "relation": "part_of",
+    "target_label": "Myōhō-in Temple"
+  },
+  {
+    "source": "sanjusangen-do",
+    "source_qid": "Q653319",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "sanjusangen-do",
+    "source_qid": "Q653319",
+    "relation": "heritage_designation",
+    "target_label": "Important Cultural Property of Japan"
+  },
+  {
+    "source": "kasuga-taisha",
+    "source_qid": "Q714559",
+    "relation": "architectural_style",
+    "target_label": "Kasuga-zukuri"
+  },
+  {
+    "source": "kasuga-taisha",
+    "source_qid": "Q714559",
+    "relation": "part_of",
+    "target_label": "Twenty-Two Shrines"
+  },
+  {
+    "source": "kasuga-taisha",
+    "source_qid": "Q714559",
+    "relation": "part_of",
+    "target_label": "Historic Monuments of Ancient Nara"
+  },
+  {
+    "source": "kasuga-taisha",
+    "source_qid": "Q714559",
+    "relation": "part_of",
+    "target_label": "Shinbutsu Reijō Junpai no Michi"
+  },
+  {
+    "source": "kasuga-taisha",
+    "source_qid": "Q714559",
+    "relation": "part_of",
+    "target_label": "List of Shikinaisha in Yamato Province"
+  },
+  {
+    "source": "kasuga-taisha",
+    "source_qid": "Q714559",
+    "relation": "part_of",
+    "target_label": "Kasuga-Taisha and Kasugayama Primeval Forest"
+  },
+  {
+    "source": "kasuga-taisha",
+    "source_qid": "Q714559",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "kasuga-taisha",
+    "source_qid": "Q714559",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "kasuga-taisha",
+    "source_qid": "Q714559",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "shuri-castle",
+    "source_qid": "Q907052",
+    "relation": "architectural_style",
+    "target_label": "Ryukyuan architecture"
+  },
+  {
+    "source": "shuri-castle",
+    "source_qid": "Q907052",
+    "relation": "material",
+    "target_label": "Ryukyuan limestone"
+  },
+  {
+    "source": "shuri-castle",
+    "source_qid": "Q907052",
+    "relation": "material",
+    "target_label": "Fake"
+  },
+  {
+    "source": "shuri-castle",
+    "source_qid": "Q907052",
+    "relation": "part_of",
+    "target_label": "100 Fine Castles of Japan"
+  },
+  {
+    "source": "shuri-castle",
+    "source_qid": "Q907052",
+    "relation": "part_of",
+    "target_label": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu"
+  },
+  {
+    "source": "shuri-castle",
+    "source_qid": "Q907052",
+    "relation": "part_of",
+    "target_label": "Shurijo Castle Park"
+  },
+  {
+    "source": "shuri-castle",
+    "source_qid": "Q907052",
+    "relation": "heritage_designation",
+    "target_label": "National Treasure of Japan"
+  },
+  {
+    "source": "shuri-castle",
+    "source_qid": "Q907052",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "shuri-castle",
+    "source_qid": "Q907052",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "thien-mu-pagoda",
+    "source_qid": "Q975568",
+    "relation": "part_of",
+    "target_label": "Imperial City of Hue"
+  },
+  {
+    "source": "thien-mu-pagoda",
+    "source_qid": "Q975568",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "hawa-mahal",
+    "source_qid": "Q836531",
+    "relation": "architect",
+    "target_label": "Lal Chand Ustad"
+  },
+  {
+    "source": "hawa-mahal",
+    "source_qid": "Q836531",
+    "relation": "architectural_style",
+    "target_label": "Mughal architecture"
+  },
+  {
+    "source": "hawa-mahal",
+    "source_qid": "Q836531",
+    "relation": "heritage_designation",
+    "target_label": "State Protected Monument"
+  },
+  {
+    "source": "golconda-fort",
+    "source_qid": "Q17986822",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "chittorgarh",
+    "source_qid": "Q3695769",
+    "relation": "part_of",
+    "target_label": "Hill Forts of Rajasthan"
+  },
+  {
+    "source": "chittorgarh",
+    "source_qid": "Q3695769",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "chittorgarh",
+    "source_qid": "Q3695769",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "kailasa-temple-ellora",
+    "source_qid": "Q1268562",
+    "relation": "part_of",
+    "target_label": "Ellora Caves"
+  },
+  {
+    "source": "lothal",
+    "source_qid": "Q9443",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "lothal",
+    "source_qid": "Q9443",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "lothal",
+    "source_qid": "Q9443",
+    "relation": "heritage_designation",
+    "target_label": "Water Heritage Site"
+  },
+  {
+    "source": "kairouan-mosque",
+    "source_qid": "Q1255269",
+    "relation": "part_of",
+    "target_label": "Medina of Kairouan"
+  },
+  {
+    "source": "kairouan-mosque",
+    "source_qid": "Q1255269",
+    "relation": "heritage_designation",
+    "target_label": "listed monument of Tunisia"
+  },
+  {
+    "source": "kairouan-mosque",
+    "source_qid": "Q1255269",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "hatra",
+    "source_qid": "Q466614",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "qasr-al-hayr",
+    "source_qid": "Q1149473",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "bahla-fort",
+    "source_qid": "Q1408909",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "robben-island",
+    "source_qid": "Q192493",
+    "relation": "part_of",
+    "target_label": "Liberation Heritage Route"
+  },
+  {
+    "source": "robben-island",
+    "source_qid": "Q192493",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "robben-island",
+    "source_qid": "Q192493",
+    "relation": "heritage_designation",
+    "target_label": "national heritage site of South Africa"
+  },
+  {
+    "source": "royal-palaces-abomey",
+    "source_qid": "Q2425839",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "medina-fez",
+    "source_qid": "Q2072102",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "medina-fez",
+    "source_qid": "Q2072102",
+    "relation": "heritage_designation",
+    "target_label": "Moroccan cultural heritage"
+  },
+  {
+    "source": "nubian-pyramids-el-kurru",
+    "source_qid": "Q2119834",
+    "relation": "part_of",
+    "target_label": "Gebel Barkal and the Sites of the Napatan Region"
+  },
+  {
+    "source": "nubian-pyramids-el-kurru",
+    "source_qid": "Q2119834",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "songo-mnara",
+    "source_qid": "Q2301527",
+    "relation": "part_of",
+    "target_label": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara"
+  },
+  {
+    "source": "songo-mnara",
+    "source_qid": "Q2301527",
+    "relation": "heritage_designation",
+    "target_label": "protected monument in Tanzania"
+  },
+  {
+    "source": "songo-mnara",
+    "source_qid": "Q2301527",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "kumbi-saleh",
+    "source_qid": "Q682728",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "elmina-castle",
+    "source_qid": "Q55264655",
+    "relation": "part_of",
+    "target_label": "Forts and Castles, Volta, Greater Accra, Central and Western Regions"
+  },
+  {
+    "source": "elmina-castle",
+    "source_qid": "Q55264655",
+    "relation": "heritage_designation",
+    "target_label": "Ghana’s material cultural heritage"
+  },
+  {
+    "source": "elmina-castle",
+    "source_qid": "Q55264655",
+    "relation": "heritage_designation",
+    "target_label": "Heritage of Portuguese Influence"
+  },
+  {
+    "source": "elmina-castle",
+    "source_qid": "Q55264655",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "taos-pueblo",
+    "source_qid": "Q252814",
+    "relation": "material",
+    "target_label": "adobe"
+  },
+  {
+    "source": "taos-pueblo",
+    "source_qid": "Q252814",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "taos-pueblo",
+    "source_qid": "Q252814",
+    "relation": "heritage_designation",
+    "target_label": "National Historic Landmark"
+  },
+  {
+    "source": "taos-pueblo",
+    "source_qid": "Q252814",
+    "relation": "heritage_designation",
+    "target_label": "National Register of Historic Places listed place"
+  },
+  {
+    "source": "taos-pueblo",
+    "source_qid": "Q252814",
+    "relation": "heritage_designation",
+    "target_label": "listed on the New Mexico State Register of Cultural Properties"
+  },
+  {
+    "source": "xochicalco",
+    "source_qid": "Q797120",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "xochicalco",
+    "source_qid": "Q797120",
+    "relation": "heritage_designation",
+    "target_label": "Cultural property under special protection"
+  },
+  {
+    "source": "moray-terraces",
+    "source_qid": "Q211106",
+    "relation": "part_of",
+    "target_label": "North East Scotland"
+  },
+  {
+    "source": "burg-eltz",
+    "source_qid": "Q77005048",
+    "relation": "material",
+    "target_label": "wove paper"
+  },
+  {
+    "source": "alhambra-generalife",
+    "source_qid": "Q525811",
+    "relation": "architectural_style",
+    "target_label": "Nasrid architecture"
+  },
+  {
+    "source": "alhambra-generalife",
+    "source_qid": "Q525811",
+    "relation": "part_of",
+    "target_label": "Alhambra, Generalife and Albayzín, Granada"
+  },
+  {
+    "source": "alhambra-generalife",
+    "source_qid": "Q525811",
+    "relation": "heritage_designation",
+    "target_label": "bien de interés cultural"
+  },
+  {
+    "source": "alhambra-generalife",
+    "source_qid": "Q525811",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "mezquita-seville",
+    "source_qid": "Q231606",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "mezquita-seville",
+    "source_qid": "Q231606",
+    "relation": "part_of",
+    "target_label": "Seville old town"
+  },
+  {
+    "source": "mezquita-seville",
+    "source_qid": "Q231606",
+    "relation": "heritage_designation",
+    "target_label": "bien de interés cultural"
+  },
+  {
+    "source": "mezquita-seville",
+    "source_qid": "Q231606",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architect",
+    "target_label": "Francesco Fiorentino"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architect",
+    "target_label": "Domenico Merlini"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architect",
+    "target_label": "Kacper Bażanka"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architect",
+    "target_label": "Giovanni Battista Trevano"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architect",
+    "target_label": "Bartolommeo Berrecci"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architect",
+    "target_label": "Benedykt from Sandomierz"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architect",
+    "target_label": "Mikołaj Castiglione"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "architectural_style",
+    "target_label": "Renaissance architecture"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "heritage_designation",
+    "target_label": "Historical monument of Poland"
+  },
+  {
+    "source": "wawel-castle",
+    "source_qid": "Q18820",
+    "relation": "heritage_designation",
+    "target_label": "immovable monument in Poland"
+  },
+  {
+    "source": "church-of-the-savior-on-blood",
+    "source_qid": "Q215208",
+    "relation": "architect",
+    "target_label": "Alfred Parland"
+  },
+  {
+    "source": "church-of-the-savior-on-blood",
+    "source_qid": "Q215208",
+    "relation": "architectural_style",
+    "target_label": "Russian Revival architecture"
+  },
+  {
+    "source": "church-of-the-savior-on-blood",
+    "source_qid": "Q215208",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "church-of-the-savior-on-blood",
+    "source_qid": "Q215208",
+    "relation": "heritage_designation",
+    "target_label": "federal cultural heritage site in Russia"
+  },
+  {
+    "source": "malbork-castle",
+    "source_qid": "Q71279",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "malbork-castle",
+    "source_qid": "Q71279",
+    "relation": "architectural_style",
+    "target_label": "Gothic Revival"
+  },
+  {
+    "source": "malbork-castle",
+    "source_qid": "Q71279",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "malbork-castle",
+    "source_qid": "Q71279",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "malbork-castle",
+    "source_qid": "Q71279",
+    "relation": "heritage_designation",
+    "target_label": "Historical monument of Poland"
+  },
+  {
+    "source": "malbork-castle",
+    "source_qid": "Q71279",
+    "relation": "heritage_designation",
+    "target_label": "immovable monument in Poland"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "architect",
+    "target_label": "Juan de Herrera"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "architect",
+    "target_label": "Francisco de Mora"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "architect",
+    "target_label": "Gaspar de Vega"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "architectural_style",
+    "target_label": "Herrerian"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "architectural_style",
+    "target_label": "Mudéjar architecture"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "material",
+    "target_label": "wood"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "material",
+    "target_label": "stone"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "material",
+    "target_label": "granite"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "part_of",
+    "target_label": "Old Town of Segovia and its Aqueduct"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "alcazar-segovia",
+    "source_qid": "Q557337",
+    "relation": "heritage_designation",
+    "target_label": "bien de interés cultural"
+  },
+  {
+    "source": "hagia-irene",
+    "source_qid": "Q736676",
+    "relation": "movement",
+    "target_label": "Byzantine art of the iconoclasm period"
+  },
+  {
+    "source": "hagia-irene",
+    "source_qid": "Q736676",
+    "relation": "architectural_style",
+    "target_label": "Byzantine architecture"
+  },
+  {
+    "source": "ravenna-mosaics",
+    "source_qid": "Q832278",
+    "relation": "architectural_style",
+    "target_label": "Byzantine architecture"
+  },
+  {
+    "source": "ravenna-mosaics",
+    "source_qid": "Q832278",
+    "relation": "architectural_style",
+    "target_label": "Early Christian architecture"
+  },
+  {
+    "source": "ravenna-mosaics",
+    "source_qid": "Q832278",
+    "relation": "part_of",
+    "target_label": "Early Christian Monuments of Ravenna"
+  },
+  {
+    "source": "ravenna-mosaics",
+    "source_qid": "Q832278",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "ravenna-mosaics",
+    "source_qid": "Q832278",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "rundetaarn",
+    "source_qid": "Q1140534",
+    "relation": "architect",
+    "target_label": "Hans van Steenwinckel the Younger"
+  },
+  {
+    "source": "rundetaarn",
+    "source_qid": "Q1140534",
+    "relation": "architectural_style",
+    "target_label": "baroque architecture"
+  },
+  {
+    "source": "rundetaarn",
+    "source_qid": "Q1140534",
+    "relation": "heritage_designation",
+    "target_label": "monument on Kulturstyrelsen register"
+  },
+  {
+    "source": "kronborg-castle",
+    "source_qid": "Q189358",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "kronborg-castle",
+    "source_qid": "Q189358",
+    "relation": "heritage_designation",
+    "target_label": "monument on Kulturstyrelsen register"
+  },
+  {
+    "source": "san-gimignano",
+    "source_qid": "Q91413",
+    "relation": "part_of",
+    "target_label": "Val di Elsa"
+  },
+  {
+    "source": "palazzo-vecchio",
+    "source_qid": "Q271928",
+    "relation": "architect",
+    "target_label": "Arnolfo di Cambio"
+  },
+  {
+    "source": "palazzo-vecchio",
+    "source_qid": "Q271928",
+    "relation": "architectural_style",
+    "target_label": "Romanesque art"
+  },
+  {
+    "source": "palazzo-vecchio",
+    "source_qid": "Q271928",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "palazzo-vecchio",
+    "source_qid": "Q271928",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "sassanid-palace-firuzabad",
+    "source_qid": "Q32434",
+    "relation": "architectural_style",
+    "target_label": "Sasanian architecture"
+  },
+  {
+    "source": "sassanid-palace-firuzabad",
+    "source_qid": "Q32434",
+    "relation": "part_of",
+    "target_label": "Susa"
+  },
+  {
+    "source": "sassanid-palace-firuzabad",
+    "source_qid": "Q32434",
+    "relation": "part_of",
+    "target_label": "Sassanid Archaeological Landscape of Fars Region"
+  },
+  {
+    "source": "sassanid-palace-firuzabad",
+    "source_qid": "Q32434",
+    "relation": "heritage_designation",
+    "target_label": "Iranian National Heritage"
+  },
+  {
+    "source": "sassanid-palace-firuzabad",
+    "source_qid": "Q32434",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "asuka-dera",
+    "source_qid": "Q779755",
+    "relation": "part_of",
+    "target_label": "New Saigoku Kannon Pilgrimage"
+  },
+  {
+    "source": "asuka-dera",
+    "source_qid": "Q779755",
+    "relation": "part_of",
+    "target_label": "Historical Sites of Prince Shōtoku"
+  },
+  {
+    "source": "asuka-dera",
+    "source_qid": "Q779755",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "basilica-san-clemente",
+    "source_qid": "Q385910",
+    "relation": "architect",
+    "target_label": "Carlo Fontana"
+  },
+  {
+    "source": "basilica-san-clemente",
+    "source_qid": "Q385910",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "basilica-san-clemente",
+    "source_qid": "Q385910",
+    "relation": "heritage_designation",
+    "target_label": "Italian national heritage"
+  },
+  {
+    "source": "ziggurat-of-chogha-zanbil",
+    "source_qid": "Q4523",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "ziggurat-of-chogha-zanbil",
+    "source_qid": "Q4523",
+    "relation": "heritage_designation",
+    "target_label": "Iranian National Heritage"
+  },
+  {
+    "source": "church-of-bones-sedlec",
+    "source_qid": "Q513821",
+    "relation": "architect",
+    "target_label": "Jan Santini Aichel"
+  },
+  {
+    "source": "church-of-bones-sedlec",
+    "source_qid": "Q513821",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "church-of-bones-sedlec",
+    "source_qid": "Q513821",
+    "relation": "heritage_designation",
+    "target_label": "cultural monument of the Czech Republic"
+  },
+  {
+    "source": "church-of-bones-sedlec",
+    "source_qid": "Q513821",
+    "relation": "heritage_designation",
+    "target_label": "national cultural monument of the Czech Republic"
+  },
+  {
+    "source": "cathedral-santiago",
+    "source_qid": "Q205136",
+    "relation": "architect",
+    "target_label": "Fernando de Casas Novoa"
+  },
+  {
+    "source": "cathedral-santiago",
+    "source_qid": "Q205136",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "cathedral-santiago",
+    "source_qid": "Q205136",
+    "relation": "architectural_style",
+    "target_label": "baroque architecture"
+  },
+  {
+    "source": "cathedral-santiago",
+    "source_qid": "Q205136",
+    "relation": "material",
+    "target_label": "dimension stone"
+  },
+  {
+    "source": "cathedral-santiago",
+    "source_qid": "Q205136",
+    "relation": "part_of",
+    "target_label": "Way of Saint James in the province of A Coruña"
+  },
+  {
+    "source": "cathedral-santiago",
+    "source_qid": "Q205136",
+    "relation": "heritage_designation",
+    "target_label": "bien de interés cultural"
+  },
+  {
+    "source": "cathedral-santiago",
+    "source_qid": "Q205136",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "sripuram-golden-temple",
+    "source_qid": "Q180422",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "white-temple-uruk",
+    "source_qid": "Q139829342",
+    "relation": "architect",
+    "target_label": "August Geiger"
+  },
+  {
+    "source": "lumbini",
+    "source_qid": "Q9213",
+    "relation": "part_of",
+    "target_label": "Western Tarai"
+  },
+  {
+    "source": "lumbini",
+    "source_qid": "Q9213",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "white-pagoda-beijing",
+    "source_qid": "Q124418082",
+    "relation": "part_of",
+    "target_label": "Slender West Lake"
+  },
+  {
+    "source": "white-pagoda-beijing",
+    "source_qid": "Q124418082",
+    "relation": "part_of",
+    "target_label": "Lianxing Temple"
+  },
+  {
+    "source": "six-harmonies-pagoda",
+    "source_qid": "Q1195294",
+    "relation": "part_of",
+    "target_label": "West Lake Cultural Landscape of Hangzhou"
+  },
+  {
+    "source": "six-harmonies-pagoda",
+    "source_qid": "Q1195294",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "sanxingdui",
+    "source_qid": "Q929072",
+    "relation": "heritage_designation",
+    "target_label": "Major Historical and Cultural Site Protected at the National Level"
+  },
+  {
+    "source": "daisenryo-kofun",
+    "source_qid": "Q5849431",
+    "relation": "architectural_style",
+    "target_label": "zenpō-kōen-fun"
+  },
+  {
+    "source": "daisenryo-kofun",
+    "source_qid": "Q5849431",
+    "relation": "part_of",
+    "target_label": "Mozu Tombs"
+  },
+  {
+    "source": "daisenryo-kofun",
+    "source_qid": "Q5849431",
+    "relation": "part_of",
+    "target_label": "Ōsaka Midori no Hyakusen"
+  },
+  {
+    "source": "daisenryo-kofun",
+    "source_qid": "Q5849431",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "kumano-nachi-taisha",
+    "source_qid": "Q710359",
+    "relation": "part_of",
+    "target_label": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range"
+  },
+  {
+    "source": "kumano-nachi-taisha",
+    "source_qid": "Q710359",
+    "relation": "part_of",
+    "target_label": "Ninety-Nine Ōji Shrines"
+  },
+  {
+    "source": "kumano-nachi-taisha",
+    "source_qid": "Q710359",
+    "relation": "part_of",
+    "target_label": "Kumano Sanzan"
+  },
+  {
+    "source": "kumano-nachi-taisha",
+    "source_qid": "Q710359",
+    "relation": "part_of",
+    "target_label": "Shinbutsu Reijō Junpai no Michi"
+  },
+  {
+    "source": "kumano-nachi-taisha",
+    "source_qid": "Q710359",
+    "relation": "heritage_designation",
+    "target_label": "Important Cultural Property of Japan"
+  },
+  {
+    "source": "kumano-nachi-taisha",
+    "source_qid": "Q710359",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "kencho-ji",
+    "source_qid": "Q1396078",
+    "relation": "part_of",
+    "target_label": "33 Sacred Sites of Kannon in Kamakura"
+  },
+  {
+    "source": "kencho-ji",
+    "source_qid": "Q1396078",
+    "relation": "part_of",
+    "target_label": "Kamakura Gozan"
+  },
+  {
+    "source": "kencho-ji",
+    "source_qid": "Q1396078",
+    "relation": "part_of",
+    "target_label": "24 Jizō Reijō of Kamakura"
+  },
+  {
+    "source": "kencho-ji",
+    "source_qid": "Q1396078",
+    "relation": "heritage_designation",
+    "target_label": "Important Cultural Property of Japan"
+  },
+  {
+    "source": "kencho-ji",
+    "source_qid": "Q1396078",
+    "relation": "heritage_designation",
+    "target_label": "Place of Scenic Beauty"
+  },
+  {
+    "source": "kencho-ji",
+    "source_qid": "Q1396078",
+    "relation": "heritage_designation",
+    "target_label": "Historic Site of Japan"
+  },
+  {
+    "source": "cheomseongdae",
+    "source_qid": "Q562765",
+    "relation": "part_of",
+    "target_label": "Gyeongju Historic Areas"
+  },
+  {
+    "source": "cheomseongdae",
+    "source_qid": "Q562765",
+    "relation": "heritage_designation",
+    "target_label": "National Treasures of South Korea"
+  },
+  {
+    "source": "sambor-prei-kuk",
+    "source_qid": "Q1818746",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "mehrangarh",
+    "source_qid": "Q1483099",
+    "relation": "heritage_designation",
+    "target_label": "State Protected Monument"
+  },
+  {
+    "source": "jaisalmer-fort",
+    "source_qid": "Q3634368",
+    "relation": "part_of",
+    "target_label": "Hill Forts of Rajasthan"
+  },
+  {
+    "source": "jaisalmer-fort",
+    "source_qid": "Q3634368",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "jaisalmer-fort",
+    "source_qid": "Q3634368",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "nagarjunakonda",
+    "source_qid": "Q749108",
+    "relation": "heritage_designation",
+    "target_label": "Monument of National Importance"
+  },
+  {
+    "source": "dharmarajika-stupa",
+    "source_qid": "Q5269314",
+    "relation": "part_of",
+    "target_label": "Taxila"
+  },
+  {
+    "source": "dharmarajika-stupa",
+    "source_qid": "Q5269314",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "nemrut-dag",
+    "source_qid": "Q207917",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "nemrut-dag",
+    "source_qid": "Q207917",
+    "relation": "heritage_designation",
+    "target_label": "Important Bird Area"
+  },
+  {
+    "source": "gobustan",
+    "source_qid": "Q4313909",
+    "relation": "part_of",
+    "target_label": "Gobustan State Historical and Cultural Reserve"
+  },
+  {
+    "source": "gobustan",
+    "source_qid": "Q4313909",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "fez-al-qarawiyyin",
+    "source_qid": "Q378014",
+    "relation": "part_of",
+    "target_label": "Medina of Fez"
+  },
+  {
+    "source": "fez-al-qarawiyyin",
+    "source_qid": "Q378014",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "tipasa",
+    "source_qid": "Q3529269",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "tipasa",
+    "source_qid": "Q3529269",
+    "relation": "heritage_designation",
+    "target_label": "Cultural heritage monuments in Algeria"
+  },
+  {
+    "source": "old-town-lamu",
+    "source_qid": "Q51100199",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "aapravasi-ghat",
+    "source_qid": "Q9276",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "huaca-del-sol",
+    "source_qid": "Q1632711",
+    "relation": "material",
+    "target_label": "adobe"
+  },
+  {
+    "source": "huaca-del-sol",
+    "source_qid": "Q1632711",
+    "relation": "part_of",
+    "target_label": "Q139502599"
+  },
+  {
+    "source": "huaca-del-sol",
+    "source_qid": "Q1632711",
+    "relation": "heritage_designation",
+    "target_label": "cultural heritage of Peru"
+  },
+  {
+    "source": "suomenlinna",
+    "source_qid": "Q1292442",
+    "relation": "part_of",
+    "target_label": "Krepost Sveaborg"
+  },
+  {
+    "source": "suomenlinna",
+    "source_qid": "Q1292442",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "suomenlinna",
+    "source_qid": "Q1292442",
+    "relation": "heritage_designation",
+    "target_label": "Cultural Heritage Site of National Significance"
+  },
+  {
+    "source": "delos",
+    "source_qid": "Q173148",
+    "relation": "part_of",
+    "target_label": "Cyclades"
+  },
+  {
+    "source": "delos",
+    "source_qid": "Q173148",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "luxor-colossi-memnon",
+    "source_qid": "Q750209",
+    "relation": "material",
+    "target_label": "quartzite"
+  },
+  {
+    "source": "edfu-temple",
+    "source_qid": "Q613037",
+    "relation": "material",
+    "target_label": "sandstone"
+  },
+  {
+    "source": "bent-pyramid",
+    "source_qid": "Q459608",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "bent-pyramid",
+    "source_qid": "Q459608",
+    "relation": "part_of",
+    "target_label": "Memphite necropolis"
+  },
+  {
+    "source": "ajmer-sharif",
+    "source_qid": "Q5222593",
+    "relation": "architect",
+    "target_label": "Sunni Islam"
+  },
+  {
+    "source": "old-havana",
+    "source_qid": "Q1165566",
+    "relation": "part_of",
+    "target_label": "Old Havana and its Fortification System"
+  },
+  {
+    "source": "old-havana",
+    "source_qid": "Q1165566",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "kandy-temple-complex",
+    "source_qid": "Q203197",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "old-city-jerusalem",
+    "source_qid": "Q213274",
+    "relation": "part_of",
+    "target_label": "Old City of Jerusalem and its Walls"
+  },
+  {
+    "source": "old-city-jerusalem",
+    "source_qid": "Q213274",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "thebes-ramesseum",
+    "source_qid": "Q311581",
+    "relation": "part_of",
+    "target_label": "Theban Necropolis"
+  },
+  {
+    "source": "thebes-ramesseum",
+    "source_qid": "Q311581",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "delphi-tholos",
+    "source_qid": "Q12013451",
+    "relation": "architect",
+    "target_label": "Theodoros of Phocaea"
+  },
+  {
+    "source": "delphi-tholos",
+    "source_qid": "Q12013451",
+    "relation": "architectural_style",
+    "target_label": "ancient Greek architecture"
+  },
+  {
+    "source": "delphi-tholos",
+    "source_qid": "Q12013451",
+    "relation": "part_of",
+    "target_label": "Delphi"
+  },
+  {
+    "source": "delphi-tholos",
+    "source_qid": "Q12013451",
+    "relation": "heritage_designation",
+    "target_label": "archaeological site in Greece"
+  },
+  {
+    "source": "corinth-acrocorinth",
+    "source_qid": "Q420810",
+    "relation": "architectural_style",
+    "target_label": "Byzantine architecture"
+  },
+  {
+    "source": "corinth-acrocorinth",
+    "source_qid": "Q420810",
+    "relation": "heritage_designation",
+    "target_label": "archaeological site in Greece"
+  },
+  {
+    "source": "pergamon-acropolis",
+    "source_qid": "Q18986",
+    "relation": "part_of",
+    "target_label": "Pergamon and its Multi-Layered Cultural Landscape"
+  },
+  {
+    "source": "pergamon-acropolis",
+    "source_qid": "Q18986",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "didyma",
+    "source_qid": "Q5805723",
+    "relation": "architect",
+    "target_label": "Paeonius of Ephesus"
+  },
+  {
+    "source": "didyma",
+    "source_qid": "Q5805723",
+    "relation": "architect",
+    "target_label": "Dafnis de Milet"
+  },
+  {
+    "source": "didyma",
+    "source_qid": "Q5805723",
+    "relation": "part_of",
+    "target_label": "Didyma"
+  },
+  {
+    "source": "sidon-temple-eshmun",
+    "source_qid": "Q1367140",
+    "relation": "heritage_designation",
+    "target_label": "Tentative World Heritage Site"
+  },
+  {
+    "source": "palmyra-temple-bel",
+    "source_qid": "Q797481",
+    "relation": "material",
+    "target_label": "stone"
+  },
+  {
+    "source": "palmyra-temple-bel",
+    "source_qid": "Q797481",
+    "relation": "part_of",
+    "target_label": "Palmyra"
+  },
+  {
+    "source": "miletus",
+    "source_qid": "Q169460",
+    "relation": "part_of",
+    "target_label": "Ancient Greece"
+  },
+  {
+    "source": "myra-rock-tombs",
+    "source_qid": "Q134728227",
+    "relation": "part_of",
+    "target_label": "Myra"
+  },
+  {
+    "source": "shibam",
+    "source_qid": "Q192518",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "cyrene",
+    "source_qid": "Q44112",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "butrint",
+    "source_qid": "Q188694",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "old-bridge-mostar",
+    "source_qid": "Q188528",
+    "relation": "architectural_style",
+    "target_label": "Ottoman architecture"
+  },
+  {
+    "source": "old-bridge-mostar",
+    "source_qid": "Q188528",
+    "relation": "material",
+    "target_label": "stone"
+  },
+  {
+    "source": "old-bridge-mostar",
+    "source_qid": "Q188528",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "old-bridge-mostar",
+    "source_qid": "Q188528",
+    "relation": "material",
+    "target_label": "marble"
+  },
+  {
+    "source": "old-bridge-mostar",
+    "source_qid": "Q188528",
+    "relation": "part_of",
+    "target_label": "Old Bridge Area of the Old City of Mostar"
+  },
+  {
+    "source": "old-bridge-mostar",
+    "source_qid": "Q188528",
+    "relation": "heritage_designation",
+    "target_label": "National Monuments of Bosnia and Herzegovina"
+  },
+  {
+    "source": "roskilde-cathedral",
+    "source_qid": "Q209705",
+    "relation": "architect",
+    "target_label": "Absalon"
+  },
+  {
+    "source": "roskilde-cathedral",
+    "source_qid": "Q209705",
+    "relation": "architectural_style",
+    "target_label": "Brick Gothic"
+  },
+  {
+    "source": "roskilde-cathedral",
+    "source_qid": "Q209705",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "roskilde-cathedral",
+    "source_qid": "Q209705",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "urnes-stave-church",
+    "source_qid": "Q210678",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "urnes-stave-church",
+    "source_qid": "Q210678",
+    "relation": "material",
+    "target_label": "wood"
+  },
+  {
+    "source": "urnes-stave-church",
+    "source_qid": "Q210678",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "urnes-stave-church",
+    "source_qid": "Q210678",
+    "relation": "heritage_designation",
+    "target_label": "cultural heritage preservation in Norway"
+  },
+  {
+    "source": "wartburg-castle",
+    "source_qid": "Q151545",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "wartburg-castle",
+    "source_qid": "Q151545",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "tower-of-belem",
+    "source_qid": "Q215003",
+    "relation": "architect",
+    "target_label": "Francisco de Arruda"
+  },
+  {
+    "source": "tower-of-belem",
+    "source_qid": "Q215003",
+    "relation": "architectural_style",
+    "target_label": "Manueline"
+  },
+  {
+    "source": "tower-of-belem",
+    "source_qid": "Q215003",
+    "relation": "part_of",
+    "target_label": "Monastery of the Hieronymites and Tower of Belém in Lisbon"
+  },
+  {
+    "source": "tower-of-belem",
+    "source_qid": "Q215003",
+    "relation": "heritage_designation",
+    "target_label": "National Monument of Portugal"
+  },
+  {
+    "source": "tower-of-belem",
+    "source_qid": "Q215003",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "jeronimos-monastery",
+    "source_qid": "Q272781",
+    "relation": "architect",
+    "target_label": "Diego de Torralva"
+  },
+  {
+    "source": "jeronimos-monastery",
+    "source_qid": "Q272781",
+    "relation": "architect",
+    "target_label": "Diogo de Boitaca"
+  },
+  {
+    "source": "jeronimos-monastery",
+    "source_qid": "Q272781",
+    "relation": "architect",
+    "target_label": "Nicolau Chanterene"
+  },
+  {
+    "source": "jeronimos-monastery",
+    "source_qid": "Q272781",
+    "relation": "architectural_style",
+    "target_label": "Renaissance architecture"
+  },
+  {
+    "source": "jeronimos-monastery",
+    "source_qid": "Q272781",
+    "relation": "architectural_style",
+    "target_label": "Manueline"
+  },
+  {
+    "source": "jeronimos-monastery",
+    "source_qid": "Q272781",
+    "relation": "part_of",
+    "target_label": "Monastery of the Hieronymites and Tower of Belém in Lisbon"
+  },
+  {
+    "source": "jeronimos-monastery",
+    "source_qid": "Q272781",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "jeronimos-monastery",
+    "source_qid": "Q272781",
+    "relation": "heritage_designation",
+    "target_label": "National Monument of Portugal"
+  },
+  {
+    "source": "jeronimos-monastery",
+    "source_qid": "Q272781",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "batalha-monastery",
+    "source_qid": "Q174779",
+    "relation": "architect",
+    "target_label": "Afonso Domingues"
+  },
+  {
+    "source": "batalha-monastery",
+    "source_qid": "Q174779",
+    "relation": "architect",
+    "target_label": "Mateus Fernandes"
+  },
+  {
+    "source": "batalha-monastery",
+    "source_qid": "Q174779",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "batalha-monastery",
+    "source_qid": "Q174779",
+    "relation": "architectural_style",
+    "target_label": "Manueline"
+  },
+  {
+    "source": "batalha-monastery",
+    "source_qid": "Q174779",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "batalha-monastery",
+    "source_qid": "Q174779",
+    "relation": "heritage_designation",
+    "target_label": "National Monument of Portugal"
+  },
+  {
+    "source": "bamberg-cathedral",
+    "source_qid": "Q5924",
+    "relation": "architect",
+    "target_label": "Friedrich von Gärtner"
+  },
+  {
+    "source": "bamberg-cathedral",
+    "source_qid": "Q5924",
+    "relation": "architect",
+    "target_label": "Leonhard Romeis"
+  },
+  {
+    "source": "bamberg-cathedral",
+    "source_qid": "Q5924",
+    "relation": "architectural_style",
+    "target_label": "Romanesque architecture"
+  },
+  {
+    "source": "bamberg-cathedral",
+    "source_qid": "Q5924",
+    "relation": "heritage_designation",
+    "target_label": "architectural heritage monument in Bavaria"
+  },
+  {
+    "source": "nessebar",
+    "source_qid": "Q64617320",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "biertan-fortified-church",
+    "source_qid": "Q16743875",
+    "relation": "architectural_style",
+    "target_label": "Gothic architecture"
+  },
+  {
+    "source": "biertan-fortified-church",
+    "source_qid": "Q16743875",
+    "relation": "part_of",
+    "target_label": "Villages with fortified churches in Transylvania"
+  },
+  {
+    "source": "biertan-fortified-church",
+    "source_qid": "Q16743875",
+    "relation": "heritage_designation",
+    "target_label": "Historic Monument"
+  },
+  {
+    "source": "biertan-fortified-church",
+    "source_qid": "Q16743875",
+    "relation": "heritage_designation",
+    "target_label": "part of UNESCO World Heritage Site"
+  },
+  {
+    "source": "peles-castle",
+    "source_qid": "Q917702",
+    "relation": "architect",
+    "target_label": "Carl Wilhelm Christian von Doderer"
+  },
+  {
+    "source": "peles-castle",
+    "source_qid": "Q917702",
+    "relation": "architect",
+    "target_label": "Carol Benesch"
+  },
+  {
+    "source": "peles-castle",
+    "source_qid": "Q917702",
+    "relation": "architect",
+    "target_label": "Karel Zdeněk Líman"
+  },
+  {
+    "source": "peles-castle",
+    "source_qid": "Q917702",
+    "relation": "architectural_style",
+    "target_label": "Renaissance Revival architecture"
+  },
+  {
+    "source": "peles-castle",
+    "source_qid": "Q917702",
+    "relation": "heritage_designation",
+    "target_label": "Historic Monument"
+  },
+  {
+    "source": "kazan-kremlin",
+    "source_qid": "Q603622",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "kazan-kremlin",
+    "source_qid": "Q603622",
+    "relation": "heritage_designation",
+    "target_label": "federal cultural heritage site in Russia"
+  },
+  {
+    "source": "novgorod-kremlin",
+    "source_qid": "Q1277545",
+    "relation": "part_of",
+    "target_label": "Historic Monuments of Novgorod and Surroundings"
+  },
+  {
+    "source": "novgorod-kremlin",
+    "source_qid": "Q1277545",
+    "relation": "heritage_designation",
+    "target_label": "federal cultural heritage site in Russia"
+  },
+  {
+    "source": "winter-palace",
+    "source_qid": "Q182147",
+    "relation": "architect",
+    "target_label": "Francesco Bartolomeo Rastrelli"
+  },
+  {
+    "source": "winter-palace",
+    "source_qid": "Q182147",
+    "relation": "architectural_style",
+    "target_label": "Elizabethan Baroque"
+  },
+  {
+    "source": "winter-palace",
+    "source_qid": "Q182147",
+    "relation": "part_of",
+    "target_label": "Hermitage Museum"
+  },
+  {
+    "source": "winter-palace",
+    "source_qid": "Q182147",
+    "relation": "part_of",
+    "target_label": "historic centre of Saint Petersburg"
+  },
+  {
+    "source": "winter-palace",
+    "source_qid": "Q182147",
+    "relation": "heritage_designation",
+    "target_label": "federal cultural heritage site in Russia"
+  },
+  {
+    "source": "kizhi-pogost",
+    "source_qid": "Q477462",
+    "relation": "material",
+    "target_label": "wood"
+  },
+  {
+    "source": "kizhi-pogost",
+    "source_qid": "Q477462",
+    "relation": "part_of",
+    "target_label": "Kizhi museum"
+  },
+  {
+    "source": "kizhi-pogost",
+    "source_qid": "Q477462",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "kizhi-pogost",
+    "source_qid": "Q477462",
+    "relation": "heritage_designation",
+    "target_label": "federal cultural heritage site in Russia"
+  },
+  {
+    "source": "cathedral-of-brasilia",
+    "source_qid": "Q201720",
+    "relation": "architect",
+    "target_label": "Oscar Niemeyer"
+  },
+  {
+    "source": "cathedral-of-brasilia",
+    "source_qid": "Q201720",
+    "relation": "architectural_style",
+    "target_label": "modern architecture"
+  },
+  {
+    "source": "cathedral-of-brasilia",
+    "source_qid": "Q201720",
+    "relation": "material",
+    "target_label": "concrete"
+  },
+  {
+    "source": "cathedral-of-brasilia",
+    "source_qid": "Q201720",
+    "relation": "heritage_designation",
+    "target_label": "heritage asset listed by IPHAN"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "architect",
+    "target_label": "Jørn Utzon"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "architect",
+    "target_label": "Peter Hall"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "architectural_style",
+    "target_label": "expressionist architecture"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "material",
+    "target_label": "concrete"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "heritage_designation",
+    "target_label": "listed on the Australian National Heritage List"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "heritage_designation",
+    "target_label": "Heritage Act — State Heritage Register"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "heritage_designation",
+    "target_label": "Local Environmental Plan"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "heritage_designation",
+    "target_label": "listed on the Register of the National Estate"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "heritage_designation",
+    "target_label": "National Trust of Australia register"
+  },
+  {
+    "source": "sydney-opera-house",
+    "source_qid": "Q45178",
+    "relation": "heritage_designation",
+    "target_label": "Royal Australian Institute of Architects register"
+  },
+  {
+    "source": "eiffel-tower",
+    "source_qid": "Q243",
+    "relation": "architect",
+    "target_label": "Stéphen Sauvestre"
+  },
+  {
+    "source": "eiffel-tower",
+    "source_qid": "Q243",
+    "relation": "material",
+    "target_label": "steel"
+  },
+  {
+    "source": "eiffel-tower",
+    "source_qid": "Q243",
+    "relation": "material",
+    "target_label": "wrought iron"
+  },
+  {
+    "source": "eiffel-tower",
+    "source_qid": "Q243",
+    "relation": "material",
+    "target_label": "puddled iron"
+  },
+  {
+    "source": "eiffel-tower",
+    "source_qid": "Q243",
+    "relation": "part_of",
+    "target_label": "banks of the Seine"
+  },
+  {
+    "source": "eiffel-tower",
+    "source_qid": "Q243",
+    "relation": "heritage_designation",
+    "target_label": "monument historique inscrit"
+  },
+  {
+    "source": "eiffel-tower",
+    "source_qid": "Q243",
+    "relation": "heritage_designation",
+    "target_label": "Historic Civil Engineering Landmark"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "architect",
+    "target_label": "Eugène Viollet-le-Duc"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "movement",
+    "target_label": "Neoclassicism"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "architectural_style",
+    "target_label": "Neoclassical architecture"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "material",
+    "target_label": "copper"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "material",
+    "target_label": "steel"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "material",
+    "target_label": "concrete"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "material",
+    "target_label": "granite"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "material",
+    "target_label": "gold leaf"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "influenced_by",
+    "target_label": "Colossus of Rhodes"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "heritage_designation",
+    "target_label": "World Heritage Site"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "heritage_designation",
+    "target_label": "National Register of Historic Places contributing property"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "heritage_designation",
+    "target_label": "National Register of Historic Places listed place"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "heritage_designation",
+    "target_label": "New York City Landmark"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "heritage_designation",
+    "target_label": "Historic Civil Engineering Landmark"
+  },
+  {
+    "source": "statue-of-liberty",
+    "source_qid": "Q9202",
+    "relation": "heritage_designation",
+    "target_label": "New York State Register of Historic Places listed place"
+  },
+  {
+    "source": "big-ben",
+    "source_qid": "Q41225",
+    "relation": "architect",
+    "target_label": "Augustus Pugin"
+  },
+  {
+    "source": "big-ben",
+    "source_qid": "Q41225",
+    "relation": "architect",
+    "target_label": "Charles Barry"
+  },
+  {
+    "source": "big-ben",
+    "source_qid": "Q41225",
+    "relation": "architectural_style",
+    "target_label": "Gothic Revival"
+  },
+  {
+    "source": "big-ben",
+    "source_qid": "Q41225",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "big-ben",
+    "source_qid": "Q41225",
+    "relation": "material",
+    "target_label": "Caen stone"
+  },
+  {
+    "source": "big-ben",
+    "source_qid": "Q41225",
+    "relation": "part_of",
+    "target_label": "Palace of Westminster"
+  },
+  {
+    "source": "brandenburg-gate",
+    "source_qid": "Q82425",
+    "relation": "architect",
+    "target_label": "Heinrich Strack"
+  },
+  {
+    "source": "brandenburg-gate",
+    "source_qid": "Q82425",
+    "relation": "architect",
+    "target_label": "Carl Gotthard Langhans"
+  },
+  {
+    "source": "brandenburg-gate",
+    "source_qid": "Q82425",
+    "relation": "architectural_style",
+    "target_label": "Greek Revival architecture"
+  },
+  {
+    "source": "brandenburg-gate",
+    "source_qid": "Q82425",
+    "relation": "material",
+    "target_label": "sandstone"
+  },
+  {
+    "source": "brandenburg-gate",
+    "source_qid": "Q82425",
+    "relation": "part_of",
+    "target_label": "Berlin Customs Wall"
+  },
+  {
+    "source": "brandenburg-gate",
+    "source_qid": "Q82425",
+    "relation": "part_of",
+    "target_label": "inner German border"
+  },
+  {
+    "source": "brandenburg-gate",
+    "source_qid": "Q82425",
+    "relation": "heritage_designation",
+    "target_label": "architectural heritage monument"
+  },
+  {
+    "source": "brandenburg-gate",
+    "source_qid": "Q82425",
+    "relation": "heritage_designation",
+    "target_label": "cultural heritage monument in Berlin"
+  },
+  {
+    "source": "christ-the-redeemer",
+    "source_qid": "Q79961",
+    "relation": "architect",
+    "target_label": "Albert Caquot"
+  },
+  {
+    "source": "christ-the-redeemer",
+    "source_qid": "Q79961",
+    "relation": "architect",
+    "target_label": "Paul Landowski"
+  },
+  {
+    "source": "christ-the-redeemer",
+    "source_qid": "Q79961",
+    "relation": "architect",
+    "target_label": "Gheorghe Leonida"
+  },
+  {
+    "source": "christ-the-redeemer",
+    "source_qid": "Q79961",
+    "relation": "movement",
+    "target_label": "Art Deco"
+  },
+  {
+    "source": "christ-the-redeemer",
+    "source_qid": "Q79961",
+    "relation": "material",
+    "target_label": "reinforced concrete"
+  },
+  {
+    "source": "christ-the-redeemer",
+    "source_qid": "Q79961",
+    "relation": "material",
+    "target_label": "soapstone"
+  },
+  {
+    "source": "christ-the-redeemer",
+    "source_qid": "Q79961",
+    "relation": "heritage_designation",
+    "target_label": "heritage asset listed by IPHAN"
+  },
+  {
+    "source": "christ-the-redeemer",
+    "source_qid": "Q79961",
+    "relation": "heritage_designation",
+    "target_label": "heritage registered by RJ Monuments Inventory"
+  },
+  {
+    "source": "golden-gate-bridge",
+    "source_qid": "Q44440",
+    "relation": "architect",
+    "target_label": "Joseph Strauss"
+  },
+  {
+    "source": "golden-gate-bridge",
+    "source_qid": "Q44440",
+    "relation": "material",
+    "target_label": "steel"
+  },
+  {
+    "source": "golden-gate-bridge",
+    "source_qid": "Q44440",
+    "relation": "part_of",
+    "target_label": "Seven Wonders of the Modern World"
+  },
+  {
+    "source": "golden-gate-bridge",
+    "source_qid": "Q44440",
+    "relation": "heritage_designation",
+    "target_label": "California Historical Landmark"
+  },
+  {
+    "source": "golden-gate-bridge",
+    "source_qid": "Q44440",
+    "relation": "heritage_designation",
+    "target_label": "Historic Civil Engineering Landmark"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "architect",
+    "target_label": "Shreve, Lamb & Harmon"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "architectural_style",
+    "target_label": "Art Deco architecture"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "material",
+    "target_label": "steel"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "material",
+    "target_label": "limestone"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "material",
+    "target_label": "brick"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "material",
+    "target_label": "cement"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "part_of",
+    "target_label": "Seven Wonders of the Modern World"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "heritage_designation",
+    "target_label": "National Historic Landmark"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "heritage_designation",
+    "target_label": "National Register of Historic Places listed place"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "heritage_designation",
+    "target_label": "New York City Landmark"
+  },
+  {
+    "source": "empire-state-building",
+    "source_qid": "Q9188",
+    "relation": "heritage_designation",
+    "target_label": "New York State Register of Historic Places listed place"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "architect",
+    "target_label": "Adrian Smith"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "architect",
+    "target_label": "Skidmore, Owings & Merrill"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "architect",
+    "target_label": "William F. Baker"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "architect",
+    "target_label": "George J. Efstathiou"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "architect",
+    "target_label": "Marshall Strabala"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "architectural_style",
+    "target_label": "high-tech architecture"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "architectural_style",
+    "target_label": "neo-futurism"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "material",
+    "target_label": "aluminium"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "material",
+    "target_label": "steel"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "material",
+    "target_label": "glass"
+  },
+  {
+    "source": "burj-khalifa",
+    "source_qid": "Q12495",
+    "relation": "material",
+    "target_label": "reinforced concrete"
+  },
+  {
+    "source": "louvre",
+    "source_qid": "Q19675",
+    "relation": "architect",
+    "target_label": "I. M. Pei"
+  },
+  {
+    "source": "louvre",
+    "source_qid": "Q19675",
+    "relation": "architect",
+    "target_label": "Charles Le Brun"
+  },
+  {
+    "source": "louvre",
+    "source_qid": "Q19675",
+    "relation": "architect",
+    "target_label": "Claude Perrault"
+  },
+  {
+    "source": "louvre",
+    "source_qid": "Q19675",
+    "relation": "architect",
+    "target_label": "Pierre Lescot"
+  },
+  {
+    "source": "buckingham-palace",
+    "source_qid": "Q42182",
+    "relation": "architect",
+    "target_label": "John Nash"
+  },
+  {
+    "source": "buckingham-palace",
+    "source_qid": "Q42182",
+    "relation": "architect",
+    "target_label": "William Winde"
+  },
+  {
+    "source": "buckingham-palace",
+    "source_qid": "Q42182",
+    "relation": "architectural_style",
+    "target_label": "Neoclassical architecture"
+  },
+  {
+    "source": "buckingham-palace",
+    "source_qid": "Q42182",
+    "relation": "architectural_style",
+    "target_label": "Georgian architecture"
+  },
+  {
+    "source": "buckingham-palace",
+    "source_qid": "Q42182",
+    "relation": "heritage_designation",
+    "target_label": "Grade I listed building"
+  },
+  {
+    "source": "charles-bridge",
+    "source_qid": "Q204727",
+    "relation": "part_of",
+    "target_label": "S&P 500"
+  },
+  {
+    "source": "windsor-castle",
+    "source_qid": "Q42646",
+    "relation": "architect",
+    "target_label": "Hugh May"
+  },
+  {
+    "source": "windsor-castle",
+    "source_qid": "Q42646",
+    "relation": "architectural_style",
+    "target_label": "Perpendicular Gothic"
+  },
+  {
+    "source": "windsor-castle",
+    "source_qid": "Q42646",
+    "relation": "part_of",
+    "target_label": "Royal Collection"
+  },
+  {
+    "source": "windsor-castle",
+    "source_qid": "Q42646",
+    "relation": "heritage_designation",
+    "target_label": "scheduled monument"
+  },
+  {
+    "source": "windsor-castle",
+    "source_qid": "Q42646",
+    "relation": "heritage_designation",
+    "target_label": "Grade I listed building"
+  },
+  {
+    "source": "british-museum",
+    "source_qid": "Q6373",
+    "relation": "architect",
+    "target_label": "Robert Smirke"
+  },
+  {
+    "source": "british-museum",
+    "source_qid": "Q6373",
+    "relation": "heritage_designation",
+    "target_label": "Grade I listed building"
+  },
+  {
+    "source": "trevi-fountain",
+    "source_qid": "Q185382",
+    "relation": "architect",
+    "target_label": "Nicola Salvi"
+  },
+  {
+    "source": "trevi-fountain",
+    "source_qid": "Q185382",
+    "relation": "architect",
+    "target_label": "Giuseppe Pannini"
+  },
+  {
+    "source": "trevi-fountain",
+    "source_qid": "Q185382",
+    "relation": "architectural_style",
+    "target_label": "Italian Baroque architecture"
+  },
+  {
+    "source": "trevi-fountain",
+    "source_qid": "Q185382",
+    "relation": "material",
+    "target_label": "Carrara marble"
+  },
+  {
+    "source": "trevi-fountain",
+    "source_qid": "Q185382",
+    "relation": "material",
+    "target_label": "Roman travertine"
+  },
+  {
+    "source": "spanish-steps",
+    "source_qid": "Q192642",
+    "relation": "part_of",
+    "target_label": "globin"
+  },
+  {
+    "source": "spanish-steps",
+    "source_qid": "Q192642",
+    "relation": "part_of",
+    "target_label": "globin-like superfamily"
+  },
+  {
+    "source": "spanish-steps",
+    "source_qid": "Q192642",
+    "relation": "part_of",
+    "target_label": "myoglobin"
+  },
+  {
+    "source": "spanish-steps",
+    "source_qid": "Q192642",
+    "relation": "part_of",
+    "target_label": "globin/protoglobin"
+  },
+  {
+    "source": "spanish-steps",
+    "source_qid": "Q192642",
+    "relation": "part_of",
+    "target_label": "pore-forming globin"
+  },
+  {
+    "source": "sacre-coeur",
+    "source_qid": "Q182137",
+    "relation": "heritage_designation",
+    "target_label": "National historical monument of Venezuela"
+  },
+  {
+    "source": "lincoln-memorial",
+    "source_qid": "Q213559",
+    "relation": "architect",
+    "target_label": "Henry Bacon"
+  },
+  {
+    "source": "lincoln-memorial",
+    "source_qid": "Q213559",
+    "relation": "architectural_style",
+    "target_label": "Greek Revival architecture"
+  },
+  {
+    "source": "lincoln-memorial",
+    "source_qid": "Q213559",
+    "relation": "material",
+    "target_label": "reinforced concrete"
+  },
+  {
+    "source": "lincoln-memorial",
+    "source_qid": "Q213559",
+    "relation": "material",
+    "target_label": "Yule marble"
+  },
+  {
+    "source": "lincoln-memorial",
+    "source_qid": "Q213559",
+    "relation": "material",
+    "target_label": "Indiana limestone"
+  },
+  {
+    "source": "lincoln-memorial",
+    "source_qid": "Q213559",
+    "relation": "material",
+    "target_label": "Sylacauga marble"
+  },
+  {
+    "source": "lincoln-memorial",
+    "source_qid": "Q213559",
+    "relation": "material",
+    "target_label": "Tennessee marble"
+  },
+  {
+    "source": "lincoln-memorial",
+    "source_qid": "Q213559",
+    "relation": "heritage_designation",
+    "target_label": "National Register of Historic Places listed place"
+  },
+  {
+    "source": "lincoln-memorial",
+    "source_qid": "Q213559",
+    "relation": "heritage_designation",
+    "target_label": "District of Columbia Inventory of Historic Sites"
+  },
+  {
+    "source": "cn-tower",
+    "source_qid": "Q62275",
+    "relation": "part_of",
+    "target_label": "animal structure"
+  }
+]

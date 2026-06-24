@@ -1,0 +1,44 @@
+# === Binary assets (slides, photos, screenshots) ===
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.webp
+_prev/
+trip-photos/
+
+# === HTML prototypes (large, not source code) ===
+atlas-v1-prototype.html
+atlas-ux-mockups.html
+atlas-timeline.html
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# === Eval results (regenerated per run) ===
+atlas-graphrag-v0/eval/results/*.json
+atlas-graphrag-v0/eval/results/history.jsonl
+!atlas-graphrag-v0/eval/results/.gitkeep
+
+# === FAISS index (regenerated via build_index.py) ===
+atlas-graphrag-v0/data/index.faiss
+
+# === HuggingFace model cache ===
+.cache/
