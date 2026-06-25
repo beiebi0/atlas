@@ -1,0 +1,47 @@
+{
+  "model": "ViT-B-32 (openai)",
+  "dim": 512,
+  "n_images": 8,
+  "entities": [
+    {
+      "id": "parthenon",
+      "qid": "Q10288",
+      "label": "Parthenon"
+    },
+    {
+      "id": "angkor-wat",
+      "qid": "Q43473",
+      "label": "Angkor Wat"
+    },
+    {
+      "id": "great-pyramid-giza",
+      "qid": "Q37200",
+      "label": "Great Pyramid of Giza"
+    },
+    {
+      "id": "valley-of-kings",
+      "qid": "Q133423",
+      "label": "Valley of the Kings"
+    },
+    {
+      "id": "timbuktu-mosques",
+      "qid": "Q2480949",
+      "label": "Djinguereber Mosque, Timbuktu"
+    },
+    {
+      "id": "meroe-pyramids",
+      "qid": "Q456939",
+      "label": "Pyramids of Meroe"
+    },
+    {
+      "id": "kilwa-kisiwani",
+      "qid": "Q1741475",
+      "label": "Ruins of Kilwa Kisiwani"
+    },
+    {
+      "id": "summer-palace",
+      "qid": "Q4132",
+      "label": "Summer Palace"
+    }
+  ]
+}

@@ -17,7 +17,8 @@
     "wikidata_description": "mosque, museum, and former church in Istanbul, Turkey",
     "country": "Turkey",
     "verification_issues": [],
-    "coordinates": "Point(28.98 41.008333333)"
+    "coordinates": "Point(28.98 41.008333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hagia%20Sophia%20Mars%202013.jpg"
   },
   {
     "id": "san-vitale",
@@ -37,7 +38,8 @@
     "wikidata_description": "minor basilica in Ravenna, Italy",
     "country": "Italy",
     "verification_issues": [],
-    "coordinates": "Point(12.196388888 44.420555555)"
+    "coordinates": "Point(12.196388888 44.420555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Basilica%20of%20San%20Vitale.jpg"
   },
   {
     "id": "yungang-grottoes",
@@ -59,7 +61,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(113.122222222 40.109722222)"
+    "coordinates": "Point(113.122222222 40.109722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Yungang11%202010.JPG"
   },
   {
     "id": "longmen-grottoes",
@@ -80,7 +83,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(112.469722222 34.555555555)"
+    "coordinates": "Point(112.469722222 34.555555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Longmen%20Grottoes%203.jpg"
   },
   {
     "id": "parthenon",
@@ -102,7 +106,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-447 wikidata=-500 delta=53"
     ],
-    "coordinates": "Point(23.726601 37.971527)"
+    "coordinates": "Point(23.726601 37.971527)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Parthenon%20in%20Athens.jpg"
   },
   {
     "id": "pantheon-rome",
@@ -142,7 +147,8 @@
     "wikidata_description": "ancient Roman amphitheatre, a landmark of Rome, Italy",
     "country": "Italy",
     "verification_issues": [],
-    "coordinates": "Point(12.492222222 41.890277777)"
+    "coordinates": "Point(12.492222222 41.890277777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Colosseo%202020.jpg"
   },
   {
     "id": "sanchi-stupa",
@@ -182,7 +188,8 @@
     "wikidata_description": "Islamic building in Al-Aqsa, Jerusalem",
     "country": "Palestine",
     "verification_issues": [],
-    "coordinates": "Point(35.235277777 31.778055555)"
+    "coordinates": "Point(35.235277777 31.778055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT%206385.jpg"
   },
   {
     "id": "cordoba-mosque",
@@ -201,7 +208,8 @@
     "wikidata_description": "cathedral (former mosque) in Cordoba, Spain",
     "country": "Spain",
     "verification_issues": [],
-    "coordinates": "Point(-4.779722222 37.879194444)"
+    "coordinates": "Point(-4.779722222 37.879194444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mezquita%20de%20C%C3%B3rdoba%20desde%20el%20aire%20%28C%C3%B3rdoba%2C%20Espa%C3%B1a%29.jpg"
   },
   {
     "id": "borobudur",
@@ -263,7 +271,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1150 wikidata=802 delta=348"
     ],
-    "coordinates": "Point(103.866666666 13.4125)"
+    "coordinates": "Point(103.866666666 13.4125)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Angkor%20wat%20temple.jpg"
   },
   {
     "id": "notre-dame",
@@ -283,7 +292,8 @@
     "wikidata_description": "cathedral in Paris",
     "country": "France",
     "verification_issues": [],
-    "coordinates": "Point(2.3498 48.853)"
+    "coordinates": "Point(2.3498 48.853)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Notre-Dame%20de%20Paris%202013-07-24.jpg"
   },
   {
     "id": "chartres-cathedral",
@@ -304,7 +314,8 @@
     "country": "France",
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1220 wikidata=1830 delta=610"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Camille%20Corot%20-%20The%20Cathedral%20of%20Chartres%20-%20WGA5282.jpg"
   },
   {
     "id": "forbidden-city",
@@ -323,7 +334,8 @@
     "wikidata_description": "Chinese imperial palace in Beijing",
     "country": "People's Republic of China",
     "verification_issues": [],
-    "coordinates": "Point(116.390833333 39.915833333)"
+    "coordinates": "Point(116.390833333 39.915833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD%20%2820315852831%29-%20cropped.jpg"
   },
   {
     "id": "florence-cathedral",
@@ -345,7 +357,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1436 wikidata=1296 delta=140"
     ],
-    "coordinates": "Point(11.256944444 43.773055555)"
+    "coordinates": "Point(11.256944444 43.773055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Florence%20Duomo%20from%20Michelangelo%20hill.jpg"
   },
   {
     "id": "machu-picchu",
@@ -364,7 +377,8 @@
     "wikidata_description": "15th-century Inca citadel in the Peruvian Andes and UNESCO World Heritage Site",
     "country": "Peru",
     "verification_issues": [],
-    "coordinates": "Point(-72.545555555 -13.163333333)"
+    "coordinates": "Point(-72.545555555 -13.163333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Machu%20Picchu%2C%202023%20%28012%29.jpg"
   },
   {
     "id": "great-pyramid-giza",
@@ -384,7 +398,8 @@
     "wikidata_description": "oldest and largest of the three pyramids in the Giza Necropolis; one of the seven ancient wonders of the world",
     "country": "Egypt",
     "verification_issues": [],
-    "coordinates": "Point(31.13422 29.97915)"
+    "coordinates": "Point(31.13422 29.97915)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kheops-Pyramid.jpg"
   },
   {
     "id": "sphinx-giza",
@@ -406,7 +421,8 @@
       "LABEL_MISMATCH: proposed='Great Sphinx of Giza' wikidata='The Great Sphinx'",
       "YEAR_MAJOR_DIFF: proposed=-2500 wikidata=-2559 delta=59"
     ],
-    "coordinates": "Point(31.13768 29.97527)"
+    "coordinates": "Point(31.13768 29.97527)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Great%20Sphinx%20of%20Giza%20May%202015.JPG"
   },
   {
     "id": "karnak-temple",
@@ -428,7 +444,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-2000 wikidata=-1899 delta=101"
     ],
-    "coordinates": "Point(32.658333333 25.718333333)"
+    "coordinates": "Point(32.658333333 25.718333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Luxor%2C%20Egypt%2C%20Karnak.jpg"
   },
   {
     "id": "luxor-temple",
@@ -448,7 +465,8 @@
     "wikidata_description": "ancient Egyptian tem",
     "country": "Egypt",
     "verification_issues": [],
-    "coordinates": "Point(32.639166666 25.7)"
+    "coordinates": "Point(32.639166666 25.7)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pylons%20and%20obelisk%20Luxor%20temple.JPG"
   },
   {
     "id": "abu-simbel",
@@ -471,7 +489,8 @@
       "LABEL_MISMATCH: proposed='Abu Simbel Temples' wikidata='Abu Simbel Airport'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(31.611667 22.375833)"
+    "coordinates": "Point(31.611667 22.375833)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Abu%20Simbel%20Airport.JPG"
   },
   {
     "id": "valley-of-kings",
@@ -493,7 +512,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(32.602358 25.74025)"
+    "coordinates": "Point(32.602358 25.74025)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Luxor%2C%20Tal%20der%20K%C3%B6nige%20%281995%2C%20860x605%29.jpg"
   },
   {
     "id": "step-pyramid-djoser",
@@ -515,7 +535,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=-2650 wikidata=-2639 delta=11"
     ],
-    "coordinates": "Point(31.216666666 29.871111111)"
+    "coordinates": "Point(31.216666666 29.871111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sakkara%2001.jpg"
   },
   {
     "id": "temple-of-hatshepsut",
@@ -538,7 +559,8 @@
       "LABEL_MISMATCH: proposed='Mortuary Temple of Hatshepsut' wikidata='Deir el-Bahari'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(32.6075 25.7375)"
+    "coordinates": "Point(32.6075 25.7375)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Templo%20funerario%20de%20Hatshepsut%2C%20Luxor%2C%20Egipto%2C%202022-04-03%2C%20DD%2013.jpg"
   },
   {
     "id": "philae-temple",
@@ -560,7 +582,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Temple of Philae' wikidata='Louis IV of France'",
       "YEAR_NOT_IN_WIKIDATA"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Louis%20IV%20denier%20Chinon%20936%20954.jpg"
   },
   {
     "id": "great-zimbabwe",
@@ -582,7 +605,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(30.933 -20.27)"
+    "coordinates": "Point(30.933 -20.27)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Great-Zimbabwe-6.jpg"
   },
   {
     "id": "lalibela-churches",
@@ -605,7 +629,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(39.046203 12.035561)"
+    "coordinates": "Point(39.046203 12.035561)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bete%20Giyorgis%2001.jpg"
   },
   {
     "id": "great-mosque-djenne",
@@ -628,7 +653,8 @@
       "LABEL_MISMATCH: proposed='Great Mosque of Djenne' wikidata='Great Mosque of Djenné'",
       "YEAR_MAJOR_DIFF: proposed=1240 wikidata=1906 delta=666"
     ],
-    "coordinates": "Point(-4.555555555 13.905277777)"
+    "coordinates": "Point(-4.555555555 13.905277777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Great%20Mosque%20of%20Djenn%C3%A9%201.jpg"
   },
   {
     "id": "timbuktu-mosques",
@@ -649,7 +675,8 @@
     "wikidata_description": "mosque in Timbuktu, Mali",
     "country": "Mali",
     "verification_issues": [],
-    "coordinates": "Point(-3.01 16.771388888)"
+    "coordinates": "Point(-3.01 16.771388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Djingareiber%20cour.jpg"
   },
   {
     "id": "meroe-pyramids",
@@ -671,7 +698,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(33.74916667 16.93833333)"
+    "coordinates": "Point(33.74916667 16.93833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sudan%20Meroe%20Pyramids%202001.JPG"
   },
   {
     "id": "aksum-obelisks",
@@ -690,7 +718,8 @@
     "wikidata_description": "4th-century phonolite stele in Axum, Tigray Region, Ethiopia",
     "country": "Ethiopia",
     "verification_issues": [],
-    "coordinates": "Point(38.719666666 14.132166666)"
+    "coordinates": "Point(38.719666666 14.132166666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Rome%20Stele.jpg"
   },
   {
     "id": "fasil-ghebbi",
@@ -712,7 +741,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(37.469722222 12.608055555)"
+    "coordinates": "Point(37.469722222 12.608055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/ET%20Gondar%20asv2018-02%20img02%20Fasil%20Ghebbi.jpg"
   },
   {
     "id": "kilwa-kisiwani",
@@ -734,7 +764,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1000 wikidata=900 delta=100"
     ],
-    "coordinates": "Point(39.51722 -8.98173)"
+    "coordinates": "Point(39.51722 -8.98173)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/GreatMosque.jpg"
   },
   {
     "id": "great-wall",
@@ -756,7 +787,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-221 wikidata=-700 delta=479"
     ],
-    "coordinates": "Point(116.564444444 40.431388888)"
+    "coordinates": "Point(116.564444444 40.431388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Wall%20of%20China%20at%20Jinshanling-edit.jpg"
   },
   {
     "id": "terracotta-army",
@@ -778,7 +810,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=-210 wikidata=-247 delta=37"
     ],
-    "coordinates": "Point(109.273055555 34.385)"
+    "coordinates": "Point(109.273055555 34.385)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/51714-Terracota-Army.jpg"
   },
   {
     "id": "mogao-caves",
@@ -800,7 +833,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(94.804166666 40.037222222)"
+    "coordinates": "Point(94.804166666 40.037222222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Dunhuang%20Mogao%20Ku%202013.12.31%2012-30-18.jpg"
   },
   {
     "id": "leshan-giant-buddha",
@@ -821,7 +855,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=713 wikidata=803 delta=90"
     ],
-    "coordinates": "Point(103.76925 29.546944444)"
+    "coordinates": "Point(103.76925 29.546944444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Leshan%20Giant%20Buddha%2C%2020161102.jpg"
   },
   {
     "id": "giant-wild-goose-pagoda",
@@ -841,7 +876,8 @@
     "wikidata_description": "pagoda",
     "country": "People's Republic of China",
     "verification_issues": [],
-    "coordinates": "Point(108.959335 34.219769)"
+    "coordinates": "Point(108.959335 34.219769)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Giant%20Wild%20Goose%20Pagoda.jpg"
   },
   {
     "id": "temple-of-heaven",
@@ -863,7 +899,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(116.4066 39.8822)"
+    "coordinates": "Point(116.4066 39.8822)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Heaven%2020160323%2001.jpg"
   },
   {
     "id": "summer-palace",
@@ -884,7 +921,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(116.2689 39.9975)"
+    "coordinates": "Point(116.2689 39.9975)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Longevity%20Hill%20of%20the%20Summer%20Palace.jpg"
   },
   {
     "id": "potala-palace",
@@ -906,7 +944,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1649 wikidata=637 delta=1012"
     ],
-    "coordinates": "Point(91.116944444 29.657777777)"
+    "coordinates": "Point(91.116944444 29.657777777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Potala.jpg"
   },
   {
     "id": "dazu-rock-carvings",
@@ -928,7 +967,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(105.706944444 29.713333333)"
+    "coordinates": "Point(105.706944444 29.713333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E8%B6%B3%E7%9F%B3%E5%88%BB.JPG"
   },
   {
     "id": "mount-wutai",
@@ -949,7 +989,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(113.566944444 39.081388888)"
+    "coordinates": "Point(113.566944444 39.081388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Wutai%202009%20431.jpg"
   },
   {
     "id": "hanging-monastery",
@@ -990,7 +1031,8 @@
     "wikidata_description": "pagoda in Kaifeng, China",
     "country": "People's Republic of China",
     "verification_issues": [],
-    "coordinates": "Point(114.36488889 34.81666667)"
+    "coordinates": "Point(114.36488889 34.81666667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/20250622%20Iron%20Pagoda%20Park%2007.jpg"
   },
   {
     "id": "zhaozhou-bridge",
@@ -1009,7 +1051,8 @@
     "wikidata_description": "open-spandrel arch bridge in Hebei Province, China",
     "country": "People's Republic of China",
     "verification_issues": [],
-    "coordinates": "Point(114.76325 37.72016667)"
+    "coordinates": "Point(114.76325 37.72016667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Anji%20Bridge%2C%20Zhao%20County%2C%202020-09-06%2005.jpg"
   },
   {
     "id": "chengde-mountain-resort",
@@ -1052,7 +1095,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(120.62555556 31.32666667)"
+    "coordinates": "Point(120.62555556 31.32666667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/20090905%20Suzhou%20Lion%20Grove%20Garden%204520.jpg"
   },
   {
     "id": "fujian-tulou",
@@ -1074,7 +1118,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(116.975 24.6587)"
+    "coordinates": "Point(116.975 24.6587)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hakka%20china.jpg"
   },
   {
     "id": "pingyao-ancient-city",
@@ -1096,7 +1141,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(112.176666666 37.198888888)"
+    "coordinates": "Point(112.176666666 37.198888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pingyao%2040.JPG"
   },
   {
     "id": "ming-tombs",
@@ -1118,7 +1164,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(116.2175 40.253333333)"
+    "coordinates": "Point(116.2175 40.253333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mingchangling201910.jpg"
   },
   {
     "id": "confucius-temple-qufu",
@@ -1140,7 +1187,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-478 wikidata=478 delta=956"
     ],
-    "coordinates": "Point(116.984 35.5967)"
+    "coordinates": "Point(116.984 35.5967)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/20230612%20Dacheng%20Dian%2C%20Qufu%20Kongmiao.jpg"
   },
   {
     "id": "white-horse-temple",
@@ -1160,7 +1208,8 @@
     "wikidata_description": "First Buddhist temple in China",
     "country": "People's Republic of China",
     "verification_issues": [],
-    "coordinates": "Point(112.599722222 34.723888888)"
+    "coordinates": "Point(112.599722222 34.723888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/27467-Luoyang%20%2849085730123%29.jpg"
   },
   {
     "id": "todai-ji",
@@ -1182,7 +1231,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Todai-ji' wikidata='Tōdai-ji Temple'"
     ],
-    "coordinates": "Point(135.839722222 34.689166666)"
+    "coordinates": "Point(135.839722222 34.689166666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Daibutsu-den%20in%20Todaiji%20Nara02bs3200.jpg"
   },
   {
     "id": "horyu-ji",
@@ -1204,7 +1254,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Horyu-ji' wikidata='Hōryū-ji Temple'"
     ],
-    "coordinates": "Point(135.734166666 34.614444444)"
+    "coordinates": "Point(135.734166666 34.614444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Horyu-ji45s2s4500.jpg"
   },
   {
     "id": "kinkaku-ji",
@@ -1226,7 +1277,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1397 wikidata=1976 delta=579"
     ],
-    "coordinates": "Point(-46.86551389 -23.74602778)"
+    "coordinates": "Point(-46.86551389 -23.74602778)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kinkaku-ji%20%28Brazil%2C%202017%29%2019.jpg"
   },
   {
     "id": "itsukushima-shrine",
@@ -1246,7 +1298,8 @@
     "wikidata_description": "Shinto shrine in Hiroshima Prefecture, Japan",
     "country": "Japan",
     "verification_issues": [],
-    "coordinates": "Point(132.320105 34.29577)"
+    "coordinates": "Point(132.320105 34.29577)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Itsukushima%20Gate.jpg"
   },
   {
     "id": "himeji-castle",
@@ -1268,7 +1321,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1609 wikidata=1346 delta=263"
     ],
-    "coordinates": "Point(134.693611111 34.839444444)"
+    "coordinates": "Point(134.693611111 34.839444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Himeji%20castle%20in%20may%202015.jpg"
   },
   {
     "id": "byodo-in",
@@ -1290,7 +1344,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Byodo-in' wikidata='Byōdō-in Temple'"
     ],
-    "coordinates": "Point(135.807777777 34.889444444)"
+    "coordinates": "Point(135.807777777 34.889444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Phoenix%20Hall%2C%20Byodo-in%2C%20November%202016%20-01.jpg"
   },
   {
     "id": "ise-grand-shrine",
@@ -1312,7 +1367,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Ise Grand Shrine' wikidata='Ise Jingū'"
     ],
-    "coordinates": "Point(136.725833333 34.455)"
+    "coordinates": "Point(136.725833333 34.455)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ise-Shrine%20Naiku-Ujibashi-Torii.jpg"
   },
   {
     "id": "nijo-castle",
@@ -1354,7 +1410,8 @@
     "wikidata_description": "Buddhist temple in Higashiyama, Kyoto",
     "country": "Japan",
     "verification_issues": [],
-    "coordinates": "Point(135.785002777 34.994830555)"
+    "coordinates": "Point(135.785002777 34.994830555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizu-dera%2C%20Kyoto%2C%20November%202016%20-02.jpg"
   },
   {
     "id": "gyeongbokgung",
@@ -1396,7 +1453,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(129.332222222 35.79)"
+    "coordinates": "Point(129.332222222 35.79)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Geungnakjeon%2C%20Bulguksa%2001.jpg"
   },
   {
     "id": "seokguram",
@@ -1419,7 +1477,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(129.349166666 35.795)"
+    "coordinates": "Point(129.349166666 35.795)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Korea-Gyeongju-Seokguram-13.jpg"
   },
   {
     "id": "haeinsa",
@@ -1439,7 +1498,8 @@
     "wikidata_description": "Buddhist temple in Hapcheon County, South Korea",
     "country": "South Korea",
     "verification_issues": [],
-    "coordinates": "Point(128.1 35.8)"
+    "coordinates": "Point(128.1 35.8)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Haeinsa%20Temple%2001.jpg"
   },
   {
     "id": "changdeokgung",
@@ -1460,7 +1520,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(126.991666666 37.579444444)"
+    "coordinates": "Point(126.991666666 37.579444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%EC%B0%BD%EB%8D%95%EA%B6%81%20%EC%A0%84%EA%B2%BD%20%282012%29.jpg"
   },
   {
     "id": "hwaseong-fortress",
@@ -1482,7 +1543,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(127.010202777 37.280733333)"
+    "coordinates": "Point(127.010202777 37.280733333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hwaseong%20Fortress%2C%20Suwon%2C%20Gyeonggi-do%2C%20Republic%20of%20Korea%20%282%29.jpg"
   },
   {
     "id": "angkor-thom",
@@ -1504,7 +1566,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(103.859682 13.443302)"
+    "coordinates": "Point(103.859682 13.443302)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bayon-temple.JPG"
   },
   {
     "id": "bayon",
@@ -1545,7 +1608,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(103.889166666 13.435)"
+    "coordinates": "Point(103.889166666 13.435)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ta%20Prohm.JPG"
   },
   {
     "id": "banteay-srei",
@@ -1564,7 +1628,8 @@
     "wikidata_description": "temple",
     "country": "Cambodia",
     "verification_issues": [],
-    "coordinates": "Point(103.96285057 13.59888275)"
+    "coordinates": "Point(103.96285057 13.59888275)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Banteay%20Srei%20full2.jpg"
   },
   {
     "id": "bagan-temples",
@@ -1585,7 +1650,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1057 wikidata=200 delta=857"
     ],
-    "coordinates": "Point(94.86 21.1725)"
+    "coordinates": "Point(94.86 21.1725)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Old%20Bagan%2C%20Myanmar%2C%20Bagan%20plains%20at%20sunset.jpg"
   },
   {
     "id": "shwedagon-pagoda",
@@ -1606,7 +1672,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(96.14944444 16.79833333)"
+    "coordinates": "Point(96.14944444 16.79833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Yangon%20-%20Shwedagon%20Pagoda%2003.jpg"
   },
   {
     "id": "wat-phra-kaew",
@@ -1647,7 +1714,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(99.703611111 17.021111111)"
+    "coordinates": "Point(99.703611111 17.021111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sukhothai%2C%20Buddhist%20stupas%20on%20the%20lake%2C%20Thailand.jpg"
   },
   {
     "id": "ayutthaya",
@@ -1668,7 +1736,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(100.5575086 14.351626)"
+    "coordinates": "Point(100.5575086 14.351626)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ayutthaya%20Historical%20Park%20%2844638637840%29.jpg"
   },
   {
     "id": "my-son",
@@ -1690,7 +1759,8 @@
       "LABEL_MISMATCH: proposed='My Son Sanctuary' wikidata='Mỹ Sơn'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(108.124446 15.76324)"
+    "coordinates": "Point(108.124446 15.76324)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/M%E1%BB%B9%20S%C6%A1n%20Vietnam%20Temple.jpg"
   },
   {
     "id": "hue-imperial-city",
@@ -1712,7 +1782,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(107.577777777 16.469444444)"
+    "coordinates": "Point(107.577777777 16.469444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Citadel%20Hue.jpg"
   },
   {
     "id": "vat-phou",
@@ -1733,7 +1804,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(105.815722222 14.848916666)"
+    "coordinates": "Point(105.815722222 14.848916666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Main%20path%20lined%20with%20stone%20pillars%20to%20the%20ruined%20Khmer%20Hindu%20temple%20of%20Wat%20Phou%2C%20Champasak%2C%20Laos.jpg"
   },
   {
     "id": "taj-mahal",
@@ -1755,7 +1827,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1643 wikidata=1631 delta=12"
     ],
-    "coordinates": "Point(78.041944444 27.175)"
+    "coordinates": "Point(78.041944444 27.175)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Taj%20Mahal%2C%20Agra%2C%20India%20edit3.jpg"
   },
   {
     "id": "ajanta-caves",
@@ -1775,7 +1848,8 @@
     "wikidata_description": "2nd century BCE to 1st century CE Buddhist cave monuments located in Maharashtra, India",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(75.70047222 20.55341667)"
+    "coordinates": "Point(75.70047222 20.55341667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ajanta%20%2863%29.jpg"
   },
   {
     "id": "ellora-caves",
@@ -1798,7 +1872,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(75.179166666 20.026388888)"
+    "coordinates": "Point(75.179166666 20.026388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ellora%20Caves%2C%20India%2C%20Kailasanatha%20Temple%202.jpg"
   },
   {
     "id": "konark-sun-temple",
@@ -1819,7 +1894,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1250 wikidata=1201 delta=49"
     ],
-    "coordinates": "Point(86.094596 19.887444)"
+    "coordinates": "Point(86.094596 19.887444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Konark%20Sun%20Temple%20Architecture9.jpg"
   },
   {
     "id": "khajuraho-temples",
@@ -1841,7 +1917,8 @@
       "LABEL_MISMATCH: proposed='Khajuraho Temples' wikidata='Khajuraho Group of Monuments'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(79.92222 24.85222)"
+    "coordinates": "Point(79.92222 24.85222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mahadev%20Temple%20Western%20Group%20of%20Temples%20Khajuraho%20India%20-%20panoramio.jpg"
   },
   {
     "id": "hampi",
@@ -1862,7 +1939,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(76.462162 15.334547)"
+    "coordinates": "Point(76.462162 15.334547)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hampi%2C%20India%2C%20Granite%20boulders%20of%20Matanga%20Hill.jpg"
   },
   {
     "id": "mahabodhi-temple",
@@ -1884,7 +1962,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(84.991358 24.696004)"
+    "coordinates": "Point(84.991358 24.696004)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mahabodhitemple.jpg"
   },
   {
     "id": "qutub-minar",
@@ -1906,7 +1985,8 @@
       "LABEL_MISMATCH: proposed='Qutub Minar' wikidata='Qutb Minar'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(77.185248 28.524355)"
+    "coordinates": "Point(77.185248 28.524355)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Madrasa%20and%20tomb%20of%20Alauddin%20Khalji%202.jpg"
   },
   {
     "id": "red-fort-delhi",
@@ -1928,7 +2008,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(77.240277777 28.655833333)"
+    "coordinates": "Point(77.240277777 28.655833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fort%2C%20Delhi%20by%20alexfurr.jpg"
   },
   {
     "id": "brihadeeswarar-temple",
@@ -1949,7 +2030,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Brihadeeswarar Temple' wikidata='Prahadisvarar Temple'"
     ],
-    "coordinates": "Point(79.1325 10.78305556)"
+    "coordinates": "Point(79.1325 10.78305556)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20temple%20de%20Brihadishwara%20%28Tanjore%2C%20Inde%29%20%2814354574611%29.jpg"
   },
   {
     "id": "meenakshi-temple",
@@ -1970,7 +2052,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1600 wikidata=1200 delta=400"
     ],
-    "coordinates": "Point(78.119444444 9.919722222)"
+    "coordinates": "Point(78.119444444 9.919722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Madurai%20Meenakshi%20temple%202.jpg"
   },
   {
     "id": "ranakpur-temple",
@@ -1989,7 +2072,8 @@
     "wikidata_description": "Jain temple of Ranakpur",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(73.447 25.135)"
+    "coordinates": "Point(73.447 25.135)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ranakpur-Adinath-Jaintempel-18-Westseite-2018-gje.jpg"
   },
   {
     "id": "fatehpur-sikri",
@@ -2010,7 +2094,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(77.661111111 27.091111111)"
+    "coordinates": "Point(77.661111111 27.091111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Fatehpur%20Sikri-%20Hamamm.jpg"
   },
   {
     "id": "shore-temple",
@@ -2031,7 +2116,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=700 wikidata=732 delta=32"
     ],
-    "coordinates": "Point(80.19861111 12.61638889)"
+    "coordinates": "Point(80.19861111 12.61638889)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mamallapuram.jpg"
   },
   {
     "id": "sigiriya",
@@ -2052,7 +2138,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(80.759722222 7.956944444)"
+    "coordinates": "Point(80.759722222 7.956944444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Beauty%20of%20Sigiriya%20by%20Binuka.jpg"
   },
   {
     "id": "anuradhapura",
@@ -2074,7 +2161,8 @@
       "LABEL_MISMATCH: proposed='Sacred City of Anuradhapura' wikidata='Quirinal Hill'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(12.488333333 41.901111111)"
+    "coordinates": "Point(12.488333333 41.901111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Quirinal.palace.in.rome.arp.jpg"
   },
   {
     "id": "polonnaruwa",
@@ -2095,7 +2183,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(81.0 7.933333333)"
+    "coordinates": "Point(81.0 7.933333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Polonnaruwa%2002.jpg"
   },
   {
     "id": "swayambhunath",
@@ -2116,7 +2205,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(85.29 27.715)"
+    "coordinates": "Point(85.29 27.715)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Swayambhu%2C%20Kathmandu%2C%20Nepal.jpg"
   },
   {
     "id": "mohenjo-daro",
@@ -2136,7 +2226,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mohenjodaro%20Sindh.jpeg"
   },
   {
     "id": "taxila",
@@ -2157,7 +2248,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Double-Headed%20Eagle%20Stupa%20at%20Sirkap%2008.jpg"
   },
   {
     "id": "persepolis",
@@ -2177,7 +2269,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20stone%20columns%20of%20the%20Gate%20of%20All%20Nations%2C%20they%20were%2016%C2%BD%20meters%20high%20and%20were%20topped%20with%20capitals%20in%20the%20form%20of%20a%20double%20bull%2C%20Persepolis%2C%20Iran%20%2847779521811%29.jpg"
   },
   {
     "id": "petra",
@@ -2198,7 +2291,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Treasury%2C%20Petra%2C%20Jordan5.jpg"
   },
   {
     "id": "alhambra",
@@ -2219,7 +2313,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Alhambra%20detail.jpg"
   },
   {
     "id": "al-aqsa-mosque",
@@ -2239,7 +2334,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-2013-Temple%20Mount-Al-Aqsa%20Mosque%20%28NE%20exposure%29.jpg"
   },
   {
     "id": "great-mosque-samarra",
@@ -2259,7 +2355,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Samara%20spiralovity%20minaret%20rijen1973.jpg"
   },
   {
     "id": "sultan-ahmed-mosque",
@@ -2279,7 +2376,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Dendroaspis%20polylepis%20by%20Bill%20Love.jpg"
   },
   {
     "id": "suleymaniye-mosque",
@@ -2299,7 +2397,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Suleymaniye%20Mosque%20London%2C%20E2.jpg"
   },
   {
     "id": "topkapi-palace",
@@ -2320,7 +2419,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Leptoceratops%20BW.jpg"
   },
   {
     "id": "isfahan-imam-mosque",
@@ -2361,7 +2461,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pasargadae%2C%20Marv%20Dasht%2C%20near%20Shiraz%20-%204-8-2013.jpg"
   },
   {
     "id": "naqsh-e-rostam",
@@ -2404,7 +2505,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Bacchus.jpg"
   },
   {
     "id": "krak-des-chevaliers",
@@ -2425,7 +2527,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Krak%20des%20Chevaliers%2001.jpg"
   },
   {
     "id": "palmyra",
@@ -2446,7 +2549,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Palmira%20al%20capvespre%20%282495033007%29.jpg"
   },
   {
     "id": "umayyad-mosque-damascus",
@@ -2466,7 +2570,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Blagoveshchensky%20Temple%20in%20Harbin.JPG"
   },
   {
     "id": "citadel-aleppo",
@@ -2487,7 +2592,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Citadel%20of%20Aleppo.jpg"
   },
   {
     "id": "al-azhar-mosque",
@@ -2507,7 +2613,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20-%20Islamic%20district%20-%20Al%20Azhar%20Mosque%20and%20University.JPG"
   },
   {
     "id": "ibn-tulun-mosque",
@@ -2527,7 +2634,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kairo%20Ibn%20Tulun%20Moschee%20BW%204.jpg"
   },
   {
     "id": "citadel-cairo",
@@ -2547,7 +2655,8 @@
     "wikidata_description": "medieval Islamic-era fortification in Cairo, Egypt",
     "country": "Egypt",
     "verification_issues": [],
-    "coordinates": "Point(31.2614 30.0294)"
+    "coordinates": "Point(31.2614 30.0294)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20HuTect%20ShOts%20-%20Citadel%20of%20Salah%20El.Din%20and%20Masjid%20Muhammad%20Ali%20%D9%82%D9%84%D8%B9%D8%A9%20%D8%B5%D9%84%D8%A7%D8%AD%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A%20%D9%88%D9%85%D8%B3%D8%AC%D8%AF%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D9%84%D9%8A%20-%20Cairo%20-%20Egypt%20-%2017%2004%202010%20%284%29.jpg"
   },
   {
     "id": "stonehenge",
@@ -2568,7 +2677,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-2500 wikidata=-3000 delta=500"
     ],
-    "coordinates": "Point(-1.826111111 51.178888888)"
+    "coordinates": "Point(-1.826111111 51.178888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge%20Total.jpg"
   },
   {
     "id": "knossos",
@@ -2589,7 +2699,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-1900 wikidata=-1649 delta=251"
     ],
-    "coordinates": "Point(25.16314444 35.29792778)"
+    "coordinates": "Point(25.16314444 35.29792778)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Armon%20Knossos%20P1060086.JPG"
   },
   {
     "id": "mycenae",
@@ -2611,7 +2722,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(22.756111111 37.730833333)"
+    "coordinates": "Point(22.756111111 37.730833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lions-Gate-Mycenae.jpg"
   },
   {
     "id": "temple-of-olympian-zeus",
@@ -2634,7 +2746,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(23.733077777 37.969372222)"
+    "coordinates": "Point(23.733077777 37.969372222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Olympian%20Zeus%20Athens%20Greece%201.jpg"
   },
   {
     "id": "delphi",
@@ -2656,7 +2769,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(22.501666666 38.482222222)"
+    "coordinates": "Point(22.501666666 38.482222222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Delfi%20Apollons%20tempel.jpg"
   },
   {
     "id": "epidaurus-theater",
@@ -2677,7 +2791,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(23.079166666 37.596111111)"
+    "coordinates": "Point(23.079166666 37.596111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/07Epidaurus%20Theater07.jpg"
   },
   {
     "id": "roman-forum",
@@ -2698,7 +2813,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-500 wikidata=-800 delta=300"
     ],
-    "coordinates": "Point(12.4852 41.8922)"
+    "coordinates": "Point(12.4852 41.8922)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Foro%20Romano%20Musei%20Capitolini%20Roma.jpg"
   },
   {
     "id": "pompeii",
@@ -2718,7 +2834,8 @@
     "wikidata_description": "ancient Roman city near modern Naples, Italy",
     "country": "Italy",
     "verification_issues": [],
-    "coordinates": "Point(14.489722 40.750556)"
+    "coordinates": "Point(14.489722 40.750556)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pompeii%20%284873744179%29.jpg"
   },
   {
     "id": "hadrians-wall",
@@ -2738,7 +2855,8 @@
     "wikidata_description": "defensive fortification in Roman Britain",
     "country": "United Kingdom",
     "verification_issues": [],
-    "coordinates": "Point(-2.2925 55.024166666)"
+    "coordinates": "Point(-2.2925 55.024166666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Section%20of%20Hadrian%27s%20Wall%201.jpg"
   },
   {
     "id": "pont-du-gard",
@@ -2757,7 +2875,8 @@
     "wikidata_description": "ancient Roman aqueduct bridge that crosses the Gardon River in Vers-Pont-du-Gard, France",
     "country": "France",
     "verification_issues": [],
-    "coordinates": "Point(4.5355 43.9473)"
+    "coordinates": "Point(4.5355 43.9473)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pont%20du%20Gard%20BLS.jpg"
   },
   {
     "id": "aqueduct-segovia",
@@ -2778,7 +2897,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=100 wikidata=200 delta=100"
     ],
-    "coordinates": "Point(-4.117805555 40.947888888)"
+    "coordinates": "Point(-4.117805555 40.947888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Aqueduct%20of%20Segovia%2008.jpg"
   },
   {
     "id": "baths-of-caracalla",
@@ -2797,7 +2917,8 @@
     "wikidata_description": "public baths in ancient Rome",
     "country": "Italy",
     "verification_issues": [],
-    "coordinates": "Point(12.492764 41.880264)"
+    "coordinates": "Point(12.492764 41.880264)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Baths%20of%20Caracalla%2C%20facing%20Caldarium.jpg"
   },
   {
     "id": "diocletians-palace",
@@ -2818,7 +2939,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=305 wikidata=293 delta=12"
     ],
-    "coordinates": "Point(16.438333333 43.508055555)"
+    "coordinates": "Point(16.438333333 43.508055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Diocletian%27s%20Palace%20%28original%20appearance%29.jpg"
   },
   {
     "id": "westminster-abbey",
@@ -2840,7 +2962,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1245 wikidata=901 delta=344"
     ],
-    "coordinates": "Point(-0.127367 51.4994)"
+    "coordinates": "Point(-0.127367 51.4994)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Westminster-Abbey.JPG"
   },
   {
     "id": "cologne-cathedral",
@@ -2860,7 +2983,8 @@
     "wikidata_description": "Roman-Catholic cathedral in Cologne, Germany",
     "country": "Germany",
     "verification_issues": [],
-    "coordinates": "Point(6.958333333 50.941388888)"
+    "coordinates": "Point(6.958333333 50.941388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6lner%20Dom%20von%20Osten.jpg"
   },
   {
     "id": "mont-saint-michel",
@@ -2881,7 +3005,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=966 wikidata=1928 delta=962"
     ],
-    "coordinates": "Point(-75.3333 46.7833)"
+    "coordinates": "Point(-75.3333 46.7833)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mont-St-Michel%20QC%201.JPG"
   },
   {
     "id": "st-peters-basilica",
@@ -2903,7 +3028,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1626 wikidata=1506 delta=120"
     ],
-    "coordinates": "Point(12.453416666 41.902222222)"
+    "coordinates": "Point(12.453416666 41.902222222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Basilica%20di%20San%20Pietro%20in%20Vaticano%20September%202015-1a.jpg"
   },
   {
     "id": "milan-cathedral",
@@ -2923,7 +3049,8 @@
     "wikidata_description": "cathedral church of Milan, Italy",
     "country": "Italy",
     "verification_issues": [],
-    "coordinates": "Point(9.190578 45.463968)"
+    "coordinates": "Point(9.190578 45.463968)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/20110724%20Milan%20Cathedral%205260.jpg"
   },
   {
     "id": "sagrada-familia",
@@ -2944,7 +3071,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-71.383333333 -35.0)"
+    "coordinates": "Point(-71.383333333 -35.0)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sagrada%20Familia%2C%20Maule.jpg"
   },
   {
     "id": "tower-of-london",
@@ -2963,7 +3091,8 @@
     "wikidata_description": "castle in central London, United Kingdom",
     "country": "United Kingdom",
     "verification_issues": [],
-    "coordinates": "Point(-0.076198055 51.5082)"
+    "coordinates": "Point(-0.076198055 51.5082)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Tower%20of%20London%20viewed%20from%20the%20River%20Thames.jpg"
   },
   {
     "id": "carcassonne",
@@ -2985,7 +3114,8 @@
       "LABEL_MISMATCH: proposed='Cite de Carcassonne' wikidata='Cité de Carcassonne'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(2.363788 43.206439)"
+    "coordinates": "Point(2.363788 43.206439)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Cit%C3%A9%20de%20Carcassonne.jpg"
   },
   {
     "id": "alhambra-nasrid",
@@ -3029,7 +3159,8 @@
       "LABEL_MISMATCH: proposed='St. Mark's Basilica' wikidata='St Mark's Basilica'",
       "YEAR_MAJOR_DIFF: proposed=1063 wikidata=828 delta=235"
     ],
-    "coordinates": "Point(12.339722222 45.434444444)"
+    "coordinates": "Point(12.339722222 45.434444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Venice%20-%20St.%20Marc%27s%20Basilica%2001.jpg"
   },
   {
     "id": "leaning-tower-pisa",
@@ -3048,7 +3179,8 @@
     "wikidata_description": "cathedral bell tower in Pisa, Italy",
     "country": "Italy",
     "verification_issues": [],
-    "coordinates": "Point(10.396624 43.72301)"
+    "coordinates": "Point(10.396624 43.72301)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Campanile%20D%C3%B4me%20-%20Pise%20%28IT52%29%20-%202022-08-31%20-%2020.jpg"
   },
   {
     "id": "palace-of-the-popes",
@@ -3070,7 +3202,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(4.8075 43.9508)"
+    "coordinates": "Point(4.8075 43.9508)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Avignon%2C%20Palais%20des%20Papes%20by%20JM%20Rosier.jpg"
   },
   {
     "id": "prague-castle",
@@ -3091,7 +3224,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=870 wikidata=900 delta=30"
     ],
-    "coordinates": "Point(14.4 50.09)"
+    "coordinates": "Point(14.4 50.09)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Castillo%20de%20Praga%2C%20Praga%2C%20Rep%C3%BAblica%20Checa%2C%202022-07-02%2C%20DD%20209.jpg"
   },
   {
     "id": "neuschwanstein",
@@ -3112,7 +3246,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1886 wikidata=1869 delta=17"
     ],
-    "coordinates": "Point(10.749441807 47.557488542)"
+    "coordinates": "Point(10.749441807 47.557488542)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Schloss%20Neuschwanstein%202013.jpg"
   },
   {
     "id": "versailles",
@@ -3133,7 +3268,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1682 wikidata=1661 delta=21"
     ],
-    "coordinates": "Point(2.120277777 48.804722222)"
+    "coordinates": "Point(2.120277777 48.804722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Vue%20a%C3%A9rienne%20du%20domaine%20de%20Versailles%20par%20ToucanWings%20-%20Creative%20Commons%20By%20Sa%203.0%20-%20083.jpg"
   },
   {
     "id": "edinburgh-castle",
@@ -3154,7 +3290,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1103 wikidata=1200 delta=97"
     ],
-    "coordinates": "Point(-3.20073 55.9487)"
+    "coordinates": "Point(-3.20073 55.9487)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Edinburgh%20Castle%20from%20the%20Grassmarket.jpg"
   },
   {
     "id": "acropolis",
@@ -3175,7 +3312,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-447 wikidata=-500 delta=53"
     ],
-    "coordinates": "Point(23.726111111 37.971666666)"
+    "coordinates": "Point(23.726111111 37.971666666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Attica%2006-13%20Athens%2050%20View%20from%20Philopappos%20-%20Acropolis%20Hill.jpg"
   },
   {
     "id": "chichen-itza",
@@ -3196,7 +3334,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=600 wikidata=455 delta=145"
     ],
-    "coordinates": "Point(-88.568611111 20.683055555)"
+    "coordinates": "Point(-88.568611111 20.683055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Chichen%20Itza%203.jpg"
   },
   {
     "id": "teotihuacan",
@@ -3217,7 +3356,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-98.843888888 19.6925)"
+    "coordinates": "Point(-98.843888888 19.6925)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2020-02-11%20Teotihuacan%20la%20Avenida%20de%20los%20Muertos%20y%20la%20Pir%C3%A1mide%20del%20Sol.jpg"
   },
   {
     "id": "tikal",
@@ -3238,7 +3378,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-89.623613888 17.222094444)"
+    "coordinates": "Point(-89.623613888 17.222094444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Tikal%203.jpg"
   },
   {
     "id": "palenque",
@@ -3299,7 +3440,8 @@
     "wikidata_description": "main Temple of Tenochtitlan",
     "country": "Mexico",
     "verification_issues": [],
-    "coordinates": "Point(-99.131389 19.435)"
+    "coordinates": "Point(-99.131389 19.435)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Templo%20Mayor%2050.jpg"
   },
   {
     "id": "tulum",
@@ -3320,7 +3462,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1200 wikidata=1900 delta=700"
     ],
-    "coordinates": "Point(-87.463204722 20.210776666)"
+    "coordinates": "Point(-87.463204722 20.210776666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Tulum%20QR.JPG"
   },
   {
     "id": "uxmal",
@@ -3341,7 +3484,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-89.771388888 20.359444444)"
+    "coordinates": "Point(-89.771388888 20.359444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panoramica%20Uxmal.jpg"
   },
   {
     "id": "sacsayhuaman",
@@ -3364,7 +3508,8 @@
       "LABEL_MISMATCH: proposed='Sacsayhuaman' wikidata='Saqsaywaman'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-71.982222 -13.507778)"
+    "coordinates": "Point(-71.982222 -13.507778)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sacsayhuam%C3%A1n%2C%20Cusco%2C%20Per%C3%BA%2C%202015-07-31%2C%20DD%2027.JPG"
   },
   {
     "id": "ollantaytambo",
@@ -3386,7 +3531,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-72.263333333 -13.258055555)"
+    "coordinates": "Point(-72.263333333 -13.258055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ollantaytambo%2C%20Peru.jpg"
   },
   {
     "id": "tiwanaku",
@@ -3407,7 +3553,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-68.673333333 -16.554722222)"
+    "coordinates": "Point(-68.673333333 -16.554722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Zonnepoort%20tiwanaku.jpg"
   },
   {
     "id": "chan-chan",
@@ -3426,7 +3573,8 @@
     "wikidata_description": "Archaeological site in Peru",
     "country": "Peru",
     "verification_issues": [],
-    "coordinates": "Point(-79.075 -8.110555555)"
+    "coordinates": "Point(-79.075 -8.110555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Chan%20Chan%2C%202023%20%2832%29.jpg"
   },
   {
     "id": "mesa-verde",
@@ -3488,7 +3636,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-91.4114 32.6367)"
+    "coordinates": "Point(-91.4114 32.6367)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mound%20A%20at%20Poverty%20Point.jpg"
   },
   {
     "id": "nazca-lines",
@@ -3507,7 +3656,8 @@
     "wikidata_description": "large geoglyphs made in the soil of the Nazca Desert in Peru",
     "country": "Peru",
     "verification_issues": [],
-    "coordinates": "Point(-75.135 -14.6975)"
+    "coordinates": "Point(-75.135 -14.6975)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/L%C3%ADneas%20de%20Nazca%2C%20Nazca%2C%20Per%C3%BA%2C%202015-07-29%2C%20DD%2058.JPG"
   },
   {
     "id": "copan",
@@ -3547,7 +3697,8 @@
     "wikidata_description": "historical center of Samarkand, Uzbekistan",
     "country": "Uzbekistan",
     "verification_issues": [],
-    "coordinates": "Point(66.975555555 39.654722222)"
+    "coordinates": "Point(66.975555555 39.654722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Registan%2001.jpg"
   },
   {
     "id": "bukhara-kalon-minaret",
@@ -3569,7 +3720,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Kalon Minaret, Bukhara' wikidata='Minaret Kalyan'",
       "YEAR_MAJOR_DIFF: proposed=1127 wikidata=1929 delta=802"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Benkov-nukus%20museum%20of%20art-1120060.jpg"
   },
   {
     "id": "khiva-ichan-kala",
@@ -3592,7 +3744,8 @@
       "LABEL_MISMATCH: proposed='Ichan Kala, Khiva' wikidata='Itchan Kala'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(60.359476 41.377718)"
+    "coordinates": "Point(60.359476 41.377718)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/KhivaWalls.jpg"
   },
   {
     "id": "merv",
@@ -3615,7 +3768,8 @@
       "LABEL_MISMATCH: proposed='Ancient Merv' wikidata='Mary'",
       "YEAR_MAJOR_DIFF: proposed=500 wikidata=1884 delta=1384"
     ],
-    "coordinates": "Point(61.833333333 37.6)"
+    "coordinates": "Point(61.833333333 37.6)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mary%20with%20Hajji%20Gurbanguly%20Mosque%20%2831161481347%29.jpg"
   },
   {
     "id": "dunhuang-crescent-spring",
@@ -3657,7 +3811,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(127.33698 43.71919)"
+    "coordinates": "Point(127.33698 43.71919)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%E6%96%B0%E7%AB%99%E4%B8%BB%E8%A6%81%E8%A1%97%E9%81%93%20main%20street%20-%20panoramio%20%281%29.jpg"
   },
   {
     "id": "gaochang-ruins",
@@ -3678,7 +3833,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(89.529166666 42.852777777)"
+    "coordinates": "Point(89.529166666 42.852777777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Turpan-gaochang-d10.jpg"
   },
   {
     "id": "bezeklik-caves",
@@ -3700,7 +3856,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(89.539726 42.955427)"
+    "coordinates": "Point(89.539726 42.955427)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Turpan-bezeklik-cuevas-d01.jpg"
   },
   {
     "id": "shahrisabz",
@@ -3746,7 +3903,8 @@
       "LABEL_MISMATCH: proposed='Buddhas of Bamyan' wikidata='Buddhas of Bamiyan'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(67.826802777 34.832041666)"
+    "coordinates": "Point(67.826802777 34.832041666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Buddha%20of%20Bamiyan.jpg"
   },
   {
     "id": "moai-easter-island",
@@ -3789,7 +3947,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(158.332222 6.841944)"
+    "coordinates": "Point(158.332222 6.841944)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nan%20madol.jpg"
   },
   {
     "id": "tongatapu-langi",
@@ -3833,7 +3992,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-6.4755655 53.6947251)"
+    "coordinates": "Point(-6.4755655 53.6947251)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Irelands%20history.jpg"
   },
   {
     "id": "gobekli-tepe",
@@ -3856,7 +4016,8 @@
       "LABEL_MISMATCH: proposed='Gobekli Tepe' wikidata='Göbekli Tepe'",
       "YEAR_MAJOR_DIFF: proposed=-9500 wikidata=-9999 delta=499"
     ],
-    "coordinates": "Point(38.9225 37.223055555)"
+    "coordinates": "Point(38.9225 37.223055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6bekli%20Tepe%2C%20Urfa.jpg"
   },
   {
     "id": "catalhoyuk",
@@ -3877,7 +4038,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Catalhoyuk' wikidata='Çatalhöyük'"
     ],
-    "coordinates": "Point(32.828333333 37.6675)"
+    "coordinates": "Point(32.828333333 37.6675)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/CatalHoyukSouthArea.JPG"
   },
   {
     "id": "carnac-stones",
@@ -3920,7 +4082,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(34.615277777 40.019722222)"
+    "coordinates": "Point(34.615277777 40.019722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lion%20Gate%2C%20Hattusa%2013%20%28cropped%29.jpg"
   },
   {
     "id": "ur-ziggurat",
@@ -3940,7 +4103,8 @@
     "wikidata_description": "early Bronze Age ziggurat in present-day Iraq",
     "country": "Iraq",
     "verification_issues": [],
-    "coordinates": "Point(46.1025 30.9625)"
+    "coordinates": "Point(46.1025 30.9625)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ancient%20ziggurat%20at%20Ali%20Air%20Base%20Iraq%202005.jpg"
   },
   {
     "id": "ishtar-gate",
@@ -3959,7 +4123,8 @@
     "wikidata_description": "eighth gate to the inner city of Babylon",
     "country": "Germany",
     "verification_issues": [],
-    "coordinates": "Point(44.422222 32.543333)"
+    "coordinates": "Point(44.422222 32.543333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ishtar%20Gate%20at%20Berlin%20Museum.jpg"
   },
   {
     "id": "ephesus",
@@ -3979,7 +4144,8 @@
     "wikidata_description": "ancient Greek city in Anatolia",
     "country": "Turkey",
     "verification_issues": [],
-    "coordinates": "Point(27.340833 37.939722)"
+    "coordinates": "Point(27.340833 37.939722)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ephesus%20Celsus%20Library%20Fa%C3%A7ade.jpg"
   },
   {
     "id": "jerash",
@@ -4001,7 +4167,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(35.891397222 32.272280555)"
+    "coordinates": "Point(35.891397222 32.272280555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jerash%20City.jpg"
   },
   {
     "id": "leptis-magna",
@@ -4022,7 +4189,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-600 wikidata=-700 delta=100"
     ],
-    "coordinates": "Point(14.2922 32.636748)"
+    "coordinates": "Point(14.2922 32.636748)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Leptis%20Magna%20%2829%29%20%288288918733%29.jpg"
   },
   {
     "id": "volubilis",
@@ -4043,7 +4211,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-200 wikidata=-399 delta=199"
     ],
-    "coordinates": "Point(-5.553611111 34.071111111)"
+    "coordinates": "Point(-5.553611111 34.071111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Volubilis%2CMorocco.jpg"
   },
   {
     "id": "timgad",
@@ -4065,7 +4234,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(6.468666 35.484237)"
+    "coordinates": "Point(6.468666 35.484237)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Timgad%2C%20Algeria%20-%20panoramio%20%2830%29.jpg"
   },
   {
     "id": "maijishan-grottoes",
@@ -4087,7 +4257,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(106.005973 34.350136)"
+    "coordinates": "Point(106.005973 34.350136)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Majishan%20entire%20hill%2020090226.jpg"
   },
   {
     "id": "lingyin-temple",
@@ -4108,7 +4279,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(120.09666667 30.24277778)"
+    "coordinates": "Point(120.09666667 30.24277778)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lingyin%20si.JPG"
   },
   {
     "id": "yongle-palace",
@@ -4130,7 +4302,8 @@
       "LABEL_MISMATCH: proposed='Yongle Palace' wikidata='Yongle Temple'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(110.6875 34.72333333)"
+    "coordinates": "Point(110.6875 34.72333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Yonglegong%20chongyangdian.JPG"
   },
   {
     "id": "nanchan-temple",
@@ -4151,7 +4324,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(113.113825142 38.701256257)"
+    "coordinates": "Point(113.113825142 38.701256257)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Wutai%20Nanchan%20Si%202013.08.28%2013-43-47.jpg"
   },
   {
     "id": "foguang-temple",
@@ -4172,7 +4346,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=857 wikidata=1137 delta=280"
     ],
-    "coordinates": "Point(113.38777778 38.86916667)"
+    "coordinates": "Point(113.38777778 38.86916667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Foguang%20Temple%209.JPG"
   },
   {
     "id": "yingxian-pagoda",
@@ -4194,7 +4369,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Wooden Pagoda of Yingxian' wikidata='Pagoda of Fogong Temple'"
     ],
-    "coordinates": "Point(113.18194444 39.56527778)"
+    "coordinates": "Point(113.18194444 39.56527778)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Fogong%20Pagoda%201.jpg"
   },
   {
     "id": "shaolin-temple",
@@ -4233,7 +4409,8 @@
     "wikidata_description": "Buddhist temple in Barkhor Square in Lhasa",
     "country": "People's Republic of China",
     "verification_issues": [],
-    "coordinates": "Point(91.132222222 29.653055555)"
+    "coordinates": "Point(91.132222222 29.653055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jokhang%20Temple%20in%20Tibet.jpg"
   },
   {
     "id": "dujiangyan",
@@ -4254,7 +4431,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(103.60441667 31.00925)"
+    "coordinates": "Point(103.60441667 31.00925)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Dujiang%20Weir.jpg"
   },
   {
     "id": "wudang-mountains",
@@ -4276,7 +4454,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(111.003888888 32.400833333)"
+    "coordinates": "Point(111.003888888 32.400833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Wudangshan%202003%2010.jpg"
   },
   {
     "id": "ancient-city-lijiang",
@@ -4298,7 +4477,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(100.23333333 26.86666667)"
+    "coordinates": "Point(100.23333333 26.86666667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/1%20lijiang%20old%20town%202012a.jpg"
   },
   {
     "id": "longhua-temple",
@@ -4319,7 +4499,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(121.44656111 31.17695)"
+    "coordinates": "Point(121.44656111 31.17695)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/LonghuaTemple02.jpg"
   },
   {
     "id": "great-wall-mutianyu",
@@ -4341,7 +4522,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(116.5619 40.43801667)"
+    "coordinates": "Point(116.5619 40.43801667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Great%20Wall%20of%20China%20July%202006.JPG"
   },
   {
     "id": "toshogu-shrine",
@@ -4363,7 +4545,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Nikko Tosho-gu' wikidata='Nikkō Tōshō-gū'"
     ],
-    "coordinates": "Point(139.598611111 36.759166666)"
+    "coordinates": "Point(139.598611111 36.759166666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikko%20Toshogu%20Yomeimon%20Gate%202024.jpg"
   },
   {
     "id": "ryoan-ji",
@@ -4385,7 +4568,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Ryoan-ji' wikidata='Ryōan-ji Temple'"
     ],
-    "coordinates": "Point(135.718333333 35.034444444)"
+    "coordinates": "Point(135.718333333 35.034444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/250201%20Ryoan-ji%20Kyoto%20Japan06s3.jpg"
   },
   {
     "id": "ginkaku-ji",
@@ -4407,7 +4591,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1482 wikidata=1465 delta=17"
     ],
-    "coordinates": "Point(135.798333333 35.026666666)"
+    "coordinates": "Point(135.798333333 35.026666666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/GinkakujiTemple.jpg"
   },
   {
     "id": "fushimi-inari",
@@ -4427,7 +4612,8 @@
     "wikidata_description": "Shinto shrines in Kyoto, Japan",
     "country": "Japan",
     "verification_issues": [],
-    "coordinates": "Point(135.773386 34.967202)"
+    "coordinates": "Point(135.773386 34.967202)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Fushimiinari-taisha%2C%20naihaiden-1.jpg"
   },
   {
     "id": "matsumoto-castle",
@@ -4449,7 +4635,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1594 wikidata=1504 delta=90"
     ],
-    "coordinates": "Point(137.969166666 36.238888888)"
+    "coordinates": "Point(137.969166666 36.238888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Matsumoto%20Castle05s5s4592.jpg"
   },
   {
     "id": "senso-ji",
@@ -4471,7 +4658,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Senso-ji' wikidata='Sensō-ji Temple'"
     ],
-    "coordinates": "Point(139.796638888 35.714555555)"
+    "coordinates": "Point(139.796638888 35.714555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sensoji%202023.jpg"
   },
   {
     "id": "meiji-shrine",
@@ -4493,7 +4681,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1920 wikidata=1702 delta=218"
     ],
-    "coordinates": "Point(139.91548 35.79731)"
+    "coordinates": "Point(139.91548 35.79731)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Meiji-jinja%20%28Kamihong%C5%8D%2C%20Matsudo%29%2005.jpg"
   },
   {
     "id": "jongmyo",
@@ -4515,7 +4704,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(126.993611111 37.574722222)"
+    "coordinates": "Point(126.993611111 37.574722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jongmyo-Jeongjeon.jpg"
   },
   {
     "id": "namhansanseong",
@@ -4537,7 +4727,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(127.18419444 37.47802778)"
+    "coordinates": "Point(127.18419444 37.47802778)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Khitai5.jpg"
   },
   {
     "id": "gyeongju-tumuli",
@@ -4559,7 +4750,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(129.22666667 35.78888889)"
+    "coordinates": "Point(129.22666667 35.78888889)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%BE%D1%8F%D1%81%20%D0%BF%D0%B0%D1%80%D0%BA%D0%B0%20%D0%A2%D1%83%D0%BC%D1%83%D0%BB%D0%B8.jpg"
   },
   {
     "id": "preah-vihear",
@@ -4600,7 +4792,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(104.23833333 13.47638889)"
+    "coordinates": "Point(104.23833333 13.47638889)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Beng%20Mealea%20%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%B6%E1%9E%9F%E1%9E%B6%E1%9E%91%E1%9E%94%E1%9E%B9%E1%9E%84%E1%9E%98%E1%9E%B6%E1%9E%9B%E1%9E%B6%20%E3%83%99%E3%83%B3%E3%83%A1%E3%83%AA%E3%82%A2%20DSCF4686.jpg"
   },
   {
     "id": "phnom-bakheng",
@@ -4619,7 +4812,8 @@
     "wikidata_description": "First built temple of Angkor, Cambodia",
     "country": "Cambodia",
     "verification_issues": [],
-    "coordinates": "Point(103.856 13.42380556)"
+    "coordinates": "Point(103.856 13.42380556)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Phnom%20Bakheng.jpg"
   },
   {
     "id": "ananda-temple",
@@ -4640,7 +4834,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1105 wikidata=1091 delta=14"
     ],
-    "coordinates": "Point(94.867713 21.170903)"
+    "coordinates": "Point(94.867713 21.170903)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bagan%2C%20Myanmar%2C%20Ananda%20Temple.jpg"
   },
   {
     "id": "golden-rock-myanmar",
@@ -4661,7 +4856,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(97.09843 17.48358)"
+    "coordinates": "Point(97.09843 17.48358)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Rock.JPG"
   },
   {
     "id": "wat-arun",
@@ -4682,7 +4878,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1768 wikidata=1656 delta=112"
     ],
-    "coordinates": "Point(100.488919444 13.743688888)"
+    "coordinates": "Point(100.488919444 13.743688888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Wat%20Arun%20from%20Chao%20Phraya%20River.jpg"
   },
   {
     "id": "wat-pho",
@@ -4701,7 +4898,8 @@
     "wikidata_description": "Buddhist temple in central Bangkok, Thailand",
     "country": "Thailand",
     "verification_issues": [],
-    "coordinates": "Point(100.493611111 13.746388888)"
+    "coordinates": "Point(100.493611111 13.746388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Reclining%20Buddha%20statue%20of%20Wat%20Pho9.jpg"
   },
   {
     "id": "wat-rong-khun",
@@ -4764,7 +4962,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(111.13118 -7.6274)"
+    "coordinates": "Point(111.13118 -7.6274)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Candi%20Sukuh%202007.JPG"
   },
   {
     "id": "luang-prabang",
@@ -4806,7 +5005,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(108.328631 15.877135)"
+    "coordinates": "Point(108.328631 15.877135)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20Kazik%20at%20Hoi%20An%20Ancient%20Town.jpg"
   },
   {
     "id": "nalanda",
@@ -4827,7 +5027,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(85.443827777 25.136797222)"
+    "coordinates": "Point(85.443827777 25.136797222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nalanda%20The%20Great%20Stupa.jpg"
   },
   {
     "id": "mahabalipuram",
@@ -4849,7 +5050,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(80.191666666 12.616666666)"
+    "coordinates": "Point(80.191666666 12.616666666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/4%20scenes%20at%20Mahabalipuram%20monuments%202.jpg"
   },
   {
     "id": "pattadakal",
@@ -4890,7 +5092,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(75.881944444 16.018888888)"
+    "coordinates": "Point(75.881944444 16.018888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Durga%20Temple%20Aihole%20October%202018%2002.jpg"
   },
   {
     "id": "badami-caves",
@@ -4912,7 +5115,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(75.685 15.91833333)"
+    "coordinates": "Point(75.685 15.91833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/6th%20-%207th%20century%20Badami%20cave%20temples%20layout%20exterior%20annotated.jpg"
   },
   {
     "id": "elephanta-caves",
@@ -4934,7 +5138,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(72.931388888 18.963333333)"
+    "coordinates": "Point(72.931388888 18.963333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Elephanta%20Caves%2C%20India.jpg"
   },
   {
     "id": "sun-temple-modhera",
@@ -4953,7 +5158,8 @@
     "wikidata_description": "temple dedicated to the Hindu solar deity Surya in Gujarat, India",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(72.1326846 23.5838063)"
+    "coordinates": "Point(72.1326846 23.5838063)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Modhera.jpg"
   },
   {
     "id": "rani-ki-vav",
@@ -4974,7 +5180,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(72.10162 23.85892)"
+    "coordinates": "Point(72.10162 23.85892)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Rani%20ki%20vav%2002.jpg"
   },
   {
     "id": "humayuns-tomb",
@@ -4996,7 +5203,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(77.250602 28.593264)"
+    "coordinates": "Point(77.250602 28.593264)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Humayun%20Tomb%20UNESCO%20world%20heritage%20site.jpg"
   },
   {
     "id": "agra-fort",
@@ -5016,7 +5224,8 @@
     "wikidata_description": "UNESCO World Heritage Site",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(78.021297222 27.179583333)"
+    "coordinates": "Point(78.021297222 27.179583333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Agra%2003-2016%2016%20Agra%20Fort.jpg"
   },
   {
     "id": "jantar-mantar-jaipur",
@@ -5035,7 +5244,8 @@
     "wikidata_description": "monument site, collection of astronomical instruments in Jaipur, Rajasthan, India",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(75.825 26.924722222)"
+    "coordinates": "Point(75.825 26.924722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jantar%20Mantar%20at%20Jaipur.jpg"
   },
   {
     "id": "dambulla-cave-temple",
@@ -5057,7 +5267,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(80.6483403 7.856563)"
+    "coordinates": "Point(80.6483403 7.856563)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Dhambulla%20Cave%20Interior.JPG"
   },
   {
     "id": "temple-of-tooth",
@@ -5078,7 +5289,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Temple of the Sacred Tooth Relic' wikidata='Temple of the Tooth'"
     ],
-    "coordinates": "Point(80.641388888 7.293611111)"
+    "coordinates": "Point(80.641388888 7.293611111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/SL%20Kandy%20asv2020-01%20img33%20Sacred%20Tooth%20Temple.jpg"
   },
   {
     "id": "boudhanath",
@@ -5120,7 +5332,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(85.348645 27.710495)"
+    "coordinates": "Point(85.348645 27.710495)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023%20January%20night%20aarti%20at%20Pashupatinath%20Temple%2C%20Kathmandu%2002.jpg"
   },
   {
     "id": "harappa",
@@ -5141,7 +5354,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(72.866666666 30.633333333)"
+    "coordinates": "Point(72.866666666 30.633333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/WellAndBathingPlatforms-Harappa.jpg"
   },
   {
     "id": "hampi-vittala",
@@ -5181,7 +5395,8 @@
     "wikidata_description": "fort and palace in Rajasthan, India",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(75.8507 26.9859)"
+    "coordinates": "Point(75.8507 26.9859)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jaipur%2003-2016%2004%20Amber%20Fort.jpg"
   },
   {
     "id": "great-mosque-mecca",
@@ -5223,7 +5438,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Al-Masjid an-Nabawi' wikidata='Mencius'",
       "YEAR_NOT_IN_WIKIDATA"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Half%20Portraits%20of%20the%20Great%20Sage%20and%20Virtuous%20Men%20of%20Old%20-%20Meng%20Ke%20%28%E5%AD%9F%E8%BB%BB%29.jpg"
   },
   {
     "id": "selimiye-mosque",
@@ -5242,7 +5458,8 @@
     "wikidata_description": "mosque in Edirne, northwestern Turkey",
     "country": "Turkey",
     "verification_issues": [],
-    "coordinates": "Point(26.559444 41.678056)"
+    "coordinates": "Point(26.559444 41.678056)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Edirne%207333%20Nevit.JPG"
   },
   {
     "id": "hassan-ii-mosque",
@@ -5261,7 +5478,8 @@
     "wikidata_description": "Mosque in Casablanca, Morocco",
     "country": "Morocco",
     "verification_issues": [],
-    "coordinates": "Point(-7.632561111 33.607341666)"
+    "coordinates": "Point(-7.632561111 33.607341666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sunshine%20on%20mosque%20Hassan%20II%20in%20Casablanca%2C%20Morocco%20-%20Flickr%20-%20Milamber%27s%20portfolio.jpg"
   },
   {
     "id": "imam-ali-shrine",
@@ -5283,7 +5501,8 @@
       "LABEL_MISMATCH: proposed='Imam Ali Shrine' wikidata='Qala'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(14.310277777 36.035277777)"
+    "coordinates": "Point(14.310277777 36.035277777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sudika%20Qala%20church.jpg"
   },
   {
     "id": "sheikh-lotfollah-mosque",
@@ -5304,7 +5523,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1619 wikidata=1603 delta=16"
     ],
-    "coordinates": "Point(51.678535 32.657454)"
+    "coordinates": "Point(51.678535 32.657454)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%B4%DB%8C%D8%AE%20%D9%84%D8%B7%D9%81%20%D8%A7%D9%84%D9%84%D9%87%20II.jpg"
   },
   {
     "id": "ctesiphon-arch",
@@ -5326,7 +5546,8 @@
       "LABEL_MISMATCH: proposed='Taq Kasra (Arch of Ctesiphon)' wikidata='Taq-i Kisra'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(44.580722222 33.093722222)"
+    "coordinates": "Point(44.580722222 33.093722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/001125-TaqKasra-Iraq-IMG%207914-2.jpg"
   },
   {
     "id": "tower-of-babel-ruins",
@@ -5348,7 +5569,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-1800 wikidata=-2200 delta=400"
     ],
-    "coordinates": "Point(44.42415 32.522907)"
+    "coordinates": "Point(44.42415 32.522907)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/DSC%200658-Recovered.jpg"
   },
   {
     "id": "samarqand-bibi-khanum",
@@ -5368,7 +5590,8 @@
     "wikidata_description": "historical mosque in Samarkand, Uzbekistan",
     "country": "Uzbekistan",
     "verification_issues": [],
-    "coordinates": "Point(66.979722222 39.660555555)"
+    "coordinates": "Point(66.979722222 39.660555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bibi-Khanym%20Mosque%20%288145400614%29.jpg"
   },
   {
     "id": "gur-e-amir",
@@ -5391,7 +5614,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Gur-e-Amir' wikidata='Gur-e Amir'"
     ],
-    "coordinates": "Point(66.968888888 39.648333333)"
+    "coordinates": "Point(66.968888888 39.648333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%B5%D1%87%D0%B5%D1%80%D0%BD%D0%B8%D0%B9%20%D0%93%D1%83%D1%80-%D0%AD%D0%BC%D0%B8%D1%80.jpg"
   },
   {
     "id": "byblos",
@@ -5413,7 +5637,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-5000 wikidata=-8000 delta=3000"
     ],
-    "coordinates": "Point(35.646846 34.119501)"
+    "coordinates": "Point(35.646846 34.119501)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Byblos%20Libanon%202003.JPG"
   },
   {
     "id": "masada",
@@ -5434,7 +5659,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(35.353888888 31.315555555)"
+    "coordinates": "Point(35.353888888 31.315555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Israel-2013-Aerial%2021-Masada.jpg"
   },
   {
     "id": "church-holy-sepulchre",
@@ -5455,7 +5681,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=335 wikidata=1400 delta=1065"
     ],
-    "coordinates": "Point(35.22975 31.778444444)"
+    "coordinates": "Point(35.22975 31.778444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Church%20of%20the%20Holy%20Sepulchre-Jerusalem.JPG"
   },
   {
     "id": "carthage",
@@ -5477,7 +5704,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=-814 wikidata=-801 delta=13"
     ],
-    "coordinates": "Point(10.312944 36.847009)"
+    "coordinates": "Point(10.312944 36.847009)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Tunisie%20Carthage%20Ruines%2008.JPG"
   },
   {
     "id": "church-of-st-george-lalibela",
@@ -5500,7 +5728,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1220 wikidata=1200 delta=20"
     ],
-    "coordinates": "Point(39.041147222 12.031625)"
+    "coordinates": "Point(39.041147222 12.031625)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lalibela%2C%20san%20giorgio%2C%20esterno%2024.jpg"
   },
   {
     "id": "benin-walls",
@@ -5523,7 +5752,8 @@
       "LABEL_MISMATCH: proposed='Walls of Benin' wikidata='Benin Moat'",
       "YEAR_MAJOR_DIFF: proposed=1200 wikidata=1280 delta=80"
     ],
-    "coordinates": "Point(5.618888888 6.328611111)"
+    "coordinates": "Point(5.618888888 6.328611111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Benin%20wallsss.jpg"
   },
   {
     "id": "gedi-ruins",
@@ -5588,7 +5818,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(39.198788888 -6.164944444)"
+    "coordinates": "Point(39.198788888 -6.164944444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Zanzibar%20sultan%20palace.jpg"
   },
   {
     "id": "tiya-stelae",
@@ -5610,7 +5841,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(38.616666666 8.433333333)"
+    "coordinates": "Point(38.616666666 8.433333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Tiya%20stele.jpg"
   },
   {
     "id": "mapungubwe",
@@ -5651,7 +5883,8 @@
     "wikidata_description": "is a mosque built in the Sudanese architectural style in Ghana",
     "country": "Ghana",
     "verification_issues": [],
-    "coordinates": "Point(-1.8666 9.2166)"
+    "coordinates": "Point(-1.8666 9.2166)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Larabanga%20Mosque%20Ghana.jpg"
   },
   {
     "id": "tomb-of-askia",
@@ -5672,7 +5905,8 @@
     "wikidata_description": "tomb in Gao, Mali",
     "country": "Mali",
     "verification_issues": [],
-    "coordinates": "Point(-0.044444 16.289722)"
+    "coordinates": "Point(-0.044444 16.289722)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Askia.jpg"
   },
   {
     "id": "kasbah-ait-benhaddou",
@@ -5695,7 +5929,8 @@
       "LABEL_MISMATCH: proposed='Ait Benhaddou' wikidata='Aït Benhaddou'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-7.133333333 31.05)"
+    "coordinates": "Point(-7.133333333 31.05)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ksar%20A%C3%AFt%20Benhaddou%2C%20Marocco%20%28%D8%A3%D9%8A%D8%AA%20%D8%A8%D9%86%20%D8%AD%D8%AF%D9%88%D8%8C%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C%20%E2%B4%B0%E2%B5%A2%E2%B5%9C%20%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93%29.jpg"
   },
   {
     "id": "calakmul",
@@ -5716,7 +5951,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-89.810555555 18.105)"
+    "coordinates": "Point(-89.810555555 18.105)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/In%20Calakmul%2C%20Mexico%20%288726963632%29.jpg"
   },
   {
     "id": "el-tajin",
@@ -5778,7 +6014,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-96.4 16.91666667)"
+    "coordinates": "Point(-96.4 16.91666667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/BestConservedBuilding-Mitla-Oaxaca-Mexico.jpg"
   },
   {
     "id": "tula",
@@ -5799,7 +6036,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(37.616666666 54.2)"
+    "coordinates": "Point(37.616666666 54.2)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Tula%20asv2019-09%20img04%20Kremlin%20aerial%20view.jpg"
   },
   {
     "id": "caracol",
@@ -5840,7 +6078,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-78.875 -2.539722222)"
+    "coordinates": "Point(-78.875 -2.539722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ingapirca%2003.jpg"
   },
   {
     "id": "ciudad-perdida",
@@ -5861,7 +6100,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-73.925191666 11.037997222)"
+    "coordinates": "Point(-73.925191666 11.037997222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lost%20City%20Ruins.jpg"
   },
   {
     "id": "san-agustin",
@@ -5883,7 +6123,8 @@
       "LABEL_MISMATCH: proposed='San Agustin Archaeological Park' wikidata='Malostranské náměstí'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(14.4039 50.0881)"
+    "coordinates": "Point(14.4039 50.0881)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Prague%2007-2016%20View%20from%20Lesser%20Town%20Nicholas%20Church%20img4.jpg"
   },
   {
     "id": "chaco-canyon",
@@ -5904,7 +6145,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-107.966944444 36.060277777)"
+    "coordinates": "Point(-107.966944444 36.060277777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Chaco%20Canyon2.jpg"
   },
   {
     "id": "serpent-mound",
@@ -5925,7 +6167,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-83.4305 39.0253)"
+    "coordinates": "Point(-83.4305 39.0253)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/26%20of%20%27A%20School%20History%20of%20the%20United%20States%20...Serpent%20Mound%20in%20Ohio%22%27%20no%20cap%20%2811303842305%29%20%28cropped%29.jpg"
   },
   {
     "id": "aachen-cathedral",
@@ -5944,7 +6187,8 @@
     "wikidata_description": "Roman-Catholic cathedral in Aachen, Germany",
     "country": "Germany",
     "verification_issues": [],
-    "coordinates": "Point(6.083922222 50.77475)"
+    "coordinates": "Point(6.083922222 50.77475)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Aachen%20Germany%20Imperial-Cathedral-01.jpg"
   },
   {
     "id": "speyer-cathedral",
@@ -5965,7 +6209,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1061 wikidata=1080 delta=19"
     ],
-    "coordinates": "Point(8.4425 49.317222)"
+    "coordinates": "Point(8.4425 49.317222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20image%20of%20the%20Speyer%20Cathedral%20%28view%20from%20the%20southwest%29%20%28cropped%29.jpg"
   },
   {
     "id": "durham-cathedral",
@@ -5984,7 +6229,8 @@
     "wikidata_description": "cathedral in Durham, England, UK",
     "country": "United Kingdom",
     "verification_issues": [],
-    "coordinates": "Point(-1.576214961 54.77347539)"
+    "coordinates": "Point(-1.576214961 54.77347539)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Southx.jpg"
   },
   {
     "id": "canterbury-cathedral",
@@ -6006,7 +6252,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1070 wikidata=597 delta=473"
     ],
-    "coordinates": "Point(1.083001 51.279811)"
+    "coordinates": "Point(1.083001 51.279811)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Christchurch%20Cathedral%2C%20from%20the%20Northwest%20Canterbury%201336823%2020230814%200117.jpg"
   },
   {
     "id": "reims-cathedral",
@@ -6026,7 +6273,8 @@
     "wikidata_description": "Roman Catholic cathedral of Reims in France",
     "country": "France",
     "verification_issues": [],
-    "coordinates": "Point(4.034166666 49.253888888)"
+    "coordinates": "Point(4.034166666 49.253888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Reims%20Cathedral%20016%208341.jpg"
   },
   {
     "id": "sainte-chapelle",
@@ -6067,7 +6315,8 @@
     "country": "",
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1340 wikidata=1849 delta=509"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Parkes%20Bonington%20%281802-1828%29%20%28style%20of%29%20-%20Doge%27s%20Palace%2C%20Venice%20-%20631110%20-%20National%20Trust.jpg"
   },
   {
     "id": "siena-cathedral",
@@ -6089,7 +6338,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1215 wikidata=1196 delta=19"
     ],
-    "coordinates": "Point(11.32869444 43.31758333)"
+    "coordinates": "Point(11.32869444 43.31758333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Duomo%20di%20Siena-9635.jpg"
   },
   {
     "id": "uffizi",
@@ -6110,7 +6360,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1581 wikidata=1560 delta=21"
     ],
-    "coordinates": "Point(11.255277777 43.768333333)"
+    "coordinates": "Point(11.255277777 43.768333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Florence%2C%20Italy%20-%20panoramio%20%28125%29.jpg"
   },
   {
     "id": "kremlin",
@@ -6130,7 +6381,8 @@
     "country": "Russian Empire",
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1156 wikidata=1906 delta=750"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Moscow%20Kremlin%20Egg.jpg"
   },
   {
     "id": "st-basils-cathedral",
@@ -6149,7 +6401,8 @@
     "wikidata_description": "church in Moscow",
     "country": "Russia",
     "verification_issues": [],
-    "coordinates": "Point(37.623055555 55.7525)"
+    "coordinates": "Point(37.623055555 55.7525)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/00%200568%20Saint%20Basil%27s%20Cathedral%20-%20Moscow.jpg"
   },
   {
     "id": "alhambra-court-lions",
@@ -6171,7 +6424,8 @@
       "LABEL_MISMATCH: proposed='Court of the Lions, Alhambra' wikidata='Pamplona'",
       "YEAR_MAJOR_DIFF: proposed=1370 wikidata=-73 delta=1443"
     ],
-    "coordinates": "Point(-1.65 42.816666666)"
+    "coordinates": "Point(-1.65 42.816666666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Iru%C3%B1ea%20Ortoirudia%202021.png"
   },
   {
     "id": "dubrovnik-walls",
@@ -6192,7 +6446,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(18.108 42.64)"
+    "coordinates": "Point(18.108 42.64)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik%20Stadtmauer.jpg"
   },
   {
     "id": "conwy-castle",
@@ -6211,7 +6466,8 @@
     "wikidata_description": "castle in Conwy, North Wales",
     "country": "United Kingdom",
     "verification_issues": [],
-    "coordinates": "Point(-3.825629332 53.280148779)"
+    "coordinates": "Point(-3.825629332 53.280148779)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Conwy-Castle-0006.jpg"
   },
   {
     "id": "skellig-michael",
@@ -6232,7 +6488,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-10.540555555 51.771111111)"
+    "coordinates": "Point(-10.540555555 51.771111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Skellig%20Michael03%28js%29.jpg"
   },
   {
     "id": "clonmacnoise",
@@ -6253,7 +6510,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=544 wikidata=501 delta=43"
     ],
-    "coordinates": "Point(-7.991111111 53.323888888)"
+    "coordinates": "Point(-7.991111111 53.323888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/ClonmacnoiseCathedral.JPG"
   },
   {
     "id": "borgund-stave-church",
@@ -6274,7 +6532,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1180 wikidata=1101 delta=79"
     ],
-    "coordinates": "Point(7.81224 61.04724)"
+    "coordinates": "Point(7.81224 61.04724)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2018%20Borgund%20Stave%20Church.jpg"
   },
   {
     "id": "rila-monastery",
@@ -6295,7 +6554,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(23.4 42.116666666)"
+    "coordinates": "Point(23.4 42.116666666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Rila%20Monastery%20yard.jpg"
   },
   {
     "id": "temple-of-hera-paestum",
@@ -6317,7 +6577,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(15.005280555 40.419294444)"
+    "coordinates": "Point(15.005280555 40.419294444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Paestum%20BW%202013-05-17%2015-08-53.jpg"
   },
   {
     "id": "temple-of-artemis",
@@ -6340,7 +6601,8 @@
       "LABEL_MISMATCH: proposed='Temple of Artemis at Ephesus' wikidata='Temple of Ephesian Artemis'",
       "YEAR_MAJOR_DIFF: proposed=-550 wikidata=-322 delta=228"
     ],
-    "coordinates": "Point(27.363889 37.949722)"
+    "coordinates": "Point(27.363889 37.949722)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Artemis.jpg"
   },
   {
     "id": "olympia",
@@ -6362,7 +6624,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(21.63 37.638333333)"
+    "coordinates": "Point(21.63 37.638333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Olympic%20Flame%2C%20the%20Start%20of%20the%20Olympic%20Torch%20Relay%20%2851224124860%29.jpg"
   },
   {
     "id": "agrigento-temples",
@@ -6404,7 +6667,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(13.396944444 52.521111111)"
+    "coordinates": "Point(13.396944444 52.521111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20-%20Pergamonmuseum%20-%20Altar%2002.jpg"
   },
   {
     "id": "castel-sant-angelo",
@@ -6427,7 +6691,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(13.016666666 42.4)"
+    "coordinates": "Point(13.016666666 42.4)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Vicolocastello.JPG"
   },
   {
     "id": "ara-pacis",
@@ -6446,7 +6711,8 @@
     "wikidata_description": "ancient Roman monument in Rome",
     "country": "Italy",
     "verification_issues": [],
-    "coordinates": "Point(12.475555555 41.906388888)"
+    "coordinates": "Point(12.475555555 41.906388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ara%20Pacis%20%28SW%29.jpg"
   },
   {
     "id": "herculaneum",
@@ -6468,7 +6734,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(14.3475 40.806111)"
+    "coordinates": "Point(14.3475 40.806111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Antigua%20ciudad%20de%20Herculano%2C%20Italia%2C%202023-03-27%2C%20DD%20141.jpg"
   },
   {
     "id": "villa-adriana",
@@ -6489,7 +6756,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(12.775278 41.941944)"
+    "coordinates": "Point(12.775278 41.941944)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Villa%20adriana.jpg"
   },
   {
     "id": "arch-of-constantine",
@@ -6510,7 +6778,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(12.490605 41.889828)"
+    "coordinates": "Point(12.490605 41.889828)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Arch%20of%20Constantine%20%28Rome%29%20-%20South%20side%2C%20from%20Via%20triumphalis.jpg"
   },
   {
     "id": "split-cathedral",
@@ -6532,7 +6801,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(16.440278 43.508056)"
+    "coordinates": "Point(16.440278 43.508056)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/SvDuje.jpg"
   },
   {
     "id": "shah-i-zinda",
@@ -6555,7 +6825,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(66.987878 39.66262)"
+    "coordinates": "Point(66.987878 39.66262)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Shah-i-Zinda.jpg"
   },
   {
     "id": "mausoleum-of-khoja-ahmed-yasawi",
@@ -6578,7 +6849,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1389 wikidata=1400 delta=11"
     ],
-    "coordinates": "Point(68.2710419 43.2976445)"
+    "coordinates": "Point(68.2710419 43.2976445)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A5%D0%B0%D0%BD%D0%B0%D0%BA%D0%B0%20%D0%90%D1%85%D0%BC%D0%B5%D0%B4%D0%B0%20%D0%AF%D1%81%D0%B0%D0%B2%D0%B8%202010%20003.jpg"
   },
   {
     "id": "kunya-urgench",
@@ -6642,7 +6914,8 @@
     "wikidata_description": "minaret in Afghanistan",
     "country": "Afghanistan",
     "verification_issues": [],
-    "coordinates": "Point(64.515888 34.396386)"
+    "coordinates": "Point(64.515888 34.396386)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Minaret%20of%20jam%202009%20ghor.jpg"
   },
   {
     "id": "kyzylkum-caravanserai",
@@ -6662,7 +6935,8 @@
     "wikidata_description": "caravanserai in Navoiy, Uzbekistan",
     "country": "Uzbekistan",
     "verification_issues": [],
-    "coordinates": "Point(65.147362618 40.12224279)"
+    "coordinates": "Point(65.147362618 40.12224279)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Rabati%20Malik%20caravanserai%2003.jpg"
   },
   {
     "id": "hahake-trilithon",
@@ -6684,7 +6958,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Ha'amonga 'a Maui Trilithon' wikidata='Yevgeniya Chirikova'",
       "YEAR_NOT_IN_WIKIDATA"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A7%D0%B8%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0%20%28cropped%29.JPG"
   },
   {
     "id": "lelu-ruins",
@@ -6727,7 +7002,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(34.735034 38.373403)"
+    "coordinates": "Point(34.735034 38.373403)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Derinkuyu%20Underground%20City%209831%20Nevit%20Enhancer.jpg"
   },
   {
     "id": "cappadocia-churches",
@@ -6794,7 +7070,8 @@
       "LABEL_MISMATCH: proposed='Pagan Wall (Mur Paien)' wikidata='Mont Sainte-Odile'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(7.4044908 48.437458)"
+    "coordinates": "Point(7.4044908 48.437458)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ottrott%20Mont%20Sainte-Odile.JPG"
   },
   {
     "id": "maltese-temples",
@@ -6814,7 +7091,8 @@
     "wikidata_description": "several prehistoric temples on the Maltese Islands",
     "country": "Malta",
     "verification_issues": [],
-    "coordinates": "Point(14.26944444 36.04916667)"
+    "coordinates": "Point(14.26944444 36.04916667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Central%20Temple%2C%20Tarxien%20ta17.png"
   },
   {
     "id": "nuraghe-su-nuraxi",
@@ -6836,7 +7114,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(8.9998843 39.7028565)"
+    "coordinates": "Point(8.9998843 39.7028565)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Central%20tower%20of%20the%20Nuraghe%20at%20Saint%20Antine%20of%20Torralba.jpg"
   },
   {
     "id": "skara-brae",
@@ -6856,7 +7135,8 @@
     "wikidata_description": "Neolithic archaeological site in Scotland",
     "country": "United Kingdom",
     "verification_issues": [],
-    "coordinates": "Point(-3.3417499 59.0487138)"
+    "coordinates": "Point(-3.3417499 59.0487138)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Orkney%20Skara%20Brae.jpg"
   },
   {
     "id": "tholos-of-atreus",
@@ -6878,7 +7158,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(22.753602777 37.726805555)"
+    "coordinates": "Point(22.753602777 37.726805555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Treasury%20of%20Atreus%20Mycenae.jpg"
   },
   {
     "id": "palace-of-minos",
@@ -6920,7 +7201,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(25.26697 37.40256)"
+    "coordinates": "Point(25.26697 37.40256)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Terrace%20of%20the%20Lions%2003.jpg"
   },
   {
     "id": "choirokoitia",
@@ -6941,7 +7223,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(33.33519526 34.79746597)"
+    "coordinates": "Point(33.33519526 34.79746597)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panagia%20tou%20Kampou%2C%20Choirokoitia%20%2802%29.jpg"
   },
   {
     "id": "church-of-nativity",
@@ -6962,7 +7245,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=339 wikidata=327 delta=12"
     ],
-    "coordinates": "Point(35.207583333 31.704305555)"
+    "coordinates": "Point(35.207583333 31.704305555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Church%20of%20the%20Nativity%20%287703592746%29.jpg"
   },
   {
     "id": "santa-sofia-istanbul",
@@ -6983,7 +7267,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(28.9779209 41.0084038)"
+    "coordinates": "Point(28.9779209 41.0084038)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Cisterna%20Bas%C3%ADlica%2C%20Estambul%2C%20Turqu%C3%ADa%2C%202024-09-28%2C%20DD%2058-60%20HDR.jpg"
   },
   {
     "id": "wieliczka-salt-mine",
@@ -7004,7 +7289,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1280 wikidata=1300 delta=20"
     ],
-    "coordinates": "Point(20.055655 49.983053)"
+    "coordinates": "Point(20.055655 49.983053)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1%20%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1%205021.jpg"
   },
   {
     "id": "avebury",
@@ -7025,7 +7311,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-1.854166666 51.428611111)"
+    "coordinates": "Point(-1.854166666 51.428611111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Wiltshire-Avebury.jpg"
   },
   {
     "id": "callanish-stones",
@@ -7047,7 +7334,8 @@
       "LABEL_MISMATCH: proposed='Callanish Stones' wikidata='Calanais Stones'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-6.74513 58.19756)"
+    "coordinates": "Point(-6.74513 58.19756)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Standing%20Stones%20of%20Callanish%20%28Callanish%20I%29%20%289605427%29.jpg"
   },
   {
     "id": "taihe-palace",
@@ -7068,7 +7356,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(116.390666666 39.915888888)"
+    "coordinates": "Point(116.390666666 39.915888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hall%20of%20Supreme%20Harmony%20%2820241127120000%29.jpg"
   },
   {
     "id": "nanking-city-wall",
@@ -7111,7 +7400,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(112.520782 22.261814)"
+    "coordinates": "Point(112.520782 22.261814)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Zili%20Village%20Yunhuan%20Lou%200005.jpg"
   },
   {
     "id": "mount-emei",
@@ -7132,7 +7422,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(103.3325 29.519722222)"
+    "coordinates": "Point(103.3325 29.519722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%B3%A8%E7%9C%89%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%20Mount%20Emei%20Scenic%20Area%2007.jpg"
   },
   {
     "id": "wulingyuan",
@@ -7152,7 +7443,8 @@
       "LABEL_MISMATCH: proposed='Zhangjiajie Pillar Landscape' wikidata='Wulingyuan'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(110.466666666 29.345555555)"
+    "coordinates": "Point(110.466666666 29.345555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/1%20zhangjiajie%20huangshizhai%20wulingyuan%20panorama%202012.jpg"
   },
   {
     "id": "grand-canal-china",
@@ -7174,7 +7466,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(120.223888888 30.261388888)"
+    "coordinates": "Point(120.223888888 30.261388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E9%81%8B%E6%B2%B3.png"
   },
   {
     "id": "porcelain-tower-nanjing",
@@ -7194,7 +7487,8 @@
     "wikidata_description": "pagoda constructed in the 15th century during the Ming Dynasty, part of the Great Bao'en Temple",
     "country": "People's Republic of China",
     "verification_issues": [],
-    "coordinates": "Point(118.777777777 32.011111111)"
+    "coordinates": "Point(118.777777777 32.011111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nanking%20Erlach.jpg"
   },
   {
     "id": "osaka-castle",
@@ -7214,7 +7508,8 @@
     "wikidata_description": "Japanese castle in Chūō-ku, Osaka, Japan",
     "country": "Japan",
     "verification_issues": [],
-    "coordinates": "Point(135.525833333 34.687222222)"
+    "coordinates": "Point(135.525833333 34.687222222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Osaka%20Castle%2002bs3200.jpg"
   },
   {
     "id": "izumo-taisha",
@@ -7236,7 +7531,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-659 wikidata=659 delta=1318"
     ],
-    "coordinates": "Point(132.685444444 35.401944444)"
+    "coordinates": "Point(132.685444444 35.401944444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Izumo-Taisha%20Haiden.jpg"
   },
   {
     "id": "sanjusangen-do",
@@ -7258,7 +7554,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Sanjusangen-do' wikidata='Sanjūsangen-dō Temple'"
     ],
-    "coordinates": "Point(135.771713 34.987885)"
+    "coordinates": "Point(135.771713 34.987885)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sanjusangendo%20temple01s1408.jpg"
   },
   {
     "id": "kasuga-taisha",
@@ -7280,7 +7577,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Kasuga Grand Shrine' wikidata='Kasuga-taisha'"
     ],
-    "coordinates": "Point(135.848348 34.681336)"
+    "coordinates": "Point(135.848348 34.681336)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kasuga-taisha%2C%20chumon-3.jpg"
   },
   {
     "id": "shuri-castle",
@@ -7302,7 +7600,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1429 wikidata=1400 delta=29"
     ],
-    "coordinates": "Point(127.719475 26.217030555)"
+    "coordinates": "Point(127.719475 26.217030555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Naha%20Shuri%20Castle51s3s4200.jpg"
   },
   {
     "id": "phanom-rung",
@@ -7323,7 +7622,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(102.940334775 14.531939954)"
+    "coordinates": "Point(102.940334775 14.531939954)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Place%20PhnomrungPrasat.jpg"
   },
   {
     "id": "thatbyinnyu-temple",
@@ -7344,7 +7644,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(94.862944444 21.16875)"
+    "coordinates": "Point(94.862944444 21.16875)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bagan%2C%20Myanmar%2C%20Thatbyinnyu%20Temple.jpg"
   },
   {
     "id": "tanah-lot",
@@ -7365,7 +7666,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(115.08675 -8.62113889)"
+    "coordinates": "Point(115.08675 -8.62113889)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bali%20-%20Pura%20Tanah%20Lot%2C%2020220827%201005%201141.jpg"
   },
   {
     "id": "besakih-temple",
@@ -7386,7 +7688,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(115.45222 -8.3741)"
+    "coordinates": "Point(115.45222 -8.3741)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pura%20Besakih%20Sunrise%2001.jpg"
   },
   {
     "id": "thien-mu-pagoda",
@@ -7408,7 +7711,8 @@
       "LABEL_MISMATCH: proposed='Thien Mu Pagoda' wikidata='Thiên Mụ Temple'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(107.544812 16.453599)"
+    "coordinates": "Point(107.544812 16.453599)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/ThienMuPagoda.jpg"
   },
   {
     "id": "chidambaram-temple",
@@ -7448,7 +7752,8 @@
     "wikidata_description": "palace in Jaipur, Rajasthan, India",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(75.82672 26.924)"
+    "coordinates": "Point(75.82672 26.924)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/East%20facade%20Hawa%20Mahal%20Jaipur%20from%20ground%20level%20%28July%202022%29%20-%20img%2001.jpg"
   },
   {
     "id": "jagannath-puri",
@@ -7490,7 +7795,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(78.401053 17.383309)"
+    "coordinates": "Point(78.401053 17.383309)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Golconda%20Fort%20005.jpg"
   },
   {
     "id": "chittorgarh",
@@ -7511,7 +7817,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(74.64694444 24.88722222)"
+    "coordinates": "Point(74.64694444 24.88722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Chittorgarh%20fort.JPG"
   },
   {
     "id": "virupaksha-temple",
@@ -7554,7 +7861,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=760 wikidata=773 delta=13"
     ],
-    "coordinates": "Point(75.17916667 20.02388889)"
+    "coordinates": "Point(75.17916667 20.02388889)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ellora%20Cave%2016%20si0308.jpg"
   },
   {
     "id": "lothal",
@@ -7574,7 +7882,8 @@
     "wikidata_description": "prominent city of the ancient Indus valley civilization (present-day Gujarat, India)",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(72.249444444 22.521388888)"
+    "coordinates": "Point(72.249444444 22.521388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Archeological%20Remains%20at%20the%20Lower%20Town%20of%20Lothal.jpg"
   },
   {
     "id": "kairouan-mosque",
@@ -7595,7 +7904,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(10.103888888 35.681388888)"
+    "coordinates": "Point(10.103888888 35.681388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Grande%20Mosqu%C3%A9e%20de%20Kairouan%2C%20vue%20d%27ensemble.jpg"
   },
   {
     "id": "al-khazneh-petra",
@@ -7637,7 +7947,8 @@
     "wikidata_description": "fortress of the Holy Land (13th Century)",
     "country": "Lebanon",
     "verification_issues": [],
-    "coordinates": "Point(35.3711 33.567)"
+    "coordinates": "Point(35.3711 33.567)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/SidonSeaCastle.jpg"
   },
   {
     "id": "hatra",
@@ -7659,7 +7970,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(42.718333333 35.588055555)"
+    "coordinates": "Point(42.718333333 35.588055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hatra%20ruins.jpg"
   },
   {
     "id": "qasr-al-hayr",
@@ -7678,7 +7990,8 @@
     "wikidata_description": "archaeological site in Syria",
     "country": "Syria",
     "verification_issues": [],
-    "coordinates": "Point(39.07111 35.07389)"
+    "coordinates": "Point(39.07111 35.07389)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Qasr%20al-Hayr%20al-Sharqi%2C%20Walls%20and%20towers%2C%20Syria.jpg"
   },
   {
     "id": "sultan-hassan-mosque",
@@ -7721,7 +8034,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(57.3007 22.9644)"
+    "coordinates": "Point(57.3007 22.9644)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bahla%20Fort.jpg"
   },
   {
     "id": "robben-island",
@@ -7742,7 +8056,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(18.37 -33.805)"
+    "coordinates": "Point(18.37 -33.805)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Robben%20Island%20-%20Cape%20Town%2C%20South%20Africa%20%283883849594%29.jpg"
   },
   {
     "id": "royal-palaces-abomey",
@@ -7763,7 +8078,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(1.98806 7.18556)"
+    "coordinates": "Point(1.98806 7.18556)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Abomey%202006%201.jpg"
   },
   {
     "id": "medina-fez",
@@ -7785,7 +8101,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-4.9725 34.0625)"
+    "coordinates": "Point(-4.9725 34.0625)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Medina%20of%20Fes%2C%20Marocco.jpg"
   },
   {
     "id": "nubian-pyramids-el-kurru",
@@ -7807,7 +8124,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(31.771002777 18.409230555)"
+    "coordinates": "Point(31.771002777 18.409230555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Al-Kurru%2Cmain%20pyramid.jpg"
   },
   {
     "id": "debre-damo",
@@ -7827,7 +8145,8 @@
     "wikidata_description": "flat-topped mountain, or amba, and a 6th-century monastery in northern Ethiopia",
     "country": "Ethiopia",
     "verification_issues": [],
-    "coordinates": "Point(39.29027778 14.37388889)"
+    "coordinates": "Point(39.29027778 14.37388889)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/ET%20Tigray%20asv2018-01%20img26%20Debre%20Damo%20Monastery.jpg"
   },
   {
     "id": "songo-mnara",
@@ -7849,7 +8168,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(39.551702222 -9.039422777)"
+    "coordinates": "Point(39.551702222 -9.039422777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ruins%20of%20Songo%20Mnara%2C%20inside%20the%20main%20building.jpg"
   },
   {
     "id": "kumbi-saleh",
@@ -7893,7 +8213,8 @@
     "wikidata_description": "fortified colonial trading post in Ghana",
     "country": "Ghana",
     "verification_issues": [],
-    "coordinates": "Point(-1.348211 5.08274)"
+    "coordinates": "Point(-1.348211 5.08274)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Castle%20of%20St.%20George%E2%80%99s%2003.JPG"
   },
   {
     "id": "taos-pueblo",
@@ -7914,7 +8235,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-105.54167 36.43889)"
+    "coordinates": "Point(-105.54167 36.43889)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Detail%2C%20Taos%20Pueblo%20NM.jpg"
   },
   {
     "id": "xochicalco",
@@ -7935,7 +8257,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-99.296638888 18.804305555)"
+    "coordinates": "Point(-99.296638888 18.804305555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mexico%20xochicalco%20pyramids.JPG"
   },
   {
     "id": "bonampak",
@@ -7956,7 +8279,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-91.065 16.704)"
+    "coordinates": "Point(-91.065 16.704)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Stairs%20bonampak.jpg"
   },
   {
     "id": "edzna",
@@ -7977,7 +8301,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-90.229083 19.596778)"
+    "coordinates": "Point(-90.229083 19.596778)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/15-07-14-Edzna-Campeche-Mexico-RalfR-WMA%200700-edit.jpg"
   },
   {
     "id": "moray-terraces",
@@ -8020,7 +8345,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='El Castillo (Pyramid of Kukulcan)' wikidata='Google Earth'",
       "YEAR_MAJOR_DIFF: proposed=900 wikidata=2001 delta=1101"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NASA%20World%20Wind%20-%20Google%20Earth%20bar.png"
   },
   {
     "id": "sun-gate-tiwanaku",
@@ -8041,7 +8367,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Gate of the Sun, Tiwanaku' wikidata='press release'",
       "YEAR_NOT_IN_WIKIDATA"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Herzog%20state%20visit%20to%20Turkey%2C%20press%20release.jpg"
   },
   {
     "id": "chartreuse-de-champmol",
@@ -8084,7 +8411,8 @@
     "country": "",
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1157 wikidata=1822 delta=665"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lorenz%20Ekemann-Allesson%2C%20after%20Domenico%20Quaglio%2C%20Burg%20Eltz%2C%20c.%201822%2C%20NGA%20161703.jpg"
   },
   {
     "id": "alhambra-generalife",
@@ -8105,7 +8433,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-3.585277777 37.176944444)"
+    "coordinates": "Point(-3.585277777 37.176944444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Granada%20trip203.jpg"
   },
   {
     "id": "mezquita-seville",
@@ -8125,7 +8454,8 @@
     "wikidata_description": "Catholic Cathedral in Seville (Formerly a Mosque), Spain",
     "country": "Spain",
     "verification_issues": [],
-    "coordinates": "Point(-5.993095562 37.385742159)"
+    "coordinates": "Point(-5.993095562 37.385742159)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/CATEDRAL%20DE%20SEVILLA.jpg"
   },
   {
     "id": "wawel-castle",
@@ -8146,7 +8476,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1038 wikidata=1001 delta=37"
     ],
-    "coordinates": "Point(19.9366 50.0544)"
+    "coordinates": "Point(19.9366 50.0544)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Wawel%20on%20Wisla.JPG"
   },
   {
     "id": "church-of-the-savior-on-blood",
@@ -8168,7 +8499,8 @@
       "LABEL_MISMATCH: proposed='Church of the Savior on Spilled Blood' wikidata='Church of the Savior on Blood'",
       "YEAR_MINOR_DIFF: proposed=1883 wikidata=1907 delta=24"
     ],
-    "coordinates": "Point(30.328611111 59.94)"
+    "coordinates": "Point(30.328611111 59.94)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%BE%D0%B1%D0%BE%D1%80%20%D0%92%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%B0%201.jpg"
   },
   {
     "id": "malbork-castle",
@@ -8187,7 +8519,8 @@
     "wikidata_description": "castle built in Prussia (now Poland) by the Teutonic Knights",
     "country": "Poland",
     "verification_issues": [],
-    "coordinates": "Point(19.027777777 54.039722222)"
+    "coordinates": "Point(19.027777777 54.039722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panorama%20of%20Malbork%20Castle%2C%20part%204.jpg"
   },
   {
     "id": "alcazar-segovia",
@@ -8209,7 +8542,8 @@
       "LABEL_MISMATCH: proposed='Alcazar of Segovia' wikidata='Royal Alcázar of Segovia'",
       "YEAR_MAJOR_DIFF: proposed=1120 wikidata=1200 delta=80"
     ],
-    "coordinates": "Point(-4.1325 40.9525)"
+    "coordinates": "Point(-4.1325 40.9525)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panor%C3%A1mica%20Oto%C3%B1o%20Alc%C3%A1zar%20de%20Segovia.jpg"
   },
   {
     "id": "hagia-irene",
@@ -8231,7 +8565,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=548 wikidata=350 delta=198"
     ],
-    "coordinates": "Point(28.98111 41.00972)"
+    "coordinates": "Point(28.98111 41.00972)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hagia%20Irene%2C%20Istanbul%20%2852112279404%29%20%28cropped%29.jpg"
   },
   {
     "id": "ravenna-mosaics",
@@ -8251,7 +8586,8 @@
     "wikidata_description": "church building in Ravenna, Italy",
     "country": "Italy",
     "verification_issues": [],
-    "coordinates": "Point(12.2046 44.416738)"
+    "coordinates": "Point(12.2046 44.416738)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Basilica%20of%20Sant%27%20Apollinare%20Nuovo.%20Ravenna%2C%20Italy.jpg"
   },
   {
     "id": "rundetaarn",
@@ -8268,7 +8604,8 @@
     "wikidata_description": "17th-century tower located in central Copenhagen, Denmark",
     "country": "Denmark",
     "verification_issues": [],
-    "coordinates": "Point(12.57579 55.68137)"
+    "coordinates": "Point(12.57579 55.68137)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Copenhagen%20-%20Rundet%C3%A5rn%20-%202013.jpg"
   },
   {
     "id": "kronborg-castle",
@@ -8289,7 +8626,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(12.621944444 56.038611111)"
+    "coordinates": "Point(12.621944444 56.038611111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/KronborgCastle%20HCS.jpg"
   },
   {
     "id": "san-gimignano",
@@ -8311,7 +8649,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(11.043221 43.467719)"
+    "coordinates": "Point(11.043221 43.467719)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panorama%20San%20Gimignano.jpg"
   },
   {
     "id": "palazzo-vecchio",
@@ -8330,7 +8669,8 @@
     "wikidata_description": "palace in Florence, Italy",
     "country": "Italy",
     "verification_issues": [],
-    "coordinates": "Point(11.256111111 43.769444444)"
+    "coordinates": "Point(11.256111111 43.769444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Piazza%20della%20signoria%2C%20palazzo%20vecchio%2C%20veduta%2001.jpg"
   },
   {
     "id": "sassanid-palace-firuzabad",
@@ -8351,7 +8691,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(52.539166666 28.898055555)"
+    "coordinates": "Point(52.539166666 28.898055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Firozahur.jpg"
   },
   {
     "id": "asuka-dera",
@@ -8371,7 +8712,8 @@
     "wikidata_description": "Buddhist temple in Nara Prefecture, Japan",
     "country": "Japan",
     "verification_issues": [],
-    "coordinates": "Point(135.820214 34.478731)"
+    "coordinates": "Point(135.820214 34.478731)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Asuka-dera%20Asuka%20Nara%20pref03n4050.jpg"
   },
   {
     "id": "basilica-san-clemente",
@@ -8394,7 +8736,8 @@
       "LABEL_MISMATCH: proposed='Basilica di San Clemente' wikidata='Basilica of San Clemente'",
       "YEAR_MINOR_DIFF: proposed=1099 wikidata=1084 delta=15"
     ],
-    "coordinates": "Point(12.49756288 41.88929503)"
+    "coordinates": "Point(12.49756288 41.88929503)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Basilica%20di%20San%20Clemente%20al%20Laterano%20-%20esterno.jpg"
   },
   {
     "id": "ziggurat-of-chogha-zanbil",
@@ -8416,7 +8759,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(48.520833333 32.008333333)"
+    "coordinates": "Point(48.520833333 32.008333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Choghazanbil2.jpg"
   },
   {
     "id": "church-of-bones-sedlec",
@@ -8436,7 +8780,8 @@
     "wikidata_description": "church",
     "country": "Czech Republic",
     "verification_issues": [],
-    "coordinates": "Point(15.288291666 49.961955555)"
+    "coordinates": "Point(15.288291666 49.961955555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sedlec%2C%20kaple%20V%C5%A1ech%20svat%C3%BDch%20s%20kostnic%C3%AD.JPG"
   },
   {
     "id": "cathedral-santiago",
@@ -8457,7 +8802,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1075 wikidata=801 delta=274"
     ],
-    "coordinates": "Point(-8.544444444 42.880555555)"
+    "coordinates": "Point(-8.544444444 42.880555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Santiago%20cathedral%202021.jpg"
   },
   {
     "id": "sripuram-golden-temple",
@@ -8479,7 +8825,8 @@
       "LABEL_MISMATCH: proposed='Golden Temple, Amritsar' wikidata='Harmandir Sahib'",
       "YEAR_MINOR_DIFF: proposed=1604 wikidata=1589 delta=15"
     ],
-    "coordinates": "Point(74.876667 31.62)"
+    "coordinates": "Point(74.876667 31.62)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hamandir%20Sahib%20%28Golden%20Temple%29.jpg"
   },
   {
     "id": "white-temple-uruk",
@@ -8566,7 +8913,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(83.275829 27.4814)"
+    "coordinates": "Point(83.275829 27.4814)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lumbini%204.jpg"
   },
   {
     "id": "huangshan",
@@ -8630,7 +8978,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(119.416111111 32.408888888)"
+    "coordinates": "Point(119.416111111 32.408888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/White%20Pagoda%2C%20Slender%20West%20Lake%202017.jpg"
   },
   {
     "id": "six-harmonies-pagoda",
@@ -8652,7 +9001,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=1165 wikidata=970 delta=195"
     ],
-    "coordinates": "Point(120.12666667 30.19833333)"
+    "coordinates": "Point(120.12666667 30.19833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/20240128%20Liuhe%20Pagoda%2001.jpg"
   },
   {
     "id": "sanxingdui",
@@ -8673,7 +9023,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(104.199826 30.993719)"
+    "coordinates": "Point(104.199826 30.993719)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sichuan%20Ancient%20Cultural%20Relics%2002.jpg"
   },
   {
     "id": "daisenryo-kofun",
@@ -8695,7 +9046,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=400 wikidata=500 delta=100"
     ],
-    "coordinates": "Point(135.487296 34.563923)"
+    "coordinates": "Point(135.487296 34.563923)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Daisenryo%20Kofun%20zenkei-2.jpg"
   },
   {
     "id": "kumano-nachi-taisha",
@@ -8717,7 +9069,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=317 wikidata=500 delta=183"
     ],
-    "coordinates": "Point(135.8904934 33.66856835)"
+    "coordinates": "Point(135.8904934 33.66856835)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kumano-Nachi-shrine002.JPG"
   },
   {
     "id": "kencho-ji",
@@ -8739,7 +9092,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Kencho-ji' wikidata='Kenchō-ji Temple'"
     ],
-    "coordinates": "Point(139.555347222 35.331788888)"
+    "coordinates": "Point(139.555347222 35.331788888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenchoji%20Sanmon%202009.jpg"
   },
   {
     "id": "cheomseongdae",
@@ -8760,7 +9114,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=647 wikidata=700 delta=53"
     ],
-    "coordinates": "Point(129.219 35.834722222)"
+    "coordinates": "Point(129.219 35.834722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Korea-Gyeongju-Cheomseongdae-04.jpg"
   },
   {
     "id": "jikji-temple",
@@ -8824,7 +9179,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(105.040025 12.867283)"
+    "coordinates": "Point(105.040025 12.867283)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/600%20CE%20Ashram%20Maha%20Rishi%20Hindu%20temple%2C%20N17%20Kuk%20Vihear%20Prasat%20Asram%20Maha%20Rusei%2C%20Sambour%20Kuk%20Cambodia%2001.jpg"
   },
   {
     "id": "candi-plaosan",
@@ -8888,7 +9244,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(73.018888888 26.298055555)"
+    "coordinates": "Point(73.018888888 26.298055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mehrangarh%20Fort.jpg"
   },
   {
     "id": "jaisalmer-fort",
@@ -8907,7 +9264,8 @@
     "wikidata_description": "fort in Jaisalmer, Rajasthan, India",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(70.9126 26.9127)"
+    "coordinates": "Point(70.9126 26.9127)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Jaisalmer%20forteresse.jpg"
   },
   {
     "id": "minakshi-sundareswarar",
@@ -8948,7 +9306,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(79.23930405 16.52031987)"
+    "coordinates": "Point(79.23930405 16.52031987)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Panaromic%20view%20of%20the%20buddha%20statue%20and%20other%20monuments.jpg"
   },
   {
     "id": "bhimbetka",
@@ -8991,7 +9350,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(72.841944444 33.744722222)"
+    "coordinates": "Point(72.841944444 33.744722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Taxila1.jpg"
   },
   {
     "id": "nemrut-dag",
@@ -9013,7 +9373,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(38.740830555 37.980738888)"
+    "coordinates": "Point(38.740830555 37.980738888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nemrut%20Mountain%20Peak.JPG"
   },
   {
     "id": "gobustan",
@@ -9034,7 +9395,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(49.375 40.125)"
+    "coordinates": "Point(49.375 40.125)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Petroglyphs%20of%20Qobustan%202.jpg"
   },
   {
     "id": "ani-ruins",
@@ -9096,7 +9458,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Maiden Tower, Baku' wikidata='J. A. Bayona'",
       "YEAR_NOT_IN_WIKIDATA"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Premios%20Goya%202026%20-%20Juan%20Antonio%20Bayona%20%28cropped%29.jpg"
   },
   {
     "id": "fez-al-qarawiyyin",
@@ -9115,7 +9478,8 @@
     "wikidata_description": "university in Fez, Morocco",
     "country": "Morocco",
     "verification_issues": [],
-    "coordinates": "Point(-4.973333333 34.064444444)"
+    "coordinates": "Point(-4.973333333 34.064444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Al%20Qaraouiyine.jpg"
   },
   {
     "id": "tipasa",
@@ -9135,7 +9499,8 @@
     "wikidata_description": "World Heritage Site",
     "country": "Algeria",
     "verification_issues": [],
-    "coordinates": "Point(2.44077 36.5951)"
+    "coordinates": "Point(2.44077 36.5951)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Tipasa%2001.jpg"
   },
   {
     "id": "old-town-lamu",
@@ -9157,7 +9522,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(40.8525 -2.284444444)"
+    "coordinates": "Point(40.8525 -2.284444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Lamu%20door.jpg"
   },
   {
     "id": "aapravasi-ghat",
@@ -9178,7 +9544,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(57.503056 -20.158611)"
+    "coordinates": "Point(57.503056 -20.158611)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Aapravasi%20Ghat%20Museum%2C%20Mauritius%20%2841%29.jpg"
   },
   {
     "id": "pisac",
@@ -9219,7 +9586,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-78.994722222 -8.132222222)"
+    "coordinates": "Point(-78.994722222 -8.132222222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Huaca%20Sol%20lou.jpg"
   },
   {
     "id": "caral",
@@ -9280,7 +9648,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-90.966666666 16.9)"
+    "coordinates": "Point(-90.966666666 16.9)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Yaxchilan%201.jpg"
   },
   {
     "id": "merv-sultan-sanjar",
@@ -9364,7 +9733,8 @@
     "wikidata_description": "sea fortress by Helsinki, Finland",
     "country": "Finland",
     "verification_issues": [],
-    "coordinates": "Point(24.984444444 60.143611111)"
+    "coordinates": "Point(24.984444444 60.143611111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Suomenlinna.jpg"
   },
   {
     "id": "delos",
@@ -9386,7 +9756,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(25.26904 37.38948)"
+    "coordinates": "Point(25.26904 37.38948)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ruines%20de%20D%C3%A9los.jpg"
   },
   {
     "id": "luxor-colossi-memnon",
@@ -9407,7 +9778,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(32.610555555 25.720555555)"
+    "coordinates": "Point(32.610555555 25.720555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Colossi%20of%20Memnon%20R02.jpg"
   },
   {
     "id": "medinet-habu",
@@ -9429,7 +9801,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(32.6012 25.719496)"
+    "coordinates": "Point(32.6012 25.719496)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/ThebesMadinatHabuAerial.jpg"
   },
   {
     "id": "edfu-temple",
@@ -9451,7 +9824,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(32.873333333 24.977777777)"
+    "coordinates": "Point(32.873333333 24.977777777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Edfu%2002.jpg"
   },
   {
     "id": "kom-ombo",
@@ -9473,7 +9847,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(32.928055555 24.451944444)"
+    "coordinates": "Point(32.928055555 24.451944444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Sobek%20and%20Haroeris.jpg"
   },
   {
     "id": "bent-pyramid",
@@ -9495,7 +9870,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-2600 wikidata=-2699 delta=99"
     ],
-    "coordinates": "Point(31.209166666 29.790277777)"
+    "coordinates": "Point(31.209166666 29.790277777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bent%20Pyramid%20featuring%20the%20original%20polished%20limestone%20outer%20casing%20that%20the%20pyramids%20used%20to%20have%20%2814616487960%29.jpg"
   },
   {
     "id": "dendera-temple",
@@ -9517,7 +9893,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Dendera Temple Complex' wikidata='Museum of Zoology Dresden'",
       "YEAR_MAJOR_DIFF: proposed=-54 wikidata=2009 delta=2063"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Dresden-Klotzsche-Landesamt.jpg"
   },
   {
     "id": "ajmer-sharif",
@@ -9536,7 +9913,8 @@
     "wikidata_description": "sufi shrine of Moinuddin Chishti at Ajmer, Rajasthan, India",
     "country": "India",
     "verification_issues": [],
-    "coordinates": "Point(74.6271856 26.4572829)"
+    "coordinates": "Point(74.6271856 26.4572829)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ajmer%20dargah.png"
   },
   {
     "id": "qal-at-al-bahrain",
@@ -9580,7 +9958,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-82.358333333 23.135944444)"
+    "coordinates": "Point(-82.358333333 23.135944444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Old%20Square%2C%20Havana.jpg"
   },
   {
     "id": "san-juan-fortifications",
@@ -9623,7 +10002,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(80.635 7.293055555)"
+    "coordinates": "Point(80.635 7.293055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/SL%20Kandy%20asv2020-01%20img10%20Arthurs%20Seat%20view.jpg"
   },
   {
     "id": "old-city-jerusalem",
@@ -9643,7 +10023,8 @@
     "wikidata_description": "walled area within the modern city of Jerusalem",
     "country": "Israel",
     "verification_issues": [],
-    "coordinates": "Point(35.234166666 31.776666666)"
+    "coordinates": "Point(35.234166666 31.776666666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Dome%20of%20the%20Rock%20by%20Peter%20Mulligan.jpg"
   },
   {
     "id": "thebes-ramesseum",
@@ -9665,7 +10046,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(32.610555555 25.727777777)"
+    "coordinates": "Point(32.610555555 25.727777777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Ramesseum%2C%20Luxor%2C%20Egipto%2C%202022-04-03%2C%20DD%2008.jpg"
   },
   {
     "id": "delphi-tholos",
@@ -9687,7 +10069,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(22.507896 38.480154)"
+    "coordinates": "Point(22.507896 38.480154)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Delphi%20tholos%20cazzul.JPG"
   },
   {
     "id": "corinth-acrocorinth",
@@ -9707,7 +10090,8 @@
     "wikidata_description": "fortified rocky hill, the acropolis of the ancient city of Corinth, Greece",
     "country": "Greece",
     "verification_issues": [],
-    "coordinates": "Point(22.870921 37.89142)"
+    "coordinates": "Point(22.870921 37.89142)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Acrocorinto.jpg"
   },
   {
     "id": "pergamon-acropolis",
@@ -9728,7 +10112,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-281 wikidata=-800 delta=519"
     ],
-    "coordinates": "Point(27.183333 39.116667)"
+    "coordinates": "Point(27.183333 39.116667)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Trajan%2C%20Pergamon%2001.jpg"
   },
   {
     "id": "didyma",
@@ -9750,7 +10135,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(27.256388888 37.385)"
+    "coordinates": "Point(27.256388888 37.385)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Apollo%2C%20Didyma%2001.jpg"
   },
   {
     "id": "hierapolis",
@@ -9793,7 +10179,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(35.398055555 33.585555555)"
+    "coordinates": "Point(35.398055555 33.585555555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Throne%20of%20Ashtart.jpg"
   },
   {
     "id": "palmyra-temple-bel",
@@ -9815,7 +10202,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(38.274 34.547)"
+    "coordinates": "Point(38.274 34.547)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Bel%2C%20Palmyra%2002.jpg"
   },
   {
     "id": "aspendos-theater",
@@ -9836,7 +10224,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Aspendos Theatre' wikidata='Roman Theatre of Aspendos'"
     ],
-    "coordinates": "Point(31.172222 36.938889)"
+    "coordinates": "Point(31.172222 36.938889)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Aspendos%20Theatre%20Scaenae%20frons%20left%20side%204642.jpg"
   },
   {
     "id": "miletus",
@@ -9858,7 +10247,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=-600 wikidata=-1100 delta=500"
     ],
-    "coordinates": "Point(27.278369 37.530233)"
+    "coordinates": "Point(27.278369 37.530233)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Theater%20of%20Miletus.jpg"
   },
   {
     "id": "myra-rock-tombs",
@@ -9880,7 +10270,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(29.9842377 36.2586899)"
+    "coordinates": "Point(29.9842377 36.2586899)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Myra%20Nekropolisi.jpg"
   },
   {
     "id": "tyre",
@@ -9901,7 +10292,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=-2700 wikidata=-2749 delta=49"
     ],
-    "coordinates": "Point(35.2 33.266666666)"
+    "coordinates": "Point(35.2 33.266666666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/SubmergedEgyptianHarbour%20TyreSour%20Lebanon%20RomanDeckert04112019.jpg"
   },
   {
     "id": "sanaa-old-city",
@@ -9924,7 +10316,8 @@
       "LABEL_MISMATCH: proposed='Old City of Sana'a' wikidata='Capo Circeo Lighthouse'",
       "YEAR_MAJOR_DIFF: proposed=-500 wikidata=1866 delta=2366"
     ],
-    "coordinates": "Point(13.068501 41.222349)"
+    "coordinates": "Point(13.068501 41.222349)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/DSCF2002.jpg"
   },
   {
     "id": "shibam",
@@ -9947,7 +10340,8 @@
     "verification_issues": [
       "YEAR_MAJOR_DIFF: proposed=300 wikidata=1600 delta=1300"
     ],
-    "coordinates": "Point(48.626666666 15.926944444)"
+    "coordinates": "Point(48.626666666 15.926944444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%B4%D8%A8%D8%A7%D9%85%20%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA.jpg"
   },
   {
     "id": "zubarah",
@@ -9989,7 +10383,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(12.48845 32.79335)"
+    "coordinates": "Point(12.48845 32.79335)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Theatre%20of%20Sabratha%2C%20Libya.jpg"
   },
   {
     "id": "cyrene",
@@ -10008,7 +10403,8 @@
     "wikidata_description": "ancient Greek and Roman city near present-day Shahhat, Libya",
     "country": "Libya",
     "verification_issues": [],
-    "coordinates": "Point(21.85 32.816666666)"
+    "coordinates": "Point(21.85 32.816666666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Archaeological%20Site%20of%20Cyrene-109025.jpg"
   },
   {
     "id": "butrint",
@@ -10030,7 +10426,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(20.016628 39.757066)"
+    "coordinates": "Point(20.016628 39.757066)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Butrint%2C%20Albania.jpg"
   },
   {
     "id": "old-bridge-mostar",
@@ -10051,7 +10448,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(17.815027777 43.337277777)"
+    "coordinates": "Point(17.815027777 43.337277777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Old%20Bridge%20in%20Mostar%20during%20sunset.jpg"
   },
   {
     "id": "roskilde-cathedral",
@@ -10073,7 +10471,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1170 wikidata=1201 delta=31"
     ],
-    "coordinates": "Point(12.080308333 55.642669444)"
+    "coordinates": "Point(12.080308333 55.642669444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Roskilde%20Cathedral%20aerial%20crop.jpg"
   },
   {
     "id": "urnes-stave-church",
@@ -10094,7 +10493,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1130 wikidata=1101 delta=29"
     ],
-    "coordinates": "Point(7.3225 61.298055555)"
+    "coordinates": "Point(7.3225 61.298055555)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/2023-07-04-Stabkirche%20Urnes-6781.jpg"
   },
   {
     "id": "hildesheim-cathedral",
@@ -10134,7 +10534,8 @@
     "wikidata_description": "castle in Eisenach, Germany",
     "country": "Germany",
     "verification_issues": [],
-    "coordinates": "Point(10.306388888 50.966111111)"
+    "coordinates": "Point(10.306388888 50.966111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Thuringia%20Eisenach%20asv2020-07%20img23%20Wartburg%20Castle.jpg"
   },
   {
     "id": "tower-of-belem",
@@ -10156,7 +10557,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Tower of Belem' wikidata='Belém Tower'"
     ],
-    "coordinates": "Point(-9.215833333 38.691388888)"
+    "coordinates": "Point(-9.215833333 38.691388888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Belem%20Tower%20-%20April%202019%20%282%29.jpg"
   },
   {
     "id": "jeronimos-monastery",
@@ -10178,7 +10580,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Jeronimos Monastery' wikidata='Jerónimos Monastery'"
     ],
-    "coordinates": "Point(-9.205601 38.697846)"
+    "coordinates": "Point(-9.205601 38.697846)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/1502%20legte%20K%C3%B6nig%20Manuel%20I.%20den%20Grundstein%20f%C3%BCr%20das%20Hieronymus%20Kloster%20in%20Lissabon.%2006.jpg"
   },
   {
     "id": "batalha-monastery",
@@ -10200,7 +10603,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Monastery of Batalha' wikidata='Batalha Monastery'"
     ],
-    "coordinates": "Point(-8.826111111 39.659166666)"
+    "coordinates": "Point(-8.826111111 39.659166666)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Batalha%20September%202021-53.jpg"
   },
   {
     "id": "bamberg-cathedral",
@@ -10219,7 +10623,8 @@
     "wikidata_description": "Roman Catholic cathedral in Bamberg, Germany",
     "country": "Germany",
     "verification_issues": [],
-    "coordinates": "Point(10.882533 49.890703)"
+    "coordinates": "Point(10.882533 49.890703)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Bamberg%20Dom.jpg"
   },
   {
     "id": "nessebar",
@@ -10241,7 +10646,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(27.73 42.65611)"
+    "coordinates": "Point(27.73 42.65611)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Nessebar%20Pantocrator.jpg"
   },
   {
     "id": "ohrid-lake-churches",
@@ -10328,7 +10734,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1490 wikidata=1524 delta=34"
     ],
-    "coordinates": "Point(24.5213 46.1352)"
+    "coordinates": "Point(24.5213 46.1352)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kirchenburg%20Birth%C3%A4lm.jpg"
   },
   {
     "id": "peles-castle",
@@ -10349,7 +10756,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Peles Castle' wikidata='Peleș Castle'"
     ],
-    "coordinates": "Point(25.542777777 45.359722222)"
+    "coordinates": "Point(25.542777777 45.359722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/01%20Chateau%20Peles.jpg"
   },
   {
     "id": "kazan-kremlin",
@@ -10372,7 +10780,8 @@
       "LABEL_MISMATCH: proposed='Kazan Kremlin' wikidata='Qazan Kremlin'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(49.10724 55.797442)"
+    "coordinates": "Point(49.10724 55.797442)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C.%20%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0%20%D1%81%20%D0%BA%D0%BE%D0%BB%D0%B5%D1%81%D0%B0%20%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F.jpg"
   },
   {
     "id": "novgorod-kremlin",
@@ -10394,7 +10803,8 @@
     "verification_issues": [
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(31.27568 58.521549)"
+    "coordinates": "Point(31.27568 58.521549)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D0%B9%20%D0%9A%D1%80%D0%B5%D0%BC%D0%BB%D1%8C%20%28%D0%94%D0%B5%D1%82%D0%B8%D0%BD%D0%B5%D1%86%29.jpg"
   },
   {
     "id": "winter-palace",
@@ -10413,7 +10823,8 @@
     "wikidata_description": "former imperial palace in Saint Petersburg, Russia",
     "country": "Russia",
     "verification_issues": [],
-    "coordinates": "Point(30.313888888 59.940277777)"
+    "coordinates": "Point(30.313888888 59.940277777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/00%202038%20Winter%20Palace%20-%20Hermitage%20Museum%20%28St.%20Petersburg%29.jpg"
   },
   {
     "id": "kizhi-pogost",
@@ -10432,7 +10843,8 @@
     "wikidata_description": "museum in Russia",
     "country": "Russia",
     "verification_issues": [],
-    "coordinates": "Point(35.22345 62.06767)"
+    "coordinates": "Point(35.22345 62.06767)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kishi%20church%200.jpg"
   },
   {
     "id": "cathedral-of-brasilia",
@@ -10453,7 +10865,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Cathedral of Brasilia' wikidata='Cathedral of Brasília'"
     ],
-    "coordinates": "Point(-47.875555555 -15.798333333)"
+    "coordinates": "Point(-47.875555555 -15.798333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Brasilia%20Catedral%2008%202005%2003.jpg"
   },
   {
     "id": "sydney-opera-house",
@@ -10472,7 +10885,8 @@
     "wikidata_description": "multi-venue performing arts centre in Sydney, New South Wales, Australia",
     "country": "Australia",
     "verification_issues": [],
-    "coordinates": "Point(151.214897 -33.857058)"
+    "coordinates": "Point(151.214897 -33.857058)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sydney%20Opera%20House%20Sails.jpg"
   },
   {
     "id": "dolmen-de-menga",
@@ -10494,7 +10908,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Dolmen de Menga' wikidata='SCUM Manifesto'",
       "YEAR_NOT_IN_WIKIDATA"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/SCUM%20ad.png"
   },
   {
     "id": "eiffel-tower",
@@ -10513,7 +10928,8 @@
     "wikidata_description": "tower located on the Champ de Mars in Paris, France",
     "country": "France",
     "verification_issues": [],
-    "coordinates": "Point(2.294479 48.858296)"
+    "coordinates": "Point(2.294479 48.858296)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Tour%20Eiffel%20Wikimedia%20Commons.jpg"
   },
   {
     "id": "statue-of-liberty",
@@ -10532,7 +10948,8 @@
     "wikidata_description": "monument in New York",
     "country": "United States",
     "verification_issues": [],
-    "coordinates": "Point(-74.044425277 40.689209166)"
+    "coordinates": "Point(-74.044425277 40.689209166)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Liberty%207.jpg"
   },
   {
     "id": "big-ben",
@@ -10553,7 +10970,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1859 wikidata=1843 delta=16"
     ],
-    "coordinates": "Point(-0.12457 51.50067)"
+    "coordinates": "Point(-0.12457 51.50067)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Big%20Ben%202001-06-27.jpg"
   },
   {
     "id": "brandenburg-gate",
@@ -10572,7 +10990,8 @@
     "wikidata_description": "triumphal arch in Berlin, Germany",
     "country": "Germany",
     "verification_issues": [],
-    "coordinates": "Point(13.377722222 52.516272222)"
+    "coordinates": "Point(13.377722222 52.516272222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Brandenburger%20Tor%20morgens.jpg"
   },
   {
     "id": "christ-the-redeemer",
@@ -10594,7 +11013,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1931 wikidata=1920 delta=11"
     ],
-    "coordinates": "Point(-43.210464122 -22.951915648)"
+    "coordinates": "Point(-43.210464122 -22.951915648)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Christ%20the%20Redeemer%20-%20Cristo%20Redentor.jpg"
   },
   {
     "id": "golden-gate-bridge",
@@ -10613,7 +11033,8 @@
     "wikidata_description": "suspension bridge on the San Francisco Bay",
     "country": "United States",
     "verification_issues": [],
-    "coordinates": "Point(-122.478611111 37.819722222)"
+    "coordinates": "Point(-122.478611111 37.819722222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/GoldenGateBridge-001.jpg"
   },
   {
     "id": "empire-state-building",
@@ -10632,7 +11053,8 @@
     "wikidata_description": "skyscraper located in Midtown Manhattan, New York City, USA",
     "country": "United States",
     "verification_issues": [],
-    "coordinates": "Point(-73.985555555 40.748333333)"
+    "coordinates": "Point(-73.985555555 40.748333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Empire%20State%20Building%20from%20Rockefeller%20Center%20%2851197886181%29%20%28cropped%29.jpg"
   },
   {
     "id": "burj-khalifa",
@@ -10651,7 +11073,8 @@
     "wikidata_description": "skyscraper in Dubai, United Arab Emirates",
     "country": "United Arab Emirates",
     "verification_issues": [],
-    "coordinates": "Point(55.274166666 25.197222222)"
+    "coordinates": "Point(55.274166666 25.197222222)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Dubai%20skyline%202015%20%28crop%29.jpg"
   },
   {
     "id": "louvre",
@@ -10670,7 +11093,8 @@
     "wikidata_description": "art and archeology museum in Paris, France",
     "country": "France",
     "verification_issues": [],
-    "coordinates": "Point(2.335833333 48.861111111)"
+    "coordinates": "Point(2.335833333 48.861111111)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Cour%20Napol%C3%A9on%20at%20night%20-%20Louvre.jpg"
   },
   {
     "id": "sistine-chapel",
@@ -10692,7 +11116,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Sistine Chapel' wikidata='Sumaya Kazi'",
       "YEAR_NOT_IN_WIKIDATA"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sumaya%20Kazi.jpg"
   },
   {
     "id": "buckingham-palace",
@@ -10711,7 +11136,8 @@
     "wikidata_description": "official London residence and principal workplace of the British monarch",
     "country": "United Kingdom",
     "verification_issues": [],
-    "coordinates": "Point(-0.142 51.501)"
+    "coordinates": "Point(-0.142 51.501)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Buckingham%20Palace%2C%20London%20-%20April%202009.jpg"
   },
   {
     "id": "charles-bridge",
@@ -10754,7 +11180,8 @@
       "LABEL_MISMATCH: proposed='Rialto Bridge' wikidata='General Roca'",
       "YEAR_MAJOR_DIFF: proposed=1591 wikidata=1879 delta=288"
     ],
-    "coordinates": "Point(-67.583333333 -39.033333333)"
+    "coordinates": "Point(-67.583333333 -39.033333333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20General%20Roca.jpg"
   },
   {
     "id": "windsor-castle",
@@ -10773,7 +11200,8 @@
     "wikidata_description": "royal residence at Windsor in Berkshire, England, UK",
     "country": "United Kingdom",
     "verification_issues": [],
-    "coordinates": "Point(-0.604444444 51.483888888)"
+    "coordinates": "Point(-0.604444444 51.483888888)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Windsor%20Castle%20at%20Sunset%20-%20Nov%202006.jpg"
   },
   {
     "id": "british-museum",
@@ -10792,7 +11220,8 @@
     "wikidata_description": "national museum in London, United Kingdom",
     "country": "United Kingdom",
     "verification_issues": [],
-    "coordinates": "Point(-0.126944444 51.519444444)"
+    "coordinates": "Point(-0.126944444 51.519444444)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/British%20Museum%20from%20NE%202%20%28cropped%29.JPG"
   },
   {
     "id": "trevi-fountain",
@@ -10813,7 +11242,8 @@
     "verification_issues": [
       "YEAR_MINOR_DIFF: proposed=1762 wikidata=1732 delta=30"
     ],
-    "coordinates": "Point(12.483055555 41.900833333)"
+    "coordinates": "Point(12.483055555 41.900833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Trevi%20Fountain%20-%20Roma.jpg"
   },
   {
     "id": "spanish-steps",
@@ -10877,7 +11307,8 @@
       "LABEL_MISMATCH: proposed='Sacre-Coeur' wikidata='Lake Maracaibo'",
       "YEAR_NOT_IN_WIKIDATA"
     ],
-    "coordinates": "Point(-71.556666666 9.815833333)"
+    "coordinates": "Point(-71.556666666 9.815833333)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Maracaibo%20MODIS%202004jun26.jpg"
   },
   {
     "id": "lincoln-memorial",
@@ -10896,7 +11327,8 @@
     "wikidata_description": "memorial in Washington, D.C., United States",
     "country": "United States",
     "verification_issues": [],
-    "coordinates": "Point(-77.050138888 38.889277777)"
+    "coordinates": "Point(-77.050138888 38.889277777)",
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Lincoln%20Memorial%20-%20east%20side%20EDIT.jpeg"
   },
   {
     "id": "great-wall-badaling",
@@ -10918,7 +11350,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Badaling Great Wall' wikidata='Leopoldo Elia'",
       "YEAR_NOT_IN_WIKIDATA"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Elia-leopoldo-imago-324.jpg"
   },
   {
     "id": "petronas-towers",
@@ -10939,7 +11372,8 @@
     "verification_issues": [
       "LABEL_MISMATCH: proposed='Petronas Towers' wikidata='religious text'",
       "YEAR_NOT_IN_WIKIDATA"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Torah%20and%20jad.jpg"
   },
   {
     "id": "cn-tower",
@@ -11018,7 +11452,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Venom%20at%20Party.San%20Metal%20Open%20Air%202013.jpg"
   },
   {
     "id": "hermitage-museum",
@@ -11038,7 +11473,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Winter%20Palace%20Panorama%204.jpg"
   },
   {
     "id": "great-mosque-xian",
@@ -11079,7 +11515,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/England%20satellite%20image.png"
   },
   {
     "id": "schonbrunn-palace",
@@ -11099,7 +11536,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Schloss%20Sch%C3%B6nbrunn%20Wien%202014%20%28Zuschnitt%202%29.jpg"
   },
   {
     "id": "opera-garnier",
@@ -11119,7 +11557,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/1chipmsx.jpg"
   },
   {
     "id": "bund-shanghai",
@@ -11139,7 +11578,8 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Herzog%20Albert%2C%201777.jpg"
   },
   {
     "id": "red-square",
@@ -11159,6 +11599,7 @@
     "country": "",
     "verification_issues": [
       "FETCH_ERROR: invalid literal for int() with base 10: 'http://www.wikidata.org/.well'"
-    ]
+    ],
+    "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Winchester%20cathedral%20flags.jpg"
   }
 ]
